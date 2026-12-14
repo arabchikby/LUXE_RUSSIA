@@ -1,0 +1,28 @@
+objs
+#2885, xref_garagedoor, factory_door, 60, 0
+#3135, cat2_safe_col, kbmiscfrn1, 100, 0
+end
+tobj
+end
+path
+end
+2dfx
+end
+anim
+3120 ,BBALL_ingame ,bballX ,levelxre ,100 ,0
+3121 ,munch_donut ,munchyX ,levelxre ,100 ,0
+3122 ,k_poolq ,k_pool ,levelxre ,100 ,0
+3123 ,Katana_Anim ,adswrdX ,levelxre ,100 ,2097152
+3124 ,Sniper_Anim ,ksnipx ,levelxre ,100 ,0
+3125 ,Wd_Fence_Anim ,kfenceX ,levelxre ,100 ,0
+3126 ,TATTOO_KIT ,totoie ,levelxre ,100 ,0
+3127 ,BD_Fire1_o ,col_wall2X ,levelxre ,100 ,0
+3128 ,BBALL_Net ,bball_hpx ,levelxre ,100 ,0
+3129 ,Smlplane_door ,jt_doorbX ,levelxre ,100 ,0
+3130 ,MTSafe ,kbmiscfrn1 ,levelxre ,100 ,0
+3131 ,PARACHUTE ,paracx ,levelxre ,100 ,2097152
+3132 ,jet_door ,jt_doorX ,levelxre ,100 ,0
+3133 ,pedals ,pedalsx ,levelxre ,100 ,0
+end
+txdp
+end

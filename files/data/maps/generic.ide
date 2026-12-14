@@ -1,0 +1,314 @@
+objs
+700, bar_gatebar01, docentrance, 1, 84, 0
+701, bar_gatebox01, portabarrier, 1, 46, 0
+702, barrierturn, portabarrier, 1, 59, 0
+703, Electricgate, electricgate, 1, 101, 4
+704, fencesmallb, fences, 1, 52, 4
+705, subwaygate, electricgate, 1, 60, 4
+706, tunnelentrance, tunnel, 1, 250, 0
+707, sub_roadbarrier, metal, 1, 100, 0
+708, tall_fence, fences, 1, 100, 4
+709, Columbiangate, electricgate, 1, 100, 4
+710, phils_compnd_gate, electricgate, 1, 100, 4
+711, newtowerdoor1, towerdoor, 1, 290, 0
+712, sub_roadright, metal, 1, 100, 0
+713, sub_roadleft, metal, 1, 100, 0
+714, airportgate, electricgate, 1, 100, 0
+715, helix_barrier, helixbarrier, 1, 200, 0
+716, bar_barrier12, fences, 2, 73, 39, 4
+717, bar_barrier16, metal, 2, 56, 56, 0
+718, bar_barriergate1, fences, 2, 61, 39, 4
+719, bar_barrier10b, fences, 2, 49, 39, 4
+720, lhouse_barrier1, metal, 2, 56, 56, 0
+721, lhouse_barrier2, metal, 2, 56, 56, 0
+722, lhouse_barrier3, metal, 2, 56, 56, 0
+723, Gdyn_barrier17, metal, 2, 56, 56, 0
+724, bar_barrier10, fences, 2, 73, 39, 4
+730, tiny_rock, rock, 1, 40, 128
+731, washer, dynjunk, 1, 40, 128
+732, junk_tyre, junk, 1, 40, 128
+733, cooker1, dynjunk, 1, 42, 128
+734, vendmach, vend, 1, 44, 128
+735, briefcase, breifcase, 1, 40, 128
+736, fire_hydrant, dynhydrent, 1, 40, 128
+737, Money, generic, 1, 40, 128
+738, mine, mine, 1, 100, 128
+739, bollard, metal, 1, 40, 128
+740, bollardlight, metal, 1, 40, 128
+741, phonebooth1, dynphn, 1, 42, 128
+742, barrel2, dynbarrels, 1, 40, 128
+743, barrel1, dynbarrels, 1, 40, 128
+744, palette, woodpanels, 1, 46, 128
+745, cardboardbox2, boxes, 1, 40, 128
+746, cardboardbox4, boxes, 1, 40, 128
+747, barrel3, dynbarrels, 1, 40, 128
+748, lampost_coast, dynsigns, 1, 53, 128
+749, woodenbox, boxes, 1, 41, 128
+750, barrel4, dynbarrels, 1, 40, 128
+751, lamppost3, dynsigns, 1, 62, 128
+752, bin1, metal, 1, 41, 128
+753, dump1, dynbuket, 1, 45, 128
+754, roadworkbarrier1, barrier, 1, 62, 128
+755, bussign1, signs, 1, 46, 128
+756, cardboardbox, boxes, 1, 40, 128
+757, Streetlamp2, dynsigns, 1, 55, 128
+758, Streetlamp1, dynsigns, 1, 55, 128
+759, noparkingsign1, signs, 1, 46, 128
+760, phonesign, signs, 1, 45, 128
+761, wastebin, wastebin, 1, 40, 128
+762, rcyclbank01, dynrecycle, 1, 45, 128
+763, strtbarrier01, dyncones, 1, 71, 128
+764, trafficcone, dyncones, 1, 40, 128
+765, info, icons6, 1, 100, 128
+766, health, icons5, 1, 100, 128
+767, adrenaline, icons8, 1, 100, 128
+768, bodyarmour, icons7, 1, 100, 128
+769, bouy, buoy, 1, 200, 128
+770, petrolpump, petrol, 1, 70, 128
+771, newramp, newramp, 1, 100, 128
+772, line, icons, 1, 100, 128
+773, rockpatch1, rocky, 1, 299, 128
+774, rockpatch03, rocky, 1, 299, 128
+775, bribe, icons9, 1, 100, 128
+776, bonus, bonus, 1, 100, 128
+777, faketarget, generic, 1, 1, 128
+778, smashbarpost, smashbarr, 1, 100, 128
+779, smashbar, smashbarr, 1, 100, 128
+780, barrelexpos, barrelexpos, 1, 50, 128
+781, glassfx_composh, generic, 1, 70, 128
+782, camerapickup, icons, 1, 100, 128
+783, killfrenzy, icons, 1, 100, 128
+784, telgrphpole02, telegraph, 1, 100, 128
+785, lounger, lounger, 1, 45, 132
+786, Stonebench1, benchm, 1, 50, 128
+787, miamphon, dynphnm, 1, 42, 128
+788, miamifirehyd, firem, 1, 35, 128
+789, bustopm, bustopm, 1, 60, 128
+790, Mpostbox1, dynpostbx, 1, 42, 128
+791, BillBd1, BillBrd, 1, 100, 128
+792, BillBd3, BillBrd, 1, 100, 128
+793, LODlBd2, BillBrd, 1, 100, 128
+794, MTraffic2, mitraffic, 2, 85, 80, 128
+795, Miamibin, miamibin, 1, 15, 132
+796, MTraffic4, mitraffic, 1, 45, 128
+797, MTraffic3, mitraffic, 1, 45, 128
+798, BlackBag1, drubish, 1, 45, 128
+799, BlackBag2, drubish, 1, 45, 128
+800, LODlBd3, BillBrd, 1, 100, 128
+801, BillBd2, BillBrd, 1, 100, 128
+802, LODlBd1, BillBrd, 1, 100, 128
+803, parkingmeter, signs, 1, 42, 128
+804, parkingmeterg, signs, 1, 42, 128
+805, gunbox, gunbox, 1, 40, 128
+806, property_locked, icons4, 1, 100, 128
+807, property_fsale, icons3, 1, 100, 128
+808, bigdollar, icons2, 1, 100, 128
+809, clothesp, icons1, 1, 100, 128
+810, package1, package1, 1, 35, 0
+811, pickupsave, icons4, 1, 100, 160
+812, postbox1, dynpostbx, 2, 42, 42, 128
+813, newsstand1, dynnewstnd, 2, 42, 42, 128
+814, parkbench1, benches, 2, 50, 46, 128
+815, papermachn01, dynnewstnd2, 2, 40, 40, 128
+816, parktable1, benches, 2, 47, 47, 128
+817, lamppost2, dynsigns, 3, 78, 200, 60, 128
+818, gardenbencha, benches, 2, 45, 45, 128
+819, Barrierm, barrierm, 2, 44, 40, 128
+820, newstandnew1, newstand, 2, 45, 44, 128
+821, newstandnew4, newstand, 2, 45, 44, 128
+822, newstandnew3, newstand, 2, 45, 44, 128
+823, newstandnew5, newstand, 2, 45, 44, 128
+824, newstandnew2, newstand, 2, 45, 44, 128
+825, lamppost1, dynsigns, 2, 59, 58, 128
+826, doublestreetlght1, dynsigns, 2, 71, 70, 128
+827, trafficlight1, dyntraffic, 2, 64, 60, 128
+828, MTraffic1, mitraffic, 2, 85, 80, 128
+829, mlamppost, streetlights, 2, 55, 135, 128
+830, sub_floodlite, docklight, 1, 150, 0
+831, craigpackage, craigpackage, 1, 80, 0
+832, pickupmusic, icons4, 1, 100, 128
+840, veg_tree3, gtatrees, 1, 299, 132
+841, veg_treea1, gtatrees, 1, 180, 132
+842, veg_treeb1, gtatrees, 1, 250, 132
+843, veg_treea3, gtatrees, 1, 140, 132
+844, veg_palwee03, generic, 1, 180, 132
+845, veg_palm04, generic, 1, 220, 132
+846, veg_palm02, generic, 1, 180, 132
+847, veg_palm03, generic, 1, 220, 132
+848, veg_palwee01, generic, 1, 180, 132
+849, veg_palwee02, generic, 1, 180, 132
+850, veg_palmkb1, generic, 1, 45, 4
+851, veg_palmkb2, generic, 1, 45, 132
+852, veg_palmkb3, generic, 1, 45, 132
+853, veg_palmkb4, generic, 1, 45, 132
+854, veg_palmkb5, generic, 1, 45, 4
+855, veg_palmkb8, generic, 1, 22, 132
+856, veg_palmkb9, generic, 1, 22, 132
+857, veg_palmkb7, generic, 1, 35, 132
+858, veg_palmkb10, generic, 1, 35, 132
+859, veg_palmkbb11, generic, 1, 45, 132
+860, veg_fern_balcny_kb1, generic, 1, 45, 132
+861, veg_fern_balcny_kb2, generic, 1, 45, 132
+862, kb_pot_1, generic, 1, 35, 132
+863, kb_planterbush2, generic, 1, 40, 132
+864, kb_planterbox, generic, 1, 40, 132
+865, kb_planter+bush, generic, 1, 40, 132
+866, veg_ivy_balcny_kb3, generic, 1, 45, 132
+867, new_bushtest, generic, 1, 200, 132
+868, kb_planter+bush2, generic, 1, 45, 132
+869, veg_palmkb13, generic, 1, 45, 132
+870, kb_canopy_test, canopy, 1, 30, 128
+871, kb_chr_tbl_test, canopy, 1, 30, 128
+872, pot_02, generic, 1, 45, 132
+873, pot_01, generic, 1, 35, 132
+874, veg_palmbig14, generic, 1, 200, 132
+875, veg_palmkb14, generic, 1, 35, 132
+876, pot_03, generic, 1, 35, 132
+877, new_bushsm, generic, 1, 50, 132
+878, veg_palm01, generic, 1, 220, 132
+900, lf_mediastage, lf_mediastage, 1, 100, 128
+901, trashcan, dyn_trash, 1, 40, 128
+902, drug_white, dyn_drugs, 1, 40, 128
+903, drug_orange, dyn_drugs, 1, 40, 128
+904, drug_yellow, dyn_drugs, 1, 40, 128
+905, drug_green, dyn_drugs, 1, 40, 128
+906, drug_blue, dyn_drugs, 1, 40, 128
+907, drug_red, dyn_drugs, 1, 40, 128
+908, keycard, dyn_keycard, 1, 40, 128
+909, lf_banner, lofbanner, 1, 100, 128
+910, pizzabox, prop_pizzabox, 1, 40, 128
+911, tar_gun2, targets, 1, 100, 128
+912, tar_gun1, targets, 1, 100, 128
+913, tar_civ2, targets, 1, 100, 128
+914, tar_civ1, targets, 1, 100, 128
+915, tar_frame, targets, 1, 100, 128
+916, tar_top, targets, 1, 100, 128
+917, tar_upright, targets, 1, 100, 128
+918, tar_upleft, targets, 1, 100, 128
+919, tar_downleft, targets, 1, 100, 128
+920, tar_downright, targets, 1, 100, 128
+921, plc_stinger, plc_stinger, 1, 100, 128
+922, chairsntable, chairsntable, 1, 70, 160
+923, satdishbig, satdish, 1, 140, 132
+924, satdishsml, satdish, 1, 140, 132
+925, cntrlrsac1, centralresac1, 1, 100, 132
+926, beachball, beachball, 1, 50, 128
+927, fish1single, fish1, 1, 50, 132
+928, fish2single, fish2, 1, 50, 132
+929, fish3s, fish3, 1, 50, 132
+930, jellyfish, jellyfish1, 1, 50, 140
+931, jellyfish01, jellyfish2, 1, 50, 140
+932, fish3single, fish3, 1, 50, 132
+933, fish1s, fish1, 1, 50, 132
+934, fish2s, fish2, 1, 50, 132
+935, dolphin, dolphin, 1, 50, 128
+936, shark, shark, 1, 50, 128
+937, turtle, turtle, 1, 40, 128
+938, sandcastle1, sandcastle, 1, 20, 128
+939, sandcastle2, sandcastle, 1, 20, 128
+940, submarine, submarine, 1, 100, 128
+941, nt_firehose_01, alleyprop, 1, 34, 132
+942, nt_alarm1_01, alleyprop, 1, 34, 132
+943, nt_alarm2_01, alleyprop, 1, 34, 132
+944, nt_securecam1_01, alleyprop, 1, 34, 132
+945, nt_aircon1_01, alleyprop, 1, 34, 132
+946, nt_aircon1_02, alleyprop, 1, 34, 132
+947, nt_vent1_01, alleyprop, 1, 34, 132
+948, nt_vent2_01, alleyprop, 1, 34, 132
+949, nt_vent3_01, alleyprop, 1, 34, 132
+950, nt_securecam2_01, alleyprop, 1, 34, 132
+951, nt_aircon3_01, alleyprop, 1, 34, 132
+952, nt_cablebox1_01, alleyprop, 1, 34, 132
+953, nt_cablebox2_01, alleyprop, 1, 34, 132
+954, nt_cablebox3_01, alleyprop, 1, 34, 132
+955, nt_alarm3_01, alleyprop, 1, 34, 132
+956, nt_cablebox4_01, alleyprop, 1, 34, 132
+957, nt_cablebox5_01, alleyprop, 1, 34, 132
+958, nt_cablebox6_01, alleyprop, 1, 34, 132
+959, waterjump2, landjump, 1, 100, 128
+960, waterjump1, landjump, 1, 240, 128
+961, landjump, landjump, 1, 100, 128
+962, landjump2, landjump, 1, 100, 128
+963, nt_aircon1dbl, alleyprop, 1, 34, 132
+964, rcbomb, rcbomb, 1, 100, 128
+965, od_pat_hutb, od_beachstuff, 1, 100, 0
+966, od_pat_hut, od_beachstuff, 1, 50, 0
+967, od_vbnet, od_beachstuff, 1, 50, 0
+968, beachtowel04, od_beachstuff, 1, 50, 0
+969, beachtowel03, od_beachstuff, 1, 50, 0
+970, beachtowel02, od_beachstuff, 1, 50, 0
+971, beachtowel01, od_beachstuff, 1, 50, 0
+972, lotion, od_beachstuff, 1, 10, 0
+973, lounge_wood_up, od_beachstuff, 1, 50, 0
+974, lounge_towel_up, od_beachstuff, 1, 50, 0
+975, lounge_wood_dn, od_beachstuff, 1, 50, 0
+976, od_groyne01, od_beachstuff, 1, 200, 128
+977, wglasssmash, wglass, 1, 50, 1028
+978, petrolcanm, petrolcan, 1, 40, 0
+979, od_copwindows, copshop, 1, 30, 516
+980, fencehaiti, fencehaiti, 1, 60, 132
+981, fencehaitism, fencehaiti, 1, 60, 132
+982, dynamite, dynamite, 1, 40, 4
+983, waterjumpx2, landjump, 1, 240, 128
+984, Esc_step, escstep, 1, 15, 128
+988, ramp, ramp2, 1, 100, 128
+990, nt_roadblockCI, ci_studio1, 1, 145, 128
+991, swivelchair_B, policechair, 1, 35, 32
+992, propwinebotl2, propbarstuff, 1, 20, 0
+993, propashtray1, propbarstuff, 1, 20, 0
+994, propbeerglass1, propbarstuff, 1, 20, 0
+995, propwineglass1, propbarstuff, 1, 20, 0
+996, propvodkabotl1, propbarstuff, 1, 20, 0
+997, propwinebotl1, propbarstuff, 1, 20, 0
+998, propcollecttable, propbarstuff, 1, 20, 0
+999, swivelchair_A, policechair, 1, 35, 32
+1000, Gasgrenade, gasgren, 1, 50, 0
+1001, roadsign, roadsign, 1, 120, 4
+1002, lodxrefhse1, wshxreflod, 1, 700, 128
+1003, wshxrefhse1, wshxrefhse, 1, 50, 128
+1004, washgaspump, wshxrefpump, 1, 45, 128
+1005, lodxrefhirise1, wshxreflod, 1, 700, 128
+1006, wshxrefhirise1, wshxrefhirise, 1, 65, 128
+1007, wshxrefhse2, wshxrefhse2, 1, 55, 128
+1008, lodxrefhse2, wshxreflod, 1, 700, 128
+1033, jw_coffin, jwcoffin, 2, 35, 34, 0
+1034, chairsntableml, chairsntable, 1, 70, 160
+1035, LODjumbo_01, ap_LODbit, 1, 900, 0
+1036, ap_learjet1_01, ap_learjets, 1, 150, 4
+1037, ap_radar1_01, ap_misc1bit, 1, 299, 0
+1038, ap_jumbo_01, ap_jumbos, 1, 150, 4
+end
+tobj
+985, htl_fan_rotate_nt, fanani, 1, 30, 32, 20, 6
+986, htl_fan_static_nt, fanani, 1, 30, 32, 20, 6
+987, htl_fan_static_dy, fanani, 1, 30, 32, 6, 20
+989, htl_fan_rotate_dy, fanani, 1, 30, 32, 6, 20
+1009, xod_beacon_dy, xrefhotels, 1, 100, 128, 5, 21
+1010, xod_beacon_nt, xrefhotels, 1, 100, 128, 21, 5
+1011, xod_starlite_dy, xrefhotels, 1, 100, 128, 5, 21
+1012, xod_starlite_nt, xrefhotels, 1, 100, 128, 21, 5
+1013, xod_leslie_nt, xrefhotels, 1, 100, 128, 21, 5
+1014, xod_leslie_dy, xrefhotels, 1, 100, 128, 5, 21
+1015, xod_majestic_dy, xrefhotels, 1, 100, 128, 5, 21
+1016, xod_majestic_nt, xrefhotels, 1, 100, 128, 21, 5
+1017, xod_macalpin_dy, xrefhotels, 1, 100, 128, 5, 21
+1018, xod_macalpin_nt, xrefhotels, 1, 100, 128, 21, 5
+1019, LOD_macalpin_dy, LODxrefhot, 1, 900, 128, 5, 21
+1020, xod_tides_dy, xrefhotels, 1, 100, 128, 5, 21
+1021, xod_tides_nt, xrefhotels, 1, 100, 128, 21, 5
+1022, LOD_tides_dy, LODxrefhot, 1, 900, 128, 5, 21
+1023, LOD_majestic_dy, LODxrefhot, 1, 900, 128, 5, 21
+1024, LOD_starlite_dy, LODxrefhot, 1, 900, 128, 5, 21
+1025, LOD_leslie_dy, LODxrefhot, 1, 900, 128, 5, 21
+1026, LOD_beacon_dy, LODxrefhot, 1, 900, 128, 5, 21
+1027, LOD_beacon_nt, LODxrefhot, 1, 900, 128, 21, 5
+1028, LOD_starlite_nt, LODxrefhot, 1, 900, 128, 21, 5
+1029, LOD_macalpin_nt, LODxrefhot, 1, 900, 128, 21, 5
+1030, LOD_leslie_nt, LODxrefhot, 1, 900, 128, 21, 5
+1031, LOD_majestic_nt, LODxrefhot, 1, 900, 128, 21, 5
+1032, LOD_tides_nt, LODxrefhot, 1, 900, 128, 21, 5
+end
+path
+end
+2dfx
+end

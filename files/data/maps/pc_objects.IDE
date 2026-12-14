@@ -1,0 +1,16 @@
+objs
+2060, CJ_SANDBAG, CJ_AMMO, 30, 0
+2969, level_ammobox, LV_AMMO, 30, 131072
+3096, bb_pickup, bbpcpx, 100, 132
+3632, imoildrum_LAS, compthotrans_la, 80, 132
+11745, HoldAllEdited1, kmb_chute, 50, 4
+19131, ArrowType2, MatArrows, 120, 0
+19132, ArrowType3, MatArrows, 120, 0
+19134, ArrowType5, MatArrows, 120, 0
+19135, EnExMarker1, EnExMarkers, 150, 0
+19315, deer01, deer01, 100, 0
+19522, property_red, SAMPIcons, 200, 128
+19605, EnExMarker4-2, EnExMarkers, 150, 68
+19624, Case1, Case1, 100, 0
+19893, LaptopSAMP1, LaptopSAMP1, 50, 0
+end

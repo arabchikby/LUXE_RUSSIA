@@ -1,0 +1,55 @@
+// This file was decompiled using SASCM.ini published on 2022-03-20
+DEFINE OBJECTS 1
+DEFINE OBJECT SANNY BUILDER 3.8.4     
+
+DEFINE MISSIONS 0
+
+DEFINE EXTERNAL_SCRIPTS 0 // Use -1 in order not to compile AAA script
+
+DEFINE UNKNOWN_EMPTY_SEGMENT 0
+
+DEFINE UNKNOWN_THREADS_MEMORY 0
+
+
+//-------------MAIN---------------
+script_name 'MAIN' 
+01F0: set_max_wanted_level_to 6 
+set_wb_check_to 0 
+00C0: set_current_time_hours_to 10 minutes_to 0 
+04E4: refresh_game_renderer_at 0.0 0.0 
+Camera.SetAtPos(-1983.0, -1593.0, 43.0)
+Player.Create($PLAYER_CHAR, 0, -1983.0, -1593.0, 43.0)
+Actor.EmulateFromPlayer($PLAYER_ACTOR, $PLAYER_CHAR)
+Actor.Angle($PLAYER_ACTOR) = 360.0
+07AF: $PLAYER_GROUP = player $PLAYER_CHAR group 
+Camera.SetBehindPlayer
+set_weather 1 
+wait 0 
+Player.SetClothes($PLAYER_CHAR, "PLAYER_FACE", "HEAD", BodyPart.Head)
+Player.SetClothes($PLAYER_CHAR, "JEANSDENIM", "JEANS", BodyPart.Legs)
+Player.SetClothes($PLAYER_CHAR, "SNEAKERBINCBLK", "SNEAKER", BodyPart.Shoes)
+Player.SetClothes($PLAYER_CHAR, "VEST", "VEST", BodyPart.Torso)
+Player.Build($PLAYER_CHAR)
+Player.CanMove($PLAYER_CHAR, True)
+fade 1 time 0 
+select_interior 0 
+062A: change_float_stat 165 to 999.0 
+062A: change_float_stat 23 to 999.0 
+062A: change_float_stat 21 to 0.0 
+062A: change_float_stat 163 to 999.0 
+062A: change_float_stat 160 to 999.0 
+062A: change_float_stat 229 to 999.0 
+062A: change_float_stat 223 to 999.0 
+062A: change_float_stat 230 to 999.0 
+0629: change_integer_stat 181 to 4 
+0629: change_integer_stat 68 to 0 
+016C: restart_if_wasted_at 0.0 0.0 6.0 angle 360.0 town_number 0 
+016D: restart_if_busted_at 0.0 0.0 6.0 angle 360.0 town_number 0 
+0180: set_on_mission_flag_to $ONMISSION // Note: your missions have to use the variable defined here 
+$DEFAULT_WAIT_TIME = 250 
+03E6: remove_text_box 
+
+:MAIN_391
+wait $DEFAULT_WAIT_TIME 
+00BF: $TIME_HOURS = current_time_hours, $TIME_MINS = current_time_minutes 
+jump @MAIN_391 

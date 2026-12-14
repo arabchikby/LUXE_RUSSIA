@@ -1,0 +1,2208 @@
+objs
+#accs_fish
+7000, obj25_swimb_l_1, txd_accsfish, 200, 0
+7001, obj25_swimb_r_1, txd_accsfish, 200, 0
+7002, obj25_wrist_l_1, txd_accsfish, 200, 0
+7003, obj25_wrist_r_1, txd_accsfish, 200, 0
+7004, obj25_gunback_1, txd_accsfish, 200, 0
+7005, obj25_backp_1, txd_accsfish, 200, 0
+7006, obj25_sword_1, txd_accsfish, 200, 0
+7007, obj25_necklace_1, txd_accsfish, 200, 0
+7008, obj25_vest_1, txd_accsfish, 200, 0
+7009, obj25_belt_1, txd_accsfish, 200, 0
+7010, obj25_divemask_1, txd_accsfish, 200, 0
+7011, obj25_pirhat_1, txd_accsfish, 200, 0
+7012, obj25_pircoat_1, txd_accsfish, 200, 0
+7013, obj25_shield_1, txd_accsfish, 200, 0
+7014, obj25_scullmask_1, txd_accsfish, 200, 0
+7015, obj25_backp_2, txd_accsfish, 200, 0
+#accs_oil
+7016, obj26_gravgun_1, txd_accsoil, 200, 0
+7017, obj26_glasses_1, txd_accsoil, 200, 0
+7018, obj26_shocker_1, txd_accsoil, 200, 0
+7019, obj26_helmet_1, txd_accsoil, 200, 0
+7020, obj26_handsword_1, txd_accsoil, 200, 0
+7021, obj26_backp_1, txd_accsoil, 200, 0
+7022, obj26_axe_1, txd_accsoil, 200, 0
+#acc_Katerina
+#bandage
+7023, bandage_1, hat_and_staf, 8, 0
+7024, bandage_2, hat_and_staf, 8, 0
+7025, bandage_3, hat_and_staf, 8, 0
+7026, bandage_4, hat_and_staf, 8, 0
+7027, bandage_5, hat_and_staf, 8, 0
+7028, bandage_6, hat_and_staf, 8, 0
+7029, bandage_7, hat_and_staf, 8, 0
+7030, bandage_8, hat_and_staf, 8, 0
+7031, bandage_9, hat_and_staf, 8, 0
+7032, bandage_10, hat_and_staf, 8, 0
+7033, bandage_11, hat_and_staf, 8, 0
+7034, bandage_12, hat_and_staf, 8, 0
+7035, bandage_13, hat_and_staf, 8, 0
+7036, bandage_14, hat_and_staf, 8, 0
+7037, bandage_15, hat_and_staf, 8, 0
+7038, bandage_16, hat_and_staf, 8, 0
+#bag
+7039, bag_balenciaga_1, bag, 20, 0
+7040, bag_balenciaga_2, bag, 20, 4
+7041, bag_balenciaga_3, bag, 20, 4
+7042, bag_balenciaga_4, bag, 20, 4
+7043, bag_balenciaga_5, bag, 20, 4
+7044, bag_balenciaga_6, bag, 20, 4
+7045, bag_balenciaga_7, bag, 20, 4
+7046, bag_balenciaga_8, bag, 20, 4
+7047, bag_balenciaga_9, bag, 20, 4
+7048, bag_balenciaga_10, bag, 20, 4
+7049, bag_balenciaga_11, bag, 20, 4
+7050, bag_balenciaga_12, bag, 20, 4
+7051, bag_balenciaga_13, bag, 20, 4
+7052, bag_balenciaga_14, bag, 20, 4
+7053, bag_balenciaga_15, bag, 20, 4
+7054, bag_balenciaga_16, bag, 20, 4
+7055, bag_balenciaga_17, bag, 20, 4
+7056, bag_balenciaga_18, bag, 20, 4
+7057, bag_balenciaga_19, bag, 20, 4
+7058, bag_balenciaga_20, bag, 20, 4
+7059, bag_balenciaga_21, bag, 20, 4
+7060, bag_balenciaga_22, bag, 20, 4
+7061, bag_balenciaga_23, bag, 20, 4
+7062, bag_balenciaga_24, bag, 20, 4
+7063, bag_balenciaga_26, bag, 20, 4
+7064, bag_balenciaga_27, bag, 20, 4
+7065, bag_balenciaga_28, bag, 20, 4
+7066, bag_balenciaga_29, bag, 20, 4
+7067, bag_balenciaga_30, bag, 20, 4
+7068, bag_balenciaga_31, bag, 20, 4
+7069, bag_balenciaga_32, bag, 20, 4
+7070, bag_balenciaga_33, bag, 20, 4
+7071, bag_balenciaga_34, bag, 20, 4
+7072, bag_balenciaga_35, bag, 20, 4
+7073, bag_balenciaga_36, bag, 20, 4
+7074, bag_balenciaga_37, bag, 20, 4
+7075, bag_balenciaga_38, bag, 20, 4
+7076, bag_balenciaga_39, bag, 20, 4
+7077, bag_balenciaga_40, bag, 20, 4
+7078, bag_balenciaga_41, bag, 20, 4
+7079, bag_balenciaga_42, bag, 20, 4
+7080, bag_balenciaga_43, bag, 20, 4
+7081, bag_balenciaga_44, bag, 20, 4
+7082, bag_balenciaga_45, bag, 20, 4
+7083, bag_balenciaga_46, bag, 20, 4
+7084, bag_balenciaga_47, bag, 20, 4
+7085, bag_balenciaga_48, bag, 20, 4
+7086, bag_balenciaga_49, bag, 20, 4
+7087, bag_balenciaga_50, bag, 20, 4
+7088, bag_balenciaga_51, bag, 20, 4
+7089, bag_balenciaga_52, bag, 20, 4
+7090, bag_balenciaga_53, bag, 20, 4
+7091, bag_balenciaga_54, bag, 20, 4
+7092, bag_balenciaga_55, bag, 20, 4
+7093, bag_balenciaga_56, bag, 20, 4
+7094, bag_balenciaga_57, bag, 20, 4
+7095, bag_balenciaga_58, bag, 20, 4
+7096, bag_balenciaga_59, bag, 20, 4
+7097, bag_balenciaga_60, bag, 20, 4
+7098, bag_balenciaga_61, bag, 20, 4
+7099, bag_balenciaga_62, bag, 20, 4
+7100, bag_balenciaga_63, bag, 20, 4
+7101, bag_balenciaga_64, bag, 20, 4
+7102, bag_balenciaga_65, bag, 20, 4
+7103, bag_balenciaga_66, bag, 20, 4
+7104, bag_balenciaga_67, bag, 20, 4
+7105, bag_balenciaga_68, bag, 20, 4
+7106, bag_balenciaga_69, bag, 20, 4
+7107, bag_balenciaga_70, bag, 20, 4
+7108, bag_balenciaga_71, bag, 20, 4
+7109, bag_balenciaga_72, bag, 20, 4
+7110, bag_balenciaga_73, bag, 20, 4
+7111, bag_balenciaga_74, bag, 20, 4
+7112, bag_balenciaga_75, bag, 20, 4
+7113, bag_balenciaga_76, bag, 20, 4
+7114, bag_balenciaga_77, bag, 20, 4
+7115, bag_balenciaga_78, bag, 20, 4
+7116, bag_lv_1, bag, 20, 4
+7117, bag_lv_2, bag, 20, 4
+7118, bag_lv_3, bag, 20, 4
+7119, bag_lv_4, bag, 20, 4
+7120, bag_lv_5, bag, 20, 4
+7121, bag_lv_6, bag, 20, 4
+7122, bag_lv_7, bag, 20, 4
+7123, bag_lv_8, bag, 20, 4
+7124, bag_lv_9, bag, 20, 4
+7125, bag_lv_10, bag, 20, 4
+7126, bag_lv_11, bag, 20, 4
+7127, bag_lv_12, bag, 20, 4
+7128, bag_lv_13, bag, 20, 4
+7129, bag_lv_14, bag, 20, 4
+7130, bag_lv_15, bag, 20, 4
+7131, bag_gucci_1, bag, 20, 4
+7132, bag_gucci_2, bag, 20, 4
+7133, bag_gucci_3, bag, 20, 4
+7134, bag_gucci_4, bag, 20, 4
+7135, bag_gucci_5, bag, 20, 4
+7136, bag_gucci_6, bag, 20, 4
+7137, bag_gucci_7, bag, 20, 4
+7138, bag_gucci_8, bag, 20, 4
+7139, bag_gucci_9, bag, 20, 4
+7140, bag_gucci_10, bag, 20, 4
+7141, bag_gucci_11, bag, 20, 4
+7142, bag_gucci_12, bag, 20, 4
+7143, bag_gucci_13, bag, 20, 4
+7144, bag_gucci_14, bag, 20, 4
+7145, bag_gucci_15, bag, 20, 4
+7146, bag_gucci_16, bag, 20, 4
+7147, bag_gucci_17, bag, 20, 4
+7148, bag_gucci_18, bag, 20, 4
+7149, bag_gucci_19, bag, 20, 4
+7150, bag_gucci_20, bag, 20, 4
+7151, bag_hermes_1, bag, 20, 4
+7152, bag_hermes_2, bag, 20, 4
+7153, bag_hermes_3, bag, 20, 4
+7154, bag_hermes_4, bag, 20, 4
+7155, bag_hermes_5, bag, 20, 4
+7156, bag_hermes_6, bag, 20, 4
+7157, bag_hermes_7, bag, 20, 4
+7158, bag_hermes_8, bag, 20, 4
+7159, bag_hermes_9, bag, 20, 4
+7160, bag_hermes_10, bag, 20, 4
+7161, bag_hermes_11, bag, 20, 4
+7162, bag_hermes_12, bag, 20, 4
+7163, bag_hermes_13, bag, 20, 4
+7164, bag_hermes_14, bag, 20, 4
+7165, bag_hermes_15, bag, 20, 4
+7166, bag_hermes_16, bag, 20, 4
+7167, bag_hermes_17, bag, 20, 4
+7168, bag_hermes_18, bag, 20, 4
+7169, bag_hermes_19, bag, 20, 4
+7170, bag_hermes_20, bag, 20, 4
+7171, bag_hermes_21, bag, 20, 4
+7172, bag_hermes_22, bag, 20, 4
+7173, bag_hermes_23, bag, 20, 4
+7174, bag_hermes_24, bag, 20, 4
+7175, bag_hermes_25, bag, 20, 4
+7176, bag_hermes_26, bag, 20, 4
+7177, bag_hermes_27, bag, 20, 4
+7178, bag_hermes_28, bag, 20, 4
+7179, bag_hermes_29, bag, 20, 4
+7180, bag_hermes_30, bag, 20, 4
+7181, bag_hermes_31, bag, 20, 4
+7182, bag_hermes_32, bag, 20, 4
+7183, bag_hermes_33, bag, 20, 4
+7184, bag_hermes_34, bag, 20, 4
+7185, bag_hermes_35, bag, 20, 4
+7186, bag_hermes_36, bag, 20, 4
+7187, bag_hermes_37, bag, 20, 4
+7188, bag_hermes_38, bag, 20, 4
+7189, bag_hermes_39, bag, 20, 4
+7190, bag_hermes_40, bag, 20, 4
+7191, ski_bag_1, bag, 20, 4
+7192, ski_bag_2, bag, 20, 4
+7193, ski_bag_3, bag, 20, 4
+7194, bag_th_1, bag, 20, 4
+7195, bag_th_2, bag, 20, 4
+7196, bag_th_3, bag, 20, 4
+7197, bag_th_4, bag, 20, 4
+7198, bag_th_5, bag, 20, 4
+7199, boombox_1, bag, 20, 4
+7200, boombox_2, accessor00, 20, 4
+7201, boombox_3, accessor00, 20, 4
+7202, skf3, bag, 20, 4
+7203, basket, accessor00, 20, 4
+7204, bag_blue, hat_and_staf, 20, 4
+7205, bag_green, hat_and_staf, 20, 4
+7206, mad_bag, bag, 20, 4
+#backpack
+7207, backpack, bag, 20, 4
+7208, backpack_ram, hat_and_staf, 20, 4
+7209, backpack_gucci_1, bag, 20, 0
+7210, backpack_gucci_2, bag, 20, 0
+7211, backpack_yoda, bag, 20, 0
+7212, banana_cat, backpack, 20, 0
+7213, lumpy_princess, backpack, 20, 0
+7214, angels_backpack, backpack, 20, 0
+#tubing
+7215, tubing_1, hat_and_staf, 20, 0
+7216, tubing_2, hat_and_staf, 20, 0
+7217, tubing_3, hat_and_staf, 20, 0
+7218, tubing_4, hat_and_staf, 20, 0
+7219, tubing_5, hat_and_staf, 20, 0
+7220, tubing_6, hat_and_staf, 20, 0
+#skarf
+7221, skarf_1, scarf, 20, 0
+7222, skarf_2, scarf, 20, 0
+7223, skarf_3, scarf, 20, 0
+7224, skarf_4, scarf, 20, 0
+7225, skarf_5, scarf, 20, 0
+7226, skarf_6, scarf, 20, 0
+7227, skarf_7, scarf, 20, 0
+7228, skarf_10, scarf, 20, 0
+7229, skarf_11, scarf, 20, 0
+7230, skarf_12, scarf, 20, 0
+7231, skarf_13, scarf, 20, 0
+7232, skarf_14, scarf, 20, 0
+7233, skarf_15, scarf, 20, 0
+7234, skarf_16, scarf, 20, 0
+7235, skarf_17, scarf, 20, 0
+7236, skarf_18, scarf, 20, 0
+7237, skarf_19, scarf, 20, 0
+7238, skarf_20, scarf, 20, 0
+#ball
+7239, ball_14th_of_Feb_1, hat_and_staf, 25, 0
+7240, ball_14th_of_Feb_2, hat_and_staf, 25, 0
+7241, ball_14th_of_Feb_3, hat_and_staf, 25, 0
+7242, ball_14th_of_Feb_4, hat_and_staf, 25, 0
+7243, ball_14th_of_Feb_5, hat_and_staf, 25, 0
+7244, ball_14th_of_Feb_6, hat_and_staf, 25, 0
+7245, ball_14th_of_Feb_7, hat_and_staf, 25, 0
+7246, ball_14th_of_Feb_8, hat_and_staf, 25, 0
+7247, ball_14th_of_Feb_9, hat_and_staf, 25, 0
+7248, ball_14th_of_Feb_10, hat_and_staf, 25, 0
+7249, ball_14th_of_Feb_11, hat_and_staf, 25, 0
+7250, ball_14th_of_Feb_12, hat_and_staf, 25, 0
+7251, ball_14th_of_Feb_13, hat_and_staf, 25, 0
+7252, ball_14th_of_Feb_14, hat_and_staf, 25, 0
+7253, ball_14th_of_Feb_15, hat_and_staf, 25, 0
+7254, ball_14th_of_Feb_16, hat_and_staf, 25, 0
+7255, ball_14th_of_Feb_17, hat_and_staf, 25, 0
+7256, ball_14th_of_Feb_18, hat_and_staf, 25, 0
+#flags
+7257, flag_1, hat_and_staf, 25, 0
+7258, flag_2, hat_and_staf, 25, 0
+7259, flag_3, hat_and_staf, 25, 0
+7260, flag_4, hat_and_staf, 25, 0
+7261, flag_5, hat_and_staf, 25, 0
+7262, flag_6, hat_and_staf, 25, 0
+7263, flag_7, hat_and_staf, 25, 0
+7264, flag_8, hat_and_staf, 25, 0
+7265, flag_9, hat_and_staf, 25, 0
+7266, flag_10, hat_and_staf, 25, 0
+7267, flag_11, hat_and_staf, 25, 0
+7268, flag_12, hat_and_staf, 25, 0
+7269, flag_13, hat_and_staf, 25, 0
+7270, flag_14, hat_and_staf, 25, 0
+7271, flag_15, hat_and_staf, 25, 0
+7272, flag_16, hat_and_staf, 25, 0
+7273, flag_17, hat_and_staf, 25, 0
+7274, flag_18, hat_and_staf, 25, 0
+7275, flag_19, hat_and_staf, 25, 0
+#weapons
+7276, weapons_1, accessor00, 25, 0
+7277, weapons_2, accessor00, 25, 0
+7278, weapons_3, accessor00, 25, 0
+7279, weapons_4, accessor00, 25, 0
+7280, weapons_5, accessor00, 25, 0
+7281, weapons_6, accessor00, 25, 0
+7282, weapons_7, accessor00, 25, 0
+7283, weapons_8, accessor00, 25, 0
+#arizona_order
+7284, obj60_rifflecase, obj60, 25, 0
+7285, obj60_mtoolmk2, obj60, 25, 0
+7286, obj60_mmtac50, obj60, 25, 0
+#mask
+7287, mask_1, mask02, 12, 0
+7288, mask_2, mask02, 12, 0
+7289, mask_3, mask02, 12, 0
+7290, mask_4, mask02, 20, 0
+7291, mask_5, mask02, 20, 0
+7292, mask_6, mask02, 20, 0
+7293, mask_9, mask02, 20, 4
+7294, mask_10, mask02, 20, 0
+7295, mask_11, mask02, 20, 4
+7296, mask_12, mask02, 20, 4
+7297, mask_13, mask02, 20, 0
+7298, mask_14, accessor00, 20, 0
+7299, mask_15, mask02, 20, 0
+7300, mask_horse, mask02, 20, 0
+7301, mask_16, mask02, 20, 4
+7302, mask_17, mask02, 20, 0
+7303, med_mask01, mask02, 12, 0
+7304, moustache01cel, accessor00, 6, 0
+7305, moustache02cel, accessor00, 6, 0
+7306, kaneki, mask02, 20, 0
+7307, FIVEMASK07, martAks, 20, 0
+7308, FIVEMASK04, martAks, 20, 0
+7309, FIVEMASK03, martAks, 20, 0
+7310, FIVEMASK02, martAks, 20, 0
+7311, FIVEMASK01, martAks, 20, 0
+7312, FIVEMASK00, martAks, 20, 0
+7313, FIVEMASK05, martAks, 20, 0
+7314, FIVEMASK06, martAks, 20, 0
+#staf
+7315, posox, hat_and_staf, 25, 0
+7316, posox1, hat_and_staf, 25, 0
+7317, posox2, hat_and_staf, 25, 0
+7318, posox3, hat_and_staf, 25, 0
+7319, posox4, hat_and_staf, 25, 0
+7320, posox5, hat_and_staf, 25, 0
+7321, posox6, hat_and_staf, 25, 0
+7322, posox7, hat_and_staf, 25, 0
+7323, posox8, hat_and_staf, 25, 0
+7324, posox9, hat_and_staf, 25, 0
+7325, posox10, hat_and_staf, 25, 0
+7326, posox11, hat_and_staf, 25, 0
+7327, sword_1, hat_and_staf, 25, 0
+7328, sword_2, hat_and_staf, 25, 0
+7329, sword_3, hat_and_staf, 25, 0
+7330, sword_4, hat_and_staf, 25, 0
+7331, poscel_001, hat_and_staf, 25, 0
+7332, poscel_002, hat_and_staf, 25, 0
+7333, poscel_003, hat_and_staf, 25, 0
+7334, lollipop, hat_and_staf, 25, 0
+7335, roses_1, hat_and_staf, 25, 0
+7336, baton, accessor00, 25, 0
+7337, kagune, hat_and_staf, 30, 0
+7338, kirka, accessor00, 25, 0
+#toy
+7339, toy, toy, 25, 0
+7340, toy1, toy, 25, 0
+7341, toy2, toy, 25, 0
+7342, toy3, toy, 25, 0
+7343, toy4, toy, 25, 0
+7344, toy5, toy, 25, 0
+7345, toy6, toy, 25, 0
+7346, toy7, toy, 25, 0
+7347, toy8, toy, 25, 0
+7348, toy9, toy, 25, 0
+7349, toy10, toy, 25, 0
+7350, toy11, toy, 25, 0
+7351, toy12, toy, 25, 0
+7352, toy13, toy, 25, 0
+7353, toy14, toy, 25, 0
+7354, toy15, toy, 25, 0
+7355, amon_1, toy, 25, 0
+7356, amon_2, toy, 25, 0
+7357, amon_3, toy, 25, 0
+7358, amon_4, toy, 25, 0
+7359, amon_5, toy, 25, 0
+7360, amon_6, toy, 25, 0
+7361, amon_7, toy, 25, 0
+7362, amon_8, toy, 25, 0
+7363, amon_9, toy, 25, 0
+7364, amon_10, toy, 25, 0
+7365, amon_11, toy, 25, 0
+7366, amon_12, toy, 25, 0
+7367, ears_stitch, toy, 18, 0
+7368, stitch, toy, 20, 0
+7369, pikachu01, toy, 20, 0
+7370, huggy_wuggy, toy, 25, 0
+7371, kissy_missy, toy, 25, 0
+7372, shark_blue, toy, 25, 0
+7373, shark_pink, toy, 25, 0
+7374, thing_wednesday, toy, 15, 0
+7375, arballoon, toy, 15, 0
+#shield
+7376, shield_1, hat_and_staf, 25, 0
+7377, shield_2, hat_and_staf, 25, 0
+7378, shield_3, hat_and_staf, 25, 0
+7379, shield_4, hat_and_staf, 25, 0
+7380, shield_5, hat_and_staf, 25, 0
+7381, shield_6, hat_and_staf, 25, 0
+7382, shield_7, hat_and_staf, 25, 0
+7383, shield_8, hat_and_staf, 25, 0
+7384, shield_9, hat_and_staf, 25, 0
+7385, shield_10, hat_and_staf, 25, 0
+#hat
+7386, new_Year_hat, hat_and_staf, 18, 4
+7387, hat_1, hat_and_staf, 18, 0
+7388, hat, hat_and_staf, 18, 0
+7389, bear_hat, hat_and_staf, 18, 4
+7390, hat_black, hat_and_staf, 18, 0
+7391, hat_gray, hat_and_staf, 18, 0
+7392, hat_white, hat_and_staf, 18, 0
+7393, beer_hat, toy, 25, 0
+7394, cap_aska, hat_and_staf, 18, 4
+7395, cap_white, hat_and_staf, 18, 0
+7396, cap_rabbit, hat_and_staf, 25, 0
+7397, cat_ears, hat_and_staf, 18, 4
+7398, bunny_ears1, hat_and_staf, 18, 0
+7399, bunny_ears2, hat_and_staf, 18, 0
+7400, bunny_ears3, hat_and_staf, 18, 0
+7401, peria_cel, hat_and_staf, 18, 4
+7402, peria_cel1, hat_and_staf, 18, 4
+7403, rojki_cel, hat_and_staf, 18, 4
+7404, rojki_cel2, hat_and_staf, 18, 4
+7405, rojki_cel3, hat_and_staf, 18, 4
+7406, rojki_cel4, hat_and_staf, 18, 4
+7407, rojki_cel5, hat_and_staf, 18, 4
+7408, cow_hoop, hat_and_staf, 18, 0
+7409, venokcel001, hat_and_staf, 18, 4
+7410, venokcel002, hat_and_staf, 18, 4
+7411, venokcel003, hat_and_staf, 18, 4
+7412, venokcel004, hat_and_staf, 18, 4
+7413, venokcel005, hat_and_staf, 18, 4
+7414, paketcel01, accessor00, 20, 0
+7415, horns, hat_and_staf, 18, 4
+7416, obj01_rim, hat_and_staf, 25, 0
+7417, obj01_rim2, hat_and_staf, 25, 0
+#rabbit_hat
+7418, rab_hat1, rabbit_hat, 18, 0
+7419, rab_hat2, rabbit_hat, 18, 0
+7420, rab_hat3, rabbit_hat, 18, 0
+7421, rab_hat4, rabbit_hat, 18, 0
+7422, rab_hat5, rabbit_hat, 18, 0
+7423, rab_hat6, rabbit_hat, 18, 0
+7424, rab_hat7, rabbit_hat, 18, 0
+7425, rab_hat8, rabbit_hat, 18, 0
+#armor 
+7426, obj_armor_noel1, hat_and_staf, 25, 0
+7427, obj_armor_noel2, hat_and_staf, 25, 0
+7428, obj_armor_noel3, hat_and_staf, 25, 0
+#happy2022
+7429, happyball01, happy2022, 25, 0
+7430, happyball02, happy2022, 25, 0
+7431, happyball03, happy2022, 25, 0
+7432, happyball04, happy2022, 25, 0
+7433, happyball05, happy2022, 25, 0
+7434, happycap02, happy2022, 18, 0
+7435, happycap03, happy2022, 18, 0
+7436, happycap04, happy2022, 18, 0
+7437, happycap05, happy2022, 18, 0
+7438, happycap06, happy2022, 18, 0
+7439, happycap07, happy2022, 18, 0
+#halloween2022
+7440, mask_ghoul, halloween2022, 20, 0
+7441, mask_maniac, halloween2022, 20, 0
+7442, ahs_mask, halloween2022, 20, 0
+7443, mask_anger, halloween2022, 20, 0
+7444, pumpkin_22, halloween2022, 20, 0
+7445, clown_mask, halloween2022, 20, 0
+7446, jacks_mask, halloween2022, 20, 0
+7447, halloween_shovel, halloween2022, 25, 0
+7448, pumpkin_basket, halloween2022, 20, 0
+7449, obj7_metdet, halloween2022, 25, 0
+7450, bone_pickaxe, halloween2022, 22, 0
+7451, obj696_helmet, halloween2022, 22, 0
+7452, obj_lk01, halloween2022, 22, 0
+#Cyberpunk_acc
+7453, cp_glasses, cyberpunk, 6, 4
+7454, cp_helmet_1, cyberpunk, 20, 0
+7455, cp_helmet_2, cyberpunk, 20, 0
+#halloween 2023
+7456, bonewings, halloween2023, 25, 0
+7457, greengoblin, halloween2023, 20, 0
+7458, headaxe, halloween2023, 20, 0
+7459, muertosmask, halloween2023, 20, 0
+7460, pumpkinmask, halloween2023, 25, 0
+7461, soulscythe, halloween2023, 30, 0
+7462, acc_syringe, halloween2023, 25, 0
+7463, voodootoy, halloween2023, 15, 0
+7464, angel_mask, halloween2023, 15, 0
+7465, bat_back, halloween2023, 20, 0
+7466, braid_braid, halloween2023, 15, 0
+7467, pumpkin_girl, halloween2023, 15, 0
+7468, pumpkin_glasses, halloween2023, 15, 0
+7469, pumpkin_head, halloween2023, 20, 0
+7470, wings_bat, halloween2023, 15, 0
+7471, hollowknighttoy, halloween2023, 15, 0
+#snowboard
+7472, snowboard1, snowboard, 25, 0
+7473, snowboard2, snowboard, 25, 0
+7474, snowboard3, snowboard, 25, 0
+7475, snowboard4, snowboard, 25, 0
+7476, snowboard5, snowboard, 25, 0
+7477, snowboard6, snowboard, 25, 0
+7478, snowboard7, snowboard, 25, 0
+#new_year2023
+7479, snow_shield, new_year2023, 25, 0
+7480, obj002_horns, new_year2023, 25, 0
+7481, obj003_elf, new_year2023, 20, 0
+7482, snow_mask, new_year2023, 18, 0
+7483, obj004_hat, new_year2023, 20, 0
+7484, xglass, new_year2023, 10, 0
+7485, rabbit_mask, new_year2023, 20, 0
+7486, rabbit_mask1, new_year2023, 20, 0
+7487, rabbit_mask2, new_year2023, 20, 0
+7488, rabbit_mask3, new_year2023, 20, 0
+7489, rabbit_mask4, new_year2023, 20, 0
+7490, rabbit_mask5, new_year2023, 20, 0
+7491, rabbit_mask6, new_year2023, 20, 0
+7492, mail_bag, accs_new_year23, 20, 0
+7493, weapon_candy, accs_new_year23, 20, 0
+7494, snow_sword, new_year2023, 20, 0
+7495, snow_axe, new_year2023, 20, 0
+7496, obj001_gun1, new_year2023, 25, 0
+7497, xmasgun1, new_year2023, 25, 0
+#ny24
+7498, icesword, acs_ny24, 15, 0
+7499, icefroge, acs_ny24, 18, 0
+7500, backpackcat, acs_ny24, 18, 0
+7501, snowglasses, acs_ny24, 15, 4
+7502, chrisbells, acs_ny24, 15, 0
+7503, chrislantern, acs_ny24, 15, 0
+7504, snowmanmini, acs_ny24, 18, 0
+7505, deerhat, acs_ny24, 20, 0
+7506, penguinbp, acs_ny24, 20, 0
+7507, boxhammer, acs_ny24, 18, 0
+7508, vest2024, acs_ny24, 20, 0
+7509, snowstaff, acs_ny24, 18, 0
+7510, obj57_cracker_1, acs_ny24, 18, 0
+7511, obj57_headband_1, acs_ny24, 18, 0
+7512, obj57_heart_1, acs_ny24, 18, 0
+7513, obj57_moneyface_1, acs_ny24, 18, 0
+7514, obj57_santa_1, acs_ny24, 18, 0
+7515, obj57_tree_1, acs_ny24, 18, 0
+7516, obj57_tree_2, acs_ny24, 18, 0
+7517, obj57_valk_1, acs_ny24, 18, 2097152
+#cosmonautics
+7518, obj62_astrohelm, obj62, 25, 0
+7519, obj62_jp_sssr, obj62, 30, 0
+7520, obj62_alien_toy, obj62, 18, 0
+7521, obj62_bacastronaut, obj62, 18, 0
+7522, obj62_vostok, obj62, 30, 0
+7523, obj62_raygun, obj62, 15, 0
+7524, obj62_telescope, obj62, 25, 0
+7525, obj62_space, obj62, 25, 0
+7526, obj62_buran, obj62, 25, 0
+7527, obj62_bag_rosko, obj62, 18, 0
+7528, obj62_lagann, obj62, 25, 0
+7529, obj62_gagvest, obj62, 25, 0
+7530, obj62_nlobp, obj62, 25, 2097156
+#obj_64
+7531, obj64_rebbit, obj64, 18, 0
+7532, obj64_bunnyhead, obj64, 25, 0
+7533, obj64_chchps, obj64, 25, 0
+7534, obj64_chicken, obj64, 18, 0
+7535, obj64_egghelm, obj64, 18, 0
+7536, obj64_bunny_ball, obj64, 20, 0
+7537, obj64_bh, obj64, 20, 0
+7538, obj64_bunny_toy, obj64, 20, 0
+7539, obj64_hat_bows, obj64, 15, 0
+7540, obj64_korohead, obj64, 25, 0
+7541, obj64_basket_eggs, obj64, 20, 0
+7542, obj64_bunnyhp, obj64, 20, 0
+7543, obj64_rabbit_foot, obj64, 15, 0
+7544, obj64_pokem_togepi, obj64, 15, 0
+7545, obj64_kirk, obj64, 20, 0
+7546, obj64_eggs_chest, obj64, 18, 0
+7547, obj64_bunnymask, obj64, 15, 0
+7548, obj64_shoulders, obj64, 15, 0
+7549, obj64_carrotbp, obj64, 20, 0
+7550, obj64_rabbit_ears, obj64, 20, 0
+#obj66
+7551, obj66_farmer, obj66, 20, 0
+7552, obj66_fastfood, obj66, 20, 0
+7553, obj66_feathers, obj66, 20, 0
+7554, obj66_milk, obj66, 20, 0
+7555, obj66_pine, obj66, 20, 0
+7556, obj66_shark, obj66, 20, 0
+7557, obj66_chicken, obj66, 15, 0
+7558, obj66_grass, obj66, 15, 0
+7559, obj66_monster, obj66, 15, 0
+7560, obj66_mustache, obj66, 15, 0
+7561, obj66_rabbit, obj66, 15, 0
+7562, obj66_snail, obj66, 15, 0
+7563, obj66_straw, obj66, 15, 0
+7564, obj66_birdhat, obj66, 20, 0
+7565, obj66_chickhead, obj66, 20, 0
+7566, obj66_dinohead, obj66, 20, 0
+7567, obj66_fishhat, obj66, 20, 0
+7568, obj66_horncap, obj66, 20, 0
+7569, obj66_orangem, obj66, 20, 0
+7570, obj66_pandahead, obj66, 20, 0
+7571, obj66_ratmask, obj66, 20, 0
+7572, obj66_sharkhelm, obj66, 20, 0
+7573, obj66_tengum, obj66, 20, 0
+7574, obj66_unclem, obj66, 20, 0
+7575, obj66_yellowm, obj66, 20, 0
+7576, obj66_pancake, obj66, 15, 0
+7577, obj66_pangraph, obj66, 15, 0
+7578, obj66_panmark, obj66, 15, 0
+7579, obj66_silencer, obj66, 20, 0
+7580, obj66_scribble, obj66, 20, 0
+7581, obj66_roseform, obj66, 20, 0
+7582, obj66_feline, obj66, 20, 0
+7583, obj66_icecream, obj66, 20, 0
+7584, obj66_pickaxe, obj66, 20, 0
+7585, obj66_hunter, obj66, 20, 0
+7586, obj66_carrot, obj66, 20, 0
+7587, obj66_axe, obj66, 20, 0
+7588, obj66_skull, obj66, 20, 0
+7589, obj66_squatter, obj66, 20, 0
+7590, obj66_brightion, obj66, 20, 0
+7591, obj66_believer, obj66, 20, 0
+7592, obj66_pinata, obj66, 20, 0
+7593, obj66_banana, obj66, 20, 0
+7594, obj66_engineer, obj66, 20, 0
+7595, obj66_loofah, obj66, 20, 0
+7596, obj66_bikerback, obj66, 20, 0
+7597, obj66_bluerab, obj66, 20, 0
+7598, obj66_candys, obj66, 20, 0
+7599, obj66_commando, obj66, 20, 0
+7600, obj66_katanaback, obj66, 20, 0
+7601, obj66_safe, obj66, 20, 0
+7602, obj66_scoop, obj66, 20, 0
+7603, obj66_sushi, obj66, 20, 0
+7604, obj66_toolsbag, obj66, 20, 0
+7605, obj66_anchor, obj66, 20, 0
+7606, obj66_axepink, obj66, 20, 0
+7607, obj66_claw, obj66, 20, 0
+7608, obj66_drum, obj66, 20, 0
+7609, obj66_guitar, obj66, 20, 0
+7610, obj66_hammer, obj66, 20, 0
+7611, obj66_stolb, obj66, 20, 0
+7612, obj66_sword, obj66, 20, 0
+7613, obj66_headsack, obj66, 15, 0
+#obj68
+7614, obj68_visionpro, obj68, 30, 2097156
+7615, obj68_exoback, obj68, 30, 0
+7616, obj68_bulletbelt, obj68, 30, 0
+7617, obj68_icecreame, obj68, 18, 0
+7618, obj68_turtle, obj68, 18, 0
+7619, obj68_flowhat, obj68, 18, 0
+7620, obj68_umbrella, obj68, 18, 0
+7621, obj68_icehat, obj68, 18, 0
+7622, obj68_octopus, obj68, 18, 0
+7623, obj68_catmelon, obj68, 30, 2097156
+7624, obj68_axesummer, obj68, 30, 2097156
+7625, obj68_figoctopus, obj68, 30, 0
+7626, obj68_bbgun, obj68, 30, 0
+7627, obj68_vi, obj68, 30, 0
+7628, obj68_jayce, obj68, 30, 0
+7629, obj68_redmask, obj68, 18, 0
+7630, obj68_stonemask, obj68, 18, 0
+7631, obj68_stoneisl, obj68, 30, 0
+7632, obj68_lava, obj68, 30, 0
+7633, obj68_chip, obj68, 30, 0
+7634, obj68_board, obj68, 30, 0
+7635, obj68_chipglass, obj68, 30, 0
+7636, obj68_dice, obj68, 30, 0
+#obj70
+7637, obj70_watergun, obj70, 25, 0
+7638, obj70_surf, obj70, 25, 0
+7639, obj70_starme, obj70, 20, 0
+7640, obj70_googles, obj70, 15, 4
+7641, obj70_icehead, obj70, 15, 2097156
+7642, obj70_crab, obj70, 20, 4
+7643, obj70_duck, obj70, 20, 1
+7644, obj70_ghost_mask, obj70, 15, 0
+7645, obj70_bag, obj70, 15, 2097156
+7646, obj70_dirt_bp, obj70, 20, 0
+7647, obj70_box, obj70, 20, 0
+7648, obj70_cap, obj70, 15, 0
+7649, obj70_cup, obj70, 25, 0
+7650, obj70_toyback, obj70, 25, 0
+7651, obj70_canister, obj70, 25, 0
+7652, obj70_cans, obj70, 25, 0
+7653, obj70_cbman, obj70, 25, 0
+7654, obj70_mask1, obj70, 25, 0
+7655, obj70_mask2, obj70, 25, 0
+7656, obj70_mask3, obj70, 25, 0
+7657, obj70_bomj1, obj70, 25, 2097156
+7658, obj70_bomj2, obj70, 25, 2097156
+7659, obj70_bomj3, obj70, 25, 2097156
+7660, obj70_shocker, obj70, 25, 0
+7661, obj70_mwh, obj70, 25, 0
+7662, obj70_mwvest, obj70, 25, 0
+7663, obj70_cake, obj70, 25, 0
+7664, obj70_cakehand, obj70, 25, 0
+7665, obj70_anvestgun, obj70, 25, 0
+#obj72
+7666, obj72_hotcap, obj72, 25, 0
+7667, obj72_hotlav, obj72, 25, 0
+7668, obj72_switch, obj72, 25, 0
+7669, obj72_fan, obj72, 25, 0
+7670, obj72_jap_mask, obj72, 25, 0
+7671, obj72_dango, obj72, 25, 0
+7672, obj72_toycat, obj72, 25, 0
+7673, obj72_flashlight, obj72, 25, 2097156
+7674, obj72_glove_1, obj72, 25, 0
+7675, obj72_hammer_1, obj72, 25, 0
+7676, obj72_axe_1, obj72, 25, 0
+#obj74
+7677, obj64_tvhead, obj74, 25, 0
+7678, obj74_googles, obj74, 15, 0
+7679, obj74_circle, obj74, 15, 0
+7680, obj74_maskhello, obj74, 15, 0
+7681, obj74_pump, obj74, 25, 0
+7682, obj74_cloak, obj74, 25, 0
+7683, obj74_rabbit, obj74, 25, 0
+7684, obj74_glass, obj74, 25, 0
+7685, obj74_phead, obj74, 25, 0
+7686, obj74_staffp, obj74, 15, 0
+7687, obj74_wings, obj74, 25, 2097156
+7688, obj75_taverna1, obj74, 25, 0
+7689, obj74_coffin, obj74, 25, 0
+7690, obj74_broom, obj74, 15, 2097156
+7691, obj74_hat, obj74, 25, 0
+7692, obj74_weapon, obj74, 25, 0
+7693, obj74_head, obj74, 25, 0
+7694, obj74_sholder, obj74, 15, 0
+7695, obj74_back, obj74, 15, 0
+7696, obj74_deadcat, obj74, 15, 0
+7697, obj74_doll, obj74, 15, 0
+7698, obj74_toythief, obj74, 25, 0
+7699, obj74_mask_wing, obj74, 25, 0
+7700, obj74_maskblack, obj74, 25, 0
+7701, obj74_masksilver, obj74, 15, 0
+7702, obj74_spine, obj74, 25, 0
+7703, obj74_maskinv, obj74, 15, 2097156
+7704, obj74_sandstone, obj74, 25, 0
+7705, obj74_protonpack, obj74, 25, 2097156
+7706, obj74_camera, obj74, 15, 0
+#obj76 
+7707, obj76_aegis1, obj76, 25, 0
+7708, obj76_shb, obj76, 15, 0
+7709, obj76_rapier, obj76, 15, 0
+7710, obj76_desol, obj76, 15, 0
+7711, obj76_aghanim, obj76, 18, 0
+7712, obj76_aegis, obj76, 25, 0
+7713, obj76_bfury, obj76, 25, 0
+7714, obj76_blinkdag, obj76, 15, 0
+7715, obj76_radiance, obj76, 25, 0
+7716, obj76_shiva, obj76, 20, 2097156
+7717, obj76_hook, obj76, 15, 0
+7718, obj76_basher, obj76, 25, 0
+7719, obj76_sword_wk, obj76, 20, 0
+7720, obj76_flashlight, obj76, 18, 0
+7721, obj76_marci, obj76, 20, 0
+7722, obj76_scarf, obj76, 18, 0
+7723, obj76_midas, obj76, 18, 0
+7724, obj76_hammer, obj76, 20, 0
+7725, obj76_shoulpads, obj76, 18, 0
+7726, obj76_ringbox, obj76, 20, 0
+7727, obj76_void, obj76, 20, 0
+7728, obj76_button_left, obj76, 15, 0
+7729, obj76_button_right, obj76, 15, 0
+7730, obj76_dbag, obj76, 20, 0
+7731, obj76_mpanda, obj76, 15, 0
+7732, obj76_swords, obj76, 20, 0
+7733, obj76_chill, obj76, 20, 0
+7734, obj76_goblinp, obj76, 20, 0
+7735, obj76_bag, obj76, 20, 0
+7736, obj76_snowball, obj76, 15, 0
+7737, obj76_wreath, obj76, 20, 2097156
+7738, obj76_cap, obj76, 20, 2097156
+7739, obj76_backpack, obj76, 20, 0
+7740, obj76_axe, obj76, 20, 0
+#bp_shrek
+7741, shrekbackpack, acs_shrek, 20, 0
+7742, shrekbackpack1, acs_shrek, 20, 0
+7743, ogresign, acs_shrek, 20, 0
+7744, chainshrek, acs_shrek, 18, 0
+7745, pusshat, acs_shrek, 20, 0
+7746, swordcat, acs_shrek, 18, 0
+7747, shrekvest, acs_shrek, 20, 0
+7748, shrekhelm, acs_shrek, 20, 0
+7749, frogballoon, acs_shrek, 25, 0
+7750, charminghorse, acs_shrek, 25, 0
+7751, blindmice, acs_shrek, 20, 0
+7752, donkeyhead, acs_shrek, 25, 0
+7753, bigforkshrek, acs_shrek, 20, 0
+7754, storybook, acs_shrek, 15, 0
+#bp_rick
+7755, rickhead1, acs_rick, 20, 0
+7756, toyrick, acs_rick, 18, 0
+7757, cucumberric, acs_rick, 20, 0
+7758, rickbackpack, acs_rick, 20, 0
+7759, guitarrick, acs_rick, 20, 0
+7760, rnmvest, acs_rick, 20, 0
+7761, mindhelmet, acs_rick, 20, 4
+#lavki
+7762, lavkarickbp1, acs_lavki, 20, 0
+7763, lavkarickbp2, acs_lavki, 20, 0
+7764, lavkashrekbp1, acs_lavki, 20, 0
+7765, lavkashrekbp2, acs_lavki, 20, 0
+7766, obj60_standdotaacc, acs_lavki, 20, 0
+#controller
+7767, controller22, lambert, 20, 0
+#casual_acc
+7768, burgerhat, casual_acc12_22, 25, 0
+7769, shithead, casual_acc12_22, 25, 0
+7770, bkisshit, casual_acc12_22, 30, 0
+7771, vetementscap, casual_acc12_22, 18, 0
+7772, adidsacap, casual_acc12_22, 18, 0
+7773, starbuckscap, casual_acc12_22, 18, 0
+7774, tiktokcap, casual_acc12_22, 18, 0
+7775, tiktokcap2, casual_acc12_22, 18, 0
+7776, chaosblades, casual_acc12_22, 25, 0
+7777, chaosbladeleft, casual_acc12_22, 25, 0
+7778, chaosbladeright, casual_acc12_22, 25, 0
+7779, sblade, casual_acc12_22, 12, 0
+7780, shinobihelmet, casual_acc12_22, 20, 0
+7781, arcreactor, casual_acc12_22, 16, 0
+7782, pepe, casual_acc12_22, 20, 0
+7783, pepe2, casual_acc12_22, 20, 0
+7784, motherland_flag, casual_acc12_22, 25, 0
+7785, helmet_horns, casual_acc12_22, 25, 0
+7786, cyborg_mask, casual_acc12_22, 25, 0
+7787, mask_china, casual_acc12_22, 20, 0
+7788, mask_horns, casual_acc12_22, 20, 0
+7789, skull_mask, casual_acc12_22, 20, 0
+7790, military_backpack, casual_acc12_22, 25, 0
+7791, mask_tobi, casual_acc12_22, 18, 0
+7792, mask_tobi1, casual_acc12_22, 18, 0
+7793, bulbasaur, casual_acc12_22, 18, 0
+7794, mask_shrek, casual_acc12_22, 20, 4
+7795, gaara_barrel, casual_acc12_22, 25, 0
+7796, shiba_inu, casual_acc12_22, 18, 0
+7797, berserker_sword, casual_acc12_22, 25, 0
+7798, groot_mini, casual_acc12_22, 18, 0
+7799, motorcycle_helmet_1, acc_helmet, 20, 0
+7800, motorcycle_helmet_2, acc_helmet, 20, 0
+7801, motorcycle_helmet_3, acc_helmet, 20, 0
+7802, rake_01, casual_acc12_22, 25, 0
+7803, cleaver, casual_acc12_22, 25, 0
+#glasses_adm
+7804, adminglasses1, casual_acc12_22, 12, 0
+7805, adminglasses2, casual_acc12_22, 12, 0
+7806, adminglasses3, casual_acc12_22, 12, 0
+7807, adminglasses4, casual_acc12_22, 12, 0
+7808, adminglasses5, casual_acc12_22, 12, 0
+7809, adminglasses6, casual_acc12_22, 12, 0
+7810, adminglasses7, casual_acc12_22, 12, 0
+#admin_acc
+7811, steampunkhat, casual_acc12_22, 18, 0
+7812, adminvest, casual_acc12_22, 30, 0
+7813, loudspeaker, casual_acc12_22, 20, 0
+7814, boxerban, casual_acc12_22, 25, 0
+7815, hummerban, casual_acc12_22, 25, 0
+7816, adminhand, casual_acc12_22, 25, 0
+7817, chain_admin, admins_acc, 18, 0
+7818, patch_adm_patch, admins_acc, 20, 0
+7819, chain_schemer, admins_acc, 18, 0
+7820, movie_firecracker, admins_acc, 20, 0
+7821, helmet_admin, admins_acc, 25, 0
+#caps
+7822, capacc1, kep, 18, 0
+7823, capacc2, kep, 18, 0
+7824, capacc3, kep, 18, 0
+7825, capacc4, kep, 18, 0
+7826, capacc5, kep, 18, 0
+7827, capacc6, kep, 18, 0
+7828, capsiko1, kep, 18, 0
+7829, capsiko2, kep, 18, 0
+7830, capsiko3, kep, 18, 0
+7831, capsiko4, kep, 18, 0
+7832, capsiko5, kep, 18, 0
+7833, capsiko6, kep, 18, 0
+7834, capsiko7, kep, 18, 0
+7835, capsiko8, kep, 18, 0
+#helmet
+7836, acchelmet1, acc_helmet, 18, 0
+7837, acchelmet2, acc_helmet, 18, 0
+7838, acchelmet3, acc_helmet, 18, 0
+7839, acchelmet4, acc_helmet, 18, 0
+7840, acchelmet5, acc_helmet, 18, 0
+7841, acchelmet6, acc_helmet, 18, 0
+7842, acchelmet7, acc_helmet, 18, 0
+7843, acchelmet8, acc_helmet, 18, 0
+7844, acchelmet9, acc_helmet, 18, 0
+7845, acchelmet10, acc_helmet, 18, 0
+7846, acchelmet11, acc_helmet, 18, 0
+7847, acchelmet12, acc_helmet, 18, 0
+7848, acchelmet13, acc_helmet, 18, 0
+7849, acchelmet14, acc_helmet, 18, 0
+7850, acchelmet15, acc_helmet, 18, 0
+7851, acchelmet16, acc_helmet, 18, 0
+7852, acchelmet17, acc_helmet, 18, 0
+7853, acchelmet18, acc_helmet, 18, 0
+7854, acchelmet19, acc_helmet, 18, 0
+7855, acchelmet20, acc_helmet, 18, 0
+#hatcowboy
+7856, hatcowboy1, hatcowboy, 20, 0
+7857, hatcowboy2, hatcowboy, 20, 0
+7858, hatcowboy3, hatcowboy, 20, 0
+7859, hatcowboy4, hatcowboy, 20, 0
+7860, hatcowboy5, hatcowboy, 20, 0
+#backpack
+7861, reckzk00, backpack, 20, 0
+7862, reckzk01, backpack, 20, 0
+7863, reckzk02, backpack, 20, 0
+7864, reckzk03, backpack, 20, 0
+7865, reckzk04, backpack, 20, 0
+#headphones
+7866, headphonesneck1, hat_and_staf, 18, 0
+7867, headphonesneck2, hat_and_staf, 18, 0
+7868, headphonesneck3, hat_and_staf, 18, 0
+7869, headphonesneck4, hat_and_staf, 18, 0
+7870, headphonesneck5, hat_and_staf, 18, 0
+7871, headsetacc1, hat_and_staf, 18, 0
+7872, headsetacc2, hat_and_staf, 18, 0
+7873, headsetacc3, hat_and_staf, 18, 0
+7874, headsetacc4, hat_and_staf, 18, 0
+7875, headsetacc5, hat_and_staf, 18, 0
+#head_panam
+7876, head_panam_1, head_panam, 20, 0
+7877, head_panam_2, head_panam, 20, 0
+7878, head_panam_3, head_panam, 20, 0
+7879, head_panam_4, head_panam, 20, 0
+7880, head_panam_5, head_panam, 20, 0
+7881, acc10_pnm_1, head_panam, 20, 0
+7882, acc10_pnm_2, head_panam, 20, 0
+7883, acc10_pnm_3, head_panam, 20, 0
+7884, acc10_pnm_4, head_panam, 20, 0
+7885, acc10_pnm_5, head_panam, 20, 0
+#bars
+7886, bars00, bag, 18, 0
+7887, bars01, bag, 18, 0
+7888, bars02, bag, 18, 0
+7889, bars03, bag, 18, 0
+7890, bars04, bag, 18, 0
+7891, bars05, aksTXD3, 18, 0
+#star_wars
+7892, jedi_helmet, star_wars2023, 25, 0
+7893, stormtrooper_helmet, star_wars2023, 25, 0
+7894, lightsaber, star_wars2023, 20, 0
+7895, starvars_helmet, star_wars2023, 25, 0
+7896, c3po, star_wars2023, 25, 0
+7897, chebacca, star_wars2023, 25, 0
+7898, jediblue, star_wars2023, 20, 0
+7899, jedigreen, star_wars2023, 20, 0
+7900, jediorange, star_wars2023, 20, 0
+7901, jedipink, star_wars2023, 20, 0
+7902, mandoriffle, star_wars2023, 25, 0
+7903, darksaber, star_wars2023, 20, 0
+#bulletproof_vest
+7904, uppr_2_u, uppr_u_txd, 30, 0
+7905, uppr_3_u, uppr_u_txd, 30, 0
+7906, uppr_4_u, uppr_u_txd, 30, 0
+7907, uppr_5_u, uppr_u_txd, 30, 0
+7908, uppr_1_u, uppr_u_txd, 30, 0
+#HotLine_Miami_mask
+7909, hlm_rooster, mask02, 25, 0
+7910, hlm_corey, mask02, 25, 0
+7911, hlm_panther, mask02, 25, 0
+7912, hlm_tigr, mask02, 25, 0
+#helmet_pabg
+7913, helmet_pabg01, acc_helmet, 20, 0
+7914, helmet_pabg02, acc_helmet, 20, 0
+7915, helmet_pabg03, acc_helmet, 20, 0
+7916, helmet_pabg04, acc_helmet, 20, 0
+7917, helmet_pabg05, acc_helmet, 20, 0
+7918, helmet_pabg06, acc_helmet, 20, 0
+#acc_of_ancient_russia 
+7919, fur_cape, acc_ancient_russia, 30, 0
+7920, shield_23, acc_ancient_russia, 30, 0
+7921, kokoshnik_01, acc_ancient_russia, 20, 4
+7922, crow_bird, acc_ancient_russia, 20, 0
+7923, spear, acc_ancient_russia, 20, 0
+7924, sword_23, acc_ancient_russia, 20, 0
+7925, onion, acc_ancient_russia, 20, 0
+7926, metal_helmet, acc_ancient_russia, 20, 0
+7927, flask, acc_ancient_russia, 18, 0
+7928, quiver, acc_ancient_russia, 20, 4
+7929, balalaika, acc_ancient_russia, 20, 0
+7930, gusli, acc_ancient_russia, 20, 0
+7931, maxe1, acc_ancient_russia, 20, 0
+7932, maxe2, acc_ancient_russia, 20, 0
+7933, mhelmet1, acc_ancient_russia, 18, 0
+7934, mhelmet2, acc_ancient_russia, 18, 0
+7935, mmace, acc_ancient_russia, 18, 0
+7936, mshield1, acc_ancient_russia, 23, 0
+7937, mshield2, acc_ancient_russia, 23, 0
+7938, msword, acc_ancient_russia, 18, 0
+7939, ivanhat, acc_ancient_russia, 18, 0
+#scooby_doo
+7940, scooby_doo_backpack, scooby_doo, 20, 0
+7941, scooby_backpack, scooby_doo, 20, 0
+7942, scooby_doo_bag, scooby_doo, 18, 0
+7943, scooby_doo_cap, scooby_doo, 18, 0
+7944, scooby_doo_collar, scooby_doo, 18, 0
+#summer_2023
+7945, tentacles, summer_2023, 30, 0
+7946, thanos_glove, summer_2023, 18, 0
+7947, raincoat_ds, summer_2023, 20, 0
+7948, axebass, summer_2023, 20, 0
+7949, daftpunk, summer_2023, 20, 0
+7950, devilfork, summer_2023, 25, 0
+7951, headcrab, summer_2023, 20, 0
+7952, predatorhead, summer_2023, 20, 0
+7953, regbp1, summer_2023, 15, 0
+7954, steamcollar, summer_2023, 25, 4
+7955, zabimaru, summer_2023, 20, 0
+7956, supreme_backpack, summer_2023, 20, 0
+7957, suitcase_stickers, summer_2023, 20, 0
+7958, samurai_hat, summer_2023, 20, 0
+7959, samurai_backpack, summer_2023, 20, 0
+7960, red_backpack, summer_2023, 20, 0
+7961, hover_board, summer_2023, 20, 0
+7962, hatter_hat, summer_2023, 20, 0
+7963, glasses_sequins, summer_2023, 18, 4
+7964, glasses_kenzo, summer_2023, 18, 4
+7965, glasses_flamingo, summer_2023, 18, 4
+7966, fox_mask, summer_2023, 20, 0
+7967, fire_glasses, summer_2023, 18, 4
+7968, diadem_of_the_sun, summer_2023, 20, 0
+7969, diadem_butterfly, summer_2023, 20, 0
+7970, cow_backpack, summer_2023, 20, 0
+7971, bat_glasses, summer_2023, 18, 4
+7972, backpack_with_lid_1, summer_2023, 20, 0
+7973, backpack_with_lid, summer_2023, 20, 0
+7974, air_balloon_1, summer_2023, 25, 4
+7975, air_balloon_2, summer_2023, 25, 4
+7976, air_balloon_3, summer_2023, 25, 4
+7977, air_balloon_4, summer_2023, 25, 4
+7978, air_balloon_5, summer_2023, 25, 4
+7979, air_balloon_6, summer_2023, 25, 4
+7980, air_balloon_7, summer_2023, 25, 4
+7981, air_balloon_8, summer_2023, 25, 0
+7982, air_balloon_9, summer_2023, 25, 0
+7983, air_balloon_11, summer_2023, 25, 0
+7984, air_balloon_12, summer_2023, 25, 0
+7985, air_balloon_13, summer_2023, 25, 0
+7986, air_balloon_14, summer_2023, 25, 0
+7987, air_balloon_15, summer_2023, 25, 0
+7988, doomgun, summer_2023, 25, 0
+7989, haishammer, summer_2023, 25, 0
+7990, arizonavest, summer_2023, 25, 0
+7991, funvest1, summer_2023, 25, 0
+7992, funvest2, summer_2023, 25, 0
+7993, funvest3, summer_2023, 25, 0
+7994, funvest4, summer_2023, 25, 0
+7995, funvest5, summer_2023, 25, 0
+7996, funvest6, summer_2023, 25, 0
+7997, funvest7, summer_2023, 25, 0
+7998, funvest8, summer_2023, 25, 0
+7999, hlvest, summer_2023, 25, 0
+8000, punishervest, summer_2023, 25, 0
+8001, bdglass, summer_2023, 25, 0
+8002, backpackroll, summer_2023, 25, 0
+8003, sword_guardian_time, summer_2023, 25, 0
+8004, pip_boy, summer_2023, 25, 0
+8005, astronauthelm, summer_2023, 25, 0
+8006, ffhelmet, summer_2023, 25, 0
+8007, gretsch, summer_2023, 25, 0
+8008, killsword, summer_2023, 25, 0
+8009, robothelmet, summer_2023, 25, 0
+8010, unicornballon, summer_2023, 25, 0
+8011, wmhelmet, summer_2023, 25, 0
+8012, advancebp1, summer_2023, 25, 0
+8013, advancebp2, summer_2023, 25, 0
+8014, advest1, summer_2023, 25, 0
+8015, advest2, summer_2023, 25, 0
+8016, diamondbp1, summer_2023, 25, 0
+8017, diamondbp2, summer_2023, 25, 0
+8018, diamondvest1, summer_2023, 25, 0
+8019, diamondvest2, summer_2023, 25, 0
+8020, calendar_03_09, summer_2023, 25, 0
+#barbie
+8021, bag_barbie, acc_barbie, 20, 0
+8022, bag_barbie_1, acc_barbie, 20, 0
+8023, barbie_backpack_1, acc_barbie, 25, 0
+8024, barbie_backpack_2, acc_barbie, 25, 0
+8025, glasses_barbie, acc_barbie, 18, 4
+8026, sun_hat, acc_barbie, 20, 0
+#
+#acc_vts
+#
+8027, vivov25, smartphones, 8, 0
+8028, 13promax1, smartphones, 8, 0
+8029, 13promax2, smartphones, 8, 0
+8030, 13promax3, smartphones, 8, 0
+8031, 13promax4, smartphones, 8, 0
+8032, 13promax5, smartphones, 8, 0
+8033, 14promax1, smartphones, 8, 0
+8034, 14promax2, smartphones, 8, 0
+8035, 14promax3, smartphones, 8, 0
+8036, 14promax4, smartphones, 8, 0
+8037, asusrog, smartphones, 8, 0
+8038, gpixel, smartphones, 8, 0
+8039, honor, smartphones, 8, 0
+8040, mate50, smartphones, 8, 0
+8041, mi12t, smartphones, 8, 0
+8042, mi12ultra, smartphones, 8, 0
+8043, motoedge, smartphones, 8, 0
+8044, nothingp, smartphones, 8, 0
+8045, oppox5, smartphones, 8, 0
+8046, pocof4, smartphones, 8, 0
+8047, s23ultra, smartphones, 8, 0
+8048, sonyxperia, smartphones, 8, 0
+#
+8049, carrotsword, easter_a, 20, 0
+8050, easterback, easter_a, 20, 0
+8051, eastercake, easter_a, 20, 0
+8052, eggbasket, easter_a, 20, 0
+8053, rabbitears1, easter_a, 18, 0
+8054, rabbitears2, easter_a, 18, 0
+8055, rabbitears3, easter_a, 18, 0
+8056, xbvest, easter_a, 30, 0
+8057, xbvest1, easter_a, 30, 0
+8058, xbvest2, easter_a, 30, 0
+8059, xbvest3, easter_a, 30, 0
+#
+#shop_acc
+8060, facemask1, shop_bandanas, 20, 0
+8061, facemask2, shop_bandanas, 20, 0
+8062, facemask3, shop_bandanas, 20, 0
+8063, facemask4, shop_bandanas, 20, 0
+8064, facemask5, shop_bandanas, 20, 0
+8065, facemask6, shop_bandanas, 20, 0
+8066, facemask7, shop_bandanas, 20, 0
+8067, facemask8, shop_bandanas, 20, 0
+8068, facemask9, shop_bandanas, 20, 0
+8069, facemask10, shop_bandanas, 20, 0
+#glasses
+8070, circleglass, casual_acc12_22, 15, 0
+8071, rbaviators, casual_acc12_22, 15, 0
+#
+#brands
+8072, fredback, brandsacc, 25, 0
+8073, fredbag, brandsacc, 25, 0
+8074, fredcap, brandsacc, 25, 0
+8075, gucciback, brandsacc, 25, 0
+8076, guccibag, brandsacc, 25, 0
+8077, guccicap, brandsacc, 25, 0
+8078, lvback, brandsacc, 25, 0
+8079, lvbag, brandsacc, 25, 0
+8080, lvcap, brandsacc, 25, 0
+8081, bag_prem1, brandsacc, 25, 0
+8082, bag_prem2, brandsacc, 25, 0
+8083, bag_prem3, brandsacc, 25, 0
+8084, bag_prem4, brandsacc, 25, 0
+8085, bag_prem5, brandsacc, 25, 0
+8086, bag_prem6, brandsacc, 25, 0
+8087, bars005, brandsacc, 25, 0
+8088, bars006, brandsacc, 25, 0
+8089, cap_stone_island, brandsacc, 25, 0
+8090, glasses_8bit, brandsacc, 25, 4
+8091, glasses_balenciaga, brandsacc, 25, 4
+8092, head_panam_6, brandsacc, 25, 0
+8093, head_panam_7, brandsacc, 25, 0
+8094, heart_glasses, brandsacc, 25, 4
+8095, bars007, brandsacc, 25, 0
+8096, cap_gucci, brandsacc, 25, 0
+#guitars
+8097, gibsonlp, gutAks, 25, 0
+8098, gibsonsg, gutAks, 25, 0
+8099, telecaster, gutAks, 25, 0
+8100, acoustic1, gutAks, 25, 0
+8101, acoustic2, gutAks, 25, 0
+8102, acoustic3, gutAks, 25, 0
+#HotLine Miami
+8103, hlm_chicken, mask02, 20, 0
+8104, hlm_cobra, mask02, 20, 0
+8105, hlm_owl, mask02, 20, 0
+#hiking backpacks
+8106, hiking_bag1, backpack, 25, 0
+8107, hiking_bag2, backpack, 25, 0
+8108, hiking_bag3, backpack, 25, 0
+8109, hiking_bag4, backpack, 25, 0
+8110, hiking_bag5, backpack, 25, 0
+8111, hiking_bag6, backpack, 25, 0
+#backpacks
+8112, bmo, backpack, 25, 0
+8113, bp_owl, backpack, 25, 0
+8114, bp_shark, backpack, 25, 0
+# money_bags
+8115, moneybag1, moneybags, 25, 0
+8116, moneybag2, moneybags, 25, 0
+8117, moneybag3, moneybags, 25, 0
+#donate_shop
+8118, anglerfish, donateshop, 25, 0
+8119, bigbacksword, donateshop, 25, 0
+8120, candlehat, donateshop, 25, 0
+8121, chainsawman, donateshop, 25, 0
+8122, davinchiwings, donateshop, 25, 0
+8123, energypack, donateshop, 25, 0
+8124, fortaxe, donateshop, 25, 0
+8125, haganezuka, donateshop, 25, 0
+8126, hookmodern, donateshop, 25, 0
+8127, medbackpack, donateshop, 25, 0
+8128, onimask, donateshop, 25, 0
+8129, regbackpack, donateshop, 25, 0
+8130, samhelmet, donateshop, 25, 0
+8131, shashleek, donateshop, 25, 0
+#arizona_thematic_acc
+8132, akatsukibp, arizona_accpack, 15, 0
+8133, antmanhelmet, arizona_accpack, 20, 0
+8134, aotbacklogo, arizona_accpack, 10, 0
+8135, aotbackpack, arizona_accpack, 15, 0
+8136, aotblade, arizona_accpack, 15, 0
+8137, aotspear, arizona_accpack, 15, 0
+8138, bojack, arizona_accpack, 25, 0
+8139, cartman, arizona_accpack, 10, 0
+8140, dnbackpack, arizona_accpack, 15, 0
+8141, dollwd, arizona_accpack, 15, 0
+8142, dpkatanas, arizona_accpack, 15, 0
+8143, duffhummer, arizona_accpack, 25, 0
+8144, gfbackpack, arizona_accpack, 15, 0
+8145, gruncle, arizona_accpack, 15, 0
+8146, kashirahead, arizona_accpack, 15, 4
+8147, kenny, arizona_accpack, 10, 0
+8148, kyle, arizona_accpack, 10, 0
+8149, marvelbp, arizona_accpack, 15, 0
+8150, narutobp, arizona_accpack, 15, 0
+8151, ninetails, arizona_accpack, 20, 0
+8152, noface, arizona_accpack, 15, 0
+8153, odm, arizona_accpack, 20, 0
+8154, samehada, arizona_accpack, 25, 0
+8155, sgbackpack, arizona_accpack, 15, 0
+8156, sgchibi1, arizona_accpack, 10, 0
+8157, sgchibi2, arizona_accpack, 10, 0
+8158, sgchibi3, arizona_accpack, 10, 0
+8159, spiritedawaybp, arizona_accpack, 15, 0
+8160, stan, arizona_accpack, 10, 0
+8161, stbackpack, arizona_accpack, 15, 0
+8162, stcap, arizona_accpack, 15, 0
+8163, stormbreaker, arizona_accpack, 25, 0
+8164, sulfuras, arizona_accpack, 25, 0
+8165, wdbackpack, arizona_accpack, 15, 0
+8166, wolfmedal, arizona_accpack, 10, 0
+8167, vestaot, arizona_accpack, 10, 0
+8168, vestaway, arizona_accpack, 10, 0
+8169, vestbojack, arizona_accpack, 10, 0
+8170, vestdn, arizona_accpack, 10, 0
+8171, vestgf, arizona_accpack, 10, 0
+8172, vesthorde, arizona_accpack, 10, 0
+8173, vestmarvel, arizona_accpack, 10, 0
+8174, vestmk, arizona_accpack, 10, 0
+8175, vestsg, arizona_accpack, 10, 0
+8176, vestsimp, arizona_accpack, 10, 0
+8177, vestsp, arizona_accpack, 10, 0
+8178, vestuchiha, arizona_accpack, 10, 0
+8179, vestwd, arizona_accpack, 10, 0
+#Transformers
+8180, bbbackpack, transformers, 20, 0
+8181, bbhelmet_bbhelmet, transformers, 20, 0
+8182, optimushelmet, transformers, 20, 0
+8183, optimustoy, transformers, 10, 0
+8184, starsaber, transformers, 20, 0
+8185, windblade, transformers, 30, 0
+#BattlePass
+8186, bomjgangneck, bomjgang, 20, 0
+8187, cbcamera, bomjgang, 15, 0
+8188, cbgun, bomjgang, 15, 0
+8189, cbshoulders, bomjgang, 15, 0
+8190, cbsign2, bomjgang, 15, 0
+8191, cbukulele, bomjgang, 20, 0
+8192, cbwings, bomjgang, 30, 0
+8193, beer_cap, bomjgang, 20, 0
+8194, camera_graffiti, bomjgang, 20, 0
+8195, graffiti_backpack, bomjgang, 20, 0
+8196, graffiti_bag, bomjgang, 20, 0
+8197, graffiti_bits, bomjgang, 20, 0
+8198, shoulder_pads, bomjgang, 20, 0
+#monocycle
+8199, monocycle, monocycle, 30, 0
+#donation gifts
+8200, obj60_lvbox, donationgift, 25, 0
+8201, obj60_moneybag, donationgift, 25, 0
+8202, obj60_skullgold, donationgift, 15, 0
+#acc_Boris
+#
+#accshoppanap
+8203, acc10_mask_1, obj10_hell_acc, 18, 0
+8204, acc10_mask_2, obj10_hell_acc, 18, 0
+8205, bit00, lambert, 20, 0
+8206, bit01, lambert, 20, 0
+8207, bit02, lambert, 20, 0
+8208, bit03, lambert, 20, 0
+8209, bit04, lambert, 20, 0
+8210, acc_glasses01, aksTXD, 12, 0
+8211, glasses02, aksTXD, 12, 0
+8212, acc_glasses03, aksTXD, 12, 0
+8213, acc_glasses04, aksTXD, 12, 0
+8214, glasses05, aksTXD, 12, 0
+8215, glasses06, aksTXD, 12, 0
+8216, glasses07, aksTXD, 12, 0
+8217, glasses08, aksTXD, 12, 0
+8218, racing_arz0, raicing_txd, 20, 0
+8219, racing_arz1, raicing_txd, 20, 0
+8220, racing_arz3, raicing_txd, 20, 0
+8221, racing_arz2, raicing_txd, 20, 0
+8222, racing_arz4, raicing_txd, 20, 0
+8223, racing_arz5, raicing_txd, 20, 0
+8224, racing_arz6, raicing_txd, 20, 0
+8225, racing_arz7, raicing_txd, 20, 0
+8226, racing_arz8, raicing_txd, 20, 0
+8227, racing_arz9, raicing_txd, 20, 0
+8228, racing_arz10, raicing_txd, 20, 0
+8229, racing_arz11, raicing_txd, 20, 0
+8230, racing_arz12, raicing_txd, 20, 0
+8231, racing_arz13, raicing_txd, 20, 0
+8232, racing_arz14, raicing_txd, 20, 0
+8233, racing_arz15, raicing_txd, 20, 0
+8234, doska04, martAks, 25, 0
+8235, doska03, martAks, 25, 0
+8236, doska02, martAks, 25, 0
+8237, doska01, martAks, 25, 0
+8238, doska00, martAks, 25, 0
+8239, bslap04, bslap, 18, 0
+8240, bslap03, bslap, 18, 0
+8241, bslap02, bslap, 18, 0
+8242, bslap01, bslap, 18, 0
+8243, bslap00, bslap, 18, 0
+8244, caseTikva, helloween, 20, 0
+8245, caseTikva_1, helloween, 20, 0
+8246, caseTikva_2, helloween, 20, 0
+8247, svetAks, helloween, 20, 0
+8248, mask11, mask2100, 18, 0
+8249, mask22, mask2100, 18, 0
+8250, mask33, mask2100, 18, 0
+8251, mask44, mask2100, 18, 0
+8252, mask2100, mask2100, 18, 0
+8253, head_h_11, aksTXD3, 20, 2097152
+8254, head_h_10, aksTXD3, 20, 0
+8255, head_h_9, aksTXD3, 20, 0
+8256, head_h_8, aksTXD3, 20, 0
+8257, head_h_7, aksTXD3, 20, 0
+8258, head_h_6, aksTXD3, 20, 0
+8259, head_h_5, aksTXD3, 20, 0
+8260, head_h_4, aksTXD3, 20, 0
+8261, head_h_3, aksTXD3, 20, 0
+8262, head_h_2, aksTXD3, 20, 0
+8263, guitarAks, helloween, 20, 0
+8264, rogiAks, helloween, 18, 0
+8265, AirAks00, balloon_texts, 18, 2097152
+8266, AirAks01, balloon_texts, 18, 2097152
+8267, AirAks02, balloon_texts, 18, 2097152
+8268, AirAks03, balloon_texts, 18, 2097152
+8269, AirAks04, balloon_texts, 18, 2097152
+8270, AirAks05, balloon_texts, 18, 2097152
+8271, AirAks06, balloon_texts, 18, 2097152
+8272, hammer_23, helloween, 20, 0
+8273, guccicase, aksTXD2, 20, 0
+8274, luvicase, aksTXD2, 20, 0
+8275, luvitoncase, aksTXD2, 20, 0
+#delivery
+8276, deliv_objs_1, aksTXD2, 20, 0
+8277, deliv_objs_2, kep, 20, 0
+8278, gut00, gutAks, 25, 0
+8279, gut01, gutAks, 25, 0
+8280, gut02, gutAks, 25, 0
+8281, gut03, gutAks, 25, 0
+8282, gut04, gutAks, 25, 0
+8283, ADIDAScase, CASEaks, 20, 0
+8284, NIKEcase, CASEaks, 20, 0
+8285, bandAX03, bandAX, 18, 0
+8286, bandAX02, bandAX, 18, 0
+8287, bandAX01, bandAX, 18, 0
+8288, bandAX00, bandAX, 18, 0
+8289, bandAX04, bandAX, 18, 0
+8290, bandAX05, bandAX, 18, 0
+8291, obj2_hat_1, bandAX, 18, 0
+8292, obj2_hat_1a, bandAX, 18, 0
+8293, obj2_hat_1b, bandAX, 18, 0
+8294, obj2_hat_1c, bandAX, 18, 0
+8295, obj2_hat_1d, bandAX, 18, 0
+8296, dpsjilet, dpsjilet, 30, 0
+#
+8297, cl1_hat_1, dimAks, 20, 0
+8298, cl1_hat_1a, dimAks, 20, 0
+8299, cl1_scarf_1, dimAks, 20, 0
+8300, cl1_scarf_1a, dimAks, 20, 0
+8301, cl1_sani_1, dimAks, 20, 0
+8302, cl1_snowman_1, dimAks, 20, 0
+8303, cl1_bag_1, dimAks, 20, 0
+8304, cl1_bag_1a, dimAks, 20, 0
+8305, cl1_beard_1, dimAks, 12, 0
+8306, cl1_candy_1, dimAks, 20, 0
+8307, obj4_hat_1, dimAks, 18, 0
+8308, obj4_hat_2, dimAks, 18, 0
+8309, obj4_hat_3, dimAks, 18, 0
+8310, obj4_hat_4, dimAks, 18, 0
+8311, obj4_hat_5, dimAks, 18, 0
+8312, obj4_hat_6, dimAks, 18, 0
+8313, obj4_hat_7, dimAks, 18, 0
+8314, obj4_glasses_1, dimAks, 12, 4
+8315, obj4_glasses_2, dimAks, 12, 4
+8316, obj4_glasses_3, dimAks, 12, 4
+8317, obj4_backp_1, dimAks, 25, 0
+8318, obj4_backp_2, dimAks, 25, 0
+8319, obj4_backp_3, dimAks, 25, 0
+#
+8320, jetAks, jetTXD, 25, 0
+8321, jetAks1, jetTXD, 25, 0
+8322, jetAks2, jetTXD, 25, 0
+8323, chasi04, offaks, 8, 2097284
+8324, chasi01, offaks, 8, 2097284
+8325, chasi03, offaks, 8, 2097284
+8326, chasi02, offaks, 8, 2097284
+8327, chasi00, offaks, 8, 2097284
+8328, nashiv1, martAks, 12, 0
+8329, nashiv4, martAks, 12, 0
+8330, nashiv6, martAks, 12, 0
+8331, nashiv8, martAks, 12, 0
+8332, nashiv9, martAks, 12, 0
+8333, nashiv2, martAks, 12, 0
+8334, nashiv3, martAks, 12, 0
+8335, nashiv5, martAks, 12, 0
+8336, nashiv7, martAks, 12, 0
+8337, nashiv10, martAks, 12, 0
+8338, nashiv11, martAks, 12, 0
+8339, nashiv12, martAks, 12, 0
+8340, resperator, martAks, 12, 0
+8341, shlemmo00, martAks, 20, 0
+8342, shlemmo01, martAks, 20, 0
+8343, shlemmo02, martAks, 20, 0
+8344, shlemmo03, martAks, 20, 0
+8345, sumk_p00, martAks, 20, 0
+8346, sumk_p01, martAks, 20, 0
+8347, sumk_p02, martAks, 20, 0
+8348, sumk_p03, martAks, 20, 0
+8349, sumk_p04, martAks, 20, 0
+8350, ktrubka00, martAks, 12, 0
+8351, ktrubka01, martAks, 12, 0
+8352, ktrubka02, martAks, 12, 0
+8353, gayfoks, martAks, 18, 0
+8354, holod_aks4, skateaks, 20, 0
+8355, holod_aks3, skateaks, 20, 0
+8356, holod_aks2, skateaks, 20, 0
+8357, holod_aks1, skateaks, 20, 0
+8358, holod_aks, skateaks, 20, 0
+8359, skate00, skateaks, 25, 0
+8360, skate01, skateaks, 25, 0
+8361, skate02, skateaks, 25, 0
+8362, skate03, skateaks, 25, 0
+8363, skate04, skateaks, 25, 0
+8364, truchSMK04, truchSMK, 20, 0
+8365, truchSMK02, truchSMK, 20, 0
+8366, truchSMK01, truchSMK, 20, 0
+8367, truchSMK00, truchSMK, 20, 0
+8368, babosSMK01, kojaTXD, 20, 0
+8369, babosSMK00, kojaTXD, 20, 0
+8370, babosSMK02, kojaTXD, 20, 0
+8371, babosSMK03, kojaTXD, 20, 0
+8372, babosSMK04, kojaTXD, 20, 0
+#Lopata_dly_dobichi
+8373, shovel1, shovel1_3, 20, 0
+8374, shovel2, shovel1_3, 20, 0
+8375, shovel3, shovel1_3, 20, 0
+#
+8376, obj2_vest_1, bndaxs, 30, 0
+8377, obj2_vest_1a, bndaxs, 30, 0
+8378, obj2_vest_1b, bndaxs, 30, 0
+8379, obj2_vest_1c, bndaxs, 30, 0
+8380, obj2_vest_1d, bndaxs, 30, 0
+8381, obj2_bag_1, bndaxs, 20, 0
+8382, obj2_bag_1c, bndaxs, 20, 0
+8383, obj2_suitc_1c, bndaxs, 20, 0
+8384, obj2_bag_1a, bndaxs, 25, 0
+8385, obj2_bag_1b, bndaxs, 25, 0
+8386, obj2_bag_1d, bndaxs, 25, 0
+8387, obj2_suitc_1, bndaxs, 20, 0
+8388, obj2_suitc_1a, bndaxs, 20, 0
+8389, obj2_suitc_1b, bndaxs, 20, 0
+8390, obj2_suitc_1d, bndaxs, 20, 0
+8391, taxi_barset_1, Job_work, 20, 0
+8392, taxi_ochko_1, Job_work, 12, 0
+8393, taxi_furag_1, Job_work, 18, 0
+8394, mahin_furag_1, Job_work, 20, 0
+8395, rykz_aks_1, rykz_aks, 20, 0
+8396, rykz_aks_2, rykz_aks, 20, 0
+8397, rykz_aks_3, rykz_aks, 20, 0
+8398, rykz_aks_4, rykz_aks, 20, 0
+8399, rykz_aks_5, rykz_aks, 20, 0
+8400, rykz_aks_6, rykz_aks, 20, 0
+8401, rykz_aks_7, rykz_aks, 20, 0
+8402, rykz_aks_8, rykz_aks, 20, 0
+8403, rykz_aks_9, rykz_aks, 20, 0
+8404, rykz_aks_10, rykz_aks, 20, 0
+8405, rykz_aks_11, rykz_aks, 20, 0
+8406, rykz_aks_12, rykz_aks, 20, 0
+8407, buts_axs_1_p, buts_axs, 20, 0
+8408, buts_axs_1_l, buts_axs, 20, 0
+8409, anm_glas_red, rykz_aks, 12, 0
+8410, anm_glas_green, rykz_aks, 12, 0
+8411, anm_glas_blue, rykz_aks, 12, 0
+8412, anm_glas_purpl, rykz_aks, 12, 0
+8413, anm_glas_def, rykz_aks, 12, 0
+8414, gutharses, hat_and_staf, 22, 0
+8415, gut_smk_obj_1, hat_and_staf, 22, 0
+8416, gut_smk_obj_2, hat_and_staf, 22, 0
+8417, NG22_obj_o_1, axxNG22, 20, 0
+8418, ng22bag_2, axxNG22, 20, 0
+8419, ng22bag_3, axxNG22, 20, 0
+8420, ng22bag_1, axxNG22, 20, 0
+8421, ng22bag_5, axxNG22, 20, 0
+8422, ng22bag_6, axxNG22, 20, 0
+8423, ng22bag_4, axxNG22, 20, 0
+8424, ng22hat_8, axxNG22, 20, 0
+8425, ng22hat_7, axxNG22, 20, 0
+8426, ng22hat_6, axxNG22, 20, 0
+8427, ng22hat_5, axxNG22, 20, 0
+8428, ng22hat_4, axxNG22, 20, 0
+8429, ng22hat_3, axxNG22, 20, 0
+8430, ng22hat_2, axxNG22, 20, 0
+8431, ng22hat_1, axxNG22, 20, 0
+8432, ng22hat_9, axxNG22, 20, 0
+8433, ng22hat_10, axxNG22, 20, 0
+8434, ng22hat_11, axxNG22, 20, 0
+8435, ng22hat_12, axxNG22, 20, 0
+8436, ng22hat_15, axxNG22, 20, 0
+8437, ng22hat_16, axxNG22, 20, 0
+8438, ng22hat_17, axxNG22, 20, 0
+8439, bikerhelmet, axxNG22, 20, 0
+8440, helmet, axxNG22, 20, 0
+8441, boxingcap2, axxNG22, 20, 0
+8442, ng22hat_13, axxNG22, 18, 0
+8443, ng22hat_14, axxNG22, 18, 0
+8444, r_aks_ng22_1, axxNG22, 20, 0
+8445, r_aks_ng22_2, axxNG22, 20, 0
+8446, r_aks_ng22_3, axxNG22, 20, 0
+8447, skfev2_2, accfev, 20, 0
+8448, skfev1, accfev, 20, 0
+8449, skfev2, accfev, 20, 0
+8450, skfev2_1, accfev, 20, 0
+8451, heart_lp, accfev, 20, 0
+8452, hpl_1_2, accfev, 18, 2097152
+8453, hpl_1_3, accfev, 18, 2097152
+8454, hpl_1_1, accfev, 18, 2097152
+8455, hpl_1_4, accfev, 18, 2097152
+8456, hpl_3_3, accfev, 18, 0
+8457, hpl_3_2, accfev, 18, 0
+8458, hpl_3_4, accfev, 18, 0
+8459, hpl_3_1, accfev, 18, 0
+8460, hpl_4_1, accfev, 18, 0
+8461, hpl_2_1, accfev, 18, 0
+8462, Katana_x, accfev, 25, 0
+8463, white_nimb, accfev, 20, 0
+8464, racing_fev0, raicing_txd, 25, 0
+8465, racing_fev1, raicing_txd, 25, 0
+8466, racing_fev2, raicing_txd, 25, 0
+8467, racing_fev3, raicing_txd, 25, 0
+8468, maras_jmix_cep, accfev, 15, 0
+#glasses_halloween
+8469, glasses_bat, halloween2023, 15, 0
+8470, glasses_boo, halloween2023, 15, 0
+8471, glasses_brains, halloween2023, 15, 0
+8472, glasses_pumpkin, halloween2023, 15, 0
+8473, glasses_spider, halloween2023, 15, 0
+8474, glasses_witch, halloween2023, 15, 0
+8475, bloody_glasses, halloween2023, 15, 4
+#
+8476, obj50_mask_1, uppr_u_txd, 30, 4
+#
+#arz_head_september
+8477, obj36_hat_1, acs36_37, 20, 4
+8478, obj36_hat_2, acs36_37, 20, 4
+8479, obj36_hat_3, acs36_37, 20, 4
+8480, obj36_hat_4, acs36_37, 20, 4
+8481, obj36_hat_5, acs36_37, 20, 4
+8482, obj36_hat_6, acs36_37, 20, 4
+8483, obj38_hat_1, acs_31TXD, 18, 0
+8484, obj36_head_1, acs36_37, 20, 0
+8485, obj36_head_2, acs36_37, 20, 0
+8486, obj36_head_3, acs36_37, 20, 0
+8487, obj36_mask_1, acs36_37, 18, 4
+8488, obj36_mask_2, acs36_37, 18, 4
+8489, obj38_glasses_1, acs_31TXD, 12, 0
+8490, obj38_hair_1, acs_31TXD, 20, 0
+8491, obj38_hair_2, acs_31TXD, 20, 0
+8492, obj38_mask_1, acs_31TXD, 8, 0
+8493, obj38_glasses_2, acs_31TXD, 12, 0
+8494, obj38_mask_2, acs_31TXD, 18, 0
+8495, obj38_hat_2, acs_31TXD, 18, 0
+8496, obj38_helmet_1, acs_31TXD, 22, 0
+#
+#arz_neck_september
+8497, obj38_necklace_1, acs_31TXD, 20, 2130052
+8498, obj38_necklace_2, acs_31TXD, 20, 0
+#
+#arz_body_september
+8499, obj36_wings_1, acs36_37, 30, 4
+8500, obj37_dragon_1, acs36_37, 30, 4
+8501, obj37_tail_1, acs36_37, 25, 0
+8502, obj37_vest_1, acs36_37, 30, 0
+8503, obj38_vest_1, acs_31TXD, 30, 0
+8504, obj38_pineapple_1, acs_31TXD, 20, 0
+8505, obj38_skate_1, acs_31TXD, 20, 0
+8506, obj38_skate_2, acs_31TXD, 20, 0
+8507, obj38_boombox_1, acs_31TXD, 20, 0
+8508, obj38_guitar_1, acs_31TXD, 25, 0
+#
+#arz_arm_september
+8509, obj38_claw_1, acs_31TXD, 299, 0
+# haloween_2022
+8510, obj39_spider_1, obj39, 30, 0
+8511, obj39_armor_1, obj39, 25, 0
+8512, obj39_horns_1, obj39, 25, 0
+8513, obj39_armor_3, obj39, 25, 0
+8514, obj39_armor_2, obj39, 25, 0
+8515, obj39_dem_shldr_1, obj39, 25, 0
+8516, obj39_dem_helmet_1, obj39, 25, 0
+8517, obj39_sat_cape_1, obj39, 25, 4
+8518, obj39_sat_hand_1_R, obj39, 25, 4
+8519, obj39_sat_hand_1_L, obj39, 25, 4
+8520, obj39_drag_head_1, obj39, 25, 0
+8521, obj39_drag_tail_1, obj39, 25, 0
+8522, obj39_drag_hand_1_R, obj39, 25, 0
+8523, obj39_drag_tail_L, obj39, 25, 0
+8524, obj39_drag_spine_1, obj39, 25, 0
+8525, obj39_drag_shldr1R, obj39, 25, 0
+8526, obj39_drag_shldr1L, obj39, 25, 0
+8527, obj7_wig_1, rykz_aks, 20, 0
+8528, obj7_wig_2, rykz_aks, 20, 0
+8529, obj7_wig_3, rykz_aks, 20, 0
+8530, obj7_wig_4, rykz_aks, 20, 0
+8531, obj7_wig_5, rykz_aks, 20, 0
+8532, obj7_wig_6, rykz_aks, 20, 0
+8533, obj7_wig_7, rykz_aks, 20, 0
+8534, obj7_hat_1, rykz_aks, 18, 0
+8535, obj7_hat_2, rykz_aks, 18, 0
+8536, obj7_hat_3, rykz_aks, 18, 0
+8537, obj7_hat_4, rykz_aks, 20, 0
+8538, obj7_hat_5, rykz_aks, 20, 0
+8539, obj7_hat_6, rykz_aks, 20, 0
+8540, obj7_hat_7, rykz_aks, 20, 0
+8541, obj7_mask_1, rykz_aks, 20, 0
+8542, obj7_mask_2, rykz_aks, 20, 0
+8543, obj7_mask_3, rykz_aks, 20, 0
+8544, obj7_mask_4, rykz_aks, 20, 0
+8545, obj7_mask_5, rykz_aks, 20, 0
+8546, obj7_mask_6, rykz_aks, 20, 0
+8547, obj7_mask_7, rykz_aks, 20, 0
+8548, obj7_backp_1, rykz_aks, 25, 0
+8549, obj7_backp_2, rykz_aks, 25, 0
+8550, obj7_backp_3, rykz_aks, 25, 0
+8551, obj7_backp_4, rykz_aks, 25, 0
+8552, obj7_purse_1, rykz_aks, 16, 0
+8553, obj7_purse_2, rykz_aks, 16, 0
+8554, obj7_purse_3, rykz_aks, 16, 0
+8555, obj7_purse_4, rykz_aks, 16, 0
+8556, obj7_purse_5, rykz_aks, 16, 0
+8557, obj7_sword_1, rykz_aks, 20, 0
+8558, obj7_sword_2, rykz_aks, 20, 0
+8559, obj7_sword_3, rykz_aks, 20, 0
+8560, obj7_sword_4, rykz_aks, 20, 0
+#new_acc
+8561, obj60_littleanimal, new_acc, 15, 0
+8562, obj60_magichat, new_acc, 20, 0
+8563, obj60_frognaruto, new_acc, 25, 0
+8564, obj60_killer, new_acc, 18, 0
+8565, obj60_freddymask, new_acc, 18, 0
+8566, obj60_voodoo, new_acc, 15, 0
+8567, obj60_hathiruzen, new_acc, 18, 2097152
+8568, obj60_freddy, new_acc, 18, 0
+8569, obj60_cp_company, new_acc, 18, 0
+8570, obj60_jinpuritta, new_acc, 20, 0
+8571, obj60_hammer3310, new_acc, 20, 0
+8572, obj60_mariohat, new_acc, 15, 0
+8573, obj60_hatsumiku, new_acc, 15, 0
+8574, obj60_orcspads, new_acc, 25, 0
+8575, obj60_bigbutton, new_acc, 20, 0
+8576, obj60_ushanka1, new_acc, 15, 0
+8577, obj60_ushanka2, new_acc, 15, 0
+8578, obj60_ushanka3, new_acc, 15, 0
+8579, obj60_herohand, new_acc, 20, 0
+8580, obj60_karlbp1, new_acc, 25, 0
+8581, obj60_karlbp2, new_acc, 25, 0
+8582, obj60_karlbag, new_acc, 15, 0
+#obj78
+8583, obj78_brabbitt, obj78, 15, 0
+8584, obj78_carrotsword, obj78, 15, 2097152
+8585, obj78_ccat, obj78, 15, 0
+8586, obj78_dwarf, obj78, 15, 0
+8587, obj78_ebow, obj78, 15, 0
+8588, obj78_ehammer, obj78, 15, 0
+8589, obj78_mmashroom, obj78, 15, 0
+8590, obj78_piranha, obj78, 15, 0
+8591, obj78_rbackpack, obj78, 15, 0
+8592, obj78_rhelmet, obj78, 15, 0
+8593, obj78_tailbasket, obj78, 15, 0
+8594, obj78_mask, obj78, 15, 0
+8595, obj78_shovel, obj78, 15, 0
+8596, obj78_hat, obj78, 15, 0
+8597, obj78_backpack, obj78, 15, 0
+8598, obj78_mask1, obj78, 15, 0
+8599, obj78_roadhogmask, obj78, 15, 0
+8600, obj78_spgrenades, obj78, 15, 0
+8601, obj78_sproadhog, obj78, 15, 0
+8602, obj78_glassest, obj78, 15, 2097152
+8603, obj78_backpackg, obj78, 15, 0
+8604, obj78_bulletproof, obj78, 15, 0
+8605, obj78_bodyarmor, obj78, 15, 0
+8606, obj78_minion, obj78, 15, 0
+8607, obj78_megaphone, obj78, 15, 0
+8608, obj78_selfiestick, obj78, 15, 0
+8609, obj78_sickle, obj78, 15, 2097152
+8610, obj78_chif, obj78, 15, 0
+8611, obj78_glasses, obj78, 15, 0
+8612, obj78_kermit, obj78, 15, 0
+8613, obj78_sonic, obj78, 15, 0
+8614, obj78_b_molli1, obj78, 15, 0
+8615, obj78_b_molli2, obj78, 15, 0
+8616, obj78_b_dora1, obj78, 15, 0
+8617, obj78_b_dora2, obj78, 15, 0
+8618, obj78_b_dratuti, obj78, 15, 0
+8619, obj78_shield, obj78, 15, 0
+8620, obj78_helmet, obj78, 15, 0
+8621, obj78_crown, obj78, 15, 0
+8622, obj78_cat, obj78, 15, 0
+8623, obj78_thrasher, obj78, 15, 2097152
+8624, obj78_glove, obj78, 15, 0
+8625, obj78_jetpack, obj78, 15, 0
+#
+#obj80
+8626, obj80_axolotl, obj80, 15, 2097152
+8627, obj80_backpack, obj80, 15, 0
+8628, obj80_dragon, obj80, 15, 2097152
+8629, obj80_hatcan, obj80, 15, 2097152
+8630, obj80_hatoran, obj80, 15, 2097152
+8631, obj80_braid, obj80, 15, 2097152
+8632, obj80_monster, obj80, 15, 0
+8633, obj80_hammer, obj80, 15, 2097152
+8634, obj80_magichat, obj80, 15, 2097152
+8635, obj80_mono, obj80, 15, 0
+8636, obj80_frog, obj80, 15, 2097152
+8637, obj80_eevee, obj80, 15, 2097152
+8638, obj80_bluemask, obj80, 15, 0
+8639, obj80_darkmask, obj80, 15, 0
+8640, obj80_emoji, obj80, 15, 0
+8641, obj80_ofrog, obj80, 15, 2097152
+8642, obj80_pgirl, obj80, 15, 0
+8643, obj80_chain, obj80, 15, 0
+#
+#obj82
+8644, obj82_axe, obj82, 15, 0
+8645, obj82_backpack, obj82, 15, 0
+8646, obj82_gasmask, obj82, 15, 0
+8647, obj82_grenade, obj82, 15, 0
+8648, obj82_shovel, obj82, 15, 0
+8649, obj82_pigeon, obj82, 15, 0
+8650, obj82_earflaps, obj82, 15, 0
+8651, obj82_mot, obj82, 15, 2097152
+#
+#obj84 
+8652, obj84_himikotoga, obj84, 15, 0
+8653, obj84_braid, obj84, 15, 0
+8654, obj84_mask, obj84, 15, 0
+8655, obj84_sword, obj84, 15, 0
+8656, obj84_hat2, obj84, 15, 2097152
+8657, obj84_hat3, obj84, 15, 2097152
+8658, obj84_goldencap, obj84, 15, 0
+8659, obj84_chain, obj84, 15, 0
+8660, obj84_glassesg, obj84, 15, 4
+8661, obj84_sneakers, obj84, 15, 0
+8662, obj84_eboombox, obj84, 15, 0
+8663, obj84_roadsign, obj84, 15, 0
+8664, obj84_allred, obj84, 15, 0
+8665, obj84_rsneakers, obj84, 15, 0
+8666, obj84_wsneakers, obj84, 15, 0
+8667, obj84_psneakers, obj84, 15, 0
+8668, obj84_cucumber, obj84, 15, 0
+8669, obj84_back_ball, obj84, 15, 0
+8670, obj84_tablet, obj84, 15, 0
+8671, obj84_swag, obj84, 15, 0
+8672, obj84_swaga, obj84, 15, 0
+8673, obj84_crossbow, obj84, 15, 2097152
+8674, obj84_getup, obj84, 15, 0
+8675, obj84_fboombox, obj84, 15, 0
+8676, obj84_gloskate1, obj84, 15, 0
+8677, obj84_gloskate2, obj84, 15, 0
+8678, obj84_funkopop, obj84, 15, 2097152
+8679, obj84_knuckles, obj84, 15, 0
+8680, obj84_moneybag, obj84, 15, 2097152
+8681, obj84_ch_gold, obj84, 15, 0
+8682, obj84_chainsaw, obj84, 15, 0
+8683, obj84_ghettobx, obj84, 15, 0
+8684, obj84_crown, obj84, 15, 0
+8685, obj84_bulletproof, obj84, 15, 0
+8686, obj84_violin, obj84, 15, 0
+8687, obj84_violin1, obj84, 15, 0
+#obj86
+8688, obj86_deagle_sf, obj86, 15, 0
+8689, obj86_ak47_scifi, obj86, 15, 2097152
+8690, obj86_cybersg, obj86, 15, 0
+8691, obj86_cyberkn, obj86, 15, 2097152
+8692, obj86_hov, obj86, 15, 0
+8693, obj86_hov1, obj86, 15, 0
+8694, obj86_robothat, obj86, 15, 2097152
+8695, obj86_flowerbp, obj86, 15, 0
+8696, obj86_evamask, obj86, 15, 0
+8697, obj86_cpmask, obj86, 15, 2097152
+8698, obj86_dskid, obj86, 15, 4
+8699, obj86_helmet_w, obj86, 15, 0
+8700, obj86_spacejet, obj86, 15, 0
+8701, obj86_thanos_1, obj86, 15, 0
+8702, obj86_cyberboot_1, obj86, 15, 0
+8703, obj86_shield, obj86, 15, 0
+8704, obj86_boots, obj86, 15, 0
+8705, obj86_hand, obj86, 15, 0
+8706, obj86_gcyberkn, obj86, 15, 0
+8707, obj86_knoierr, obj86, 15, 2097152
+8708, obj86_scanner, obj86, 15, 0
+8709, obj86_dmblade, obj86, 15, 0
+#
+#obj88 
+8710, obj88_sword1, obj88, 15, 0
+8711, obj88_sword2, obj88, 15, 0
+8712, obj88_sword3, obj88, 15, 0
+8713, obj88_bpgutshop, obj88, 15, 2097152
+8714, obj88_bpfurionsp, obj88, 15, 2097152
+8715, obj88_glentchain, obj88, 15, 0
+8716, obj88_headgl, obj88, 15, 0
+8717, obj88_firebarmor, obj88, 15, 0
+8718, obj88_zxcursed, obj88, 15, 0
+8719, obj88_knifeinvis, obj88, 15, 0
+8720, obj88_capa1, obj88, 15, 0
+8721, obj88_capa2, obj88, 15, 0
+8722, obj88_capa3, obj88, 15, 0
+#
+#obj90 
+8723, obj90_medal, obj90, 15, 0
+8724, obj90_armyhat, obj90, 15, 0
+8725, obj90_laurel, obj90, 15, 2097152
+8726, obj90_sammy, obj90, 15, 0
+8727, obj90_novlavk, obj91, 15, 2097156
+8728, obj90_strop, obj90, 15, 0
+8729, obj90_bearaura, obj90, 15, 0
+8730, obj90_frirenaura, obj90, 15, 0
+8731, obj90_micro, obj90, 15, 0
+8732, obj90_scarf, obj90, 15, 0
+8733, obj90_hatbj, obj90, 15, 0
+8734, obj90_cbag, obj90, 15, 0
+8735, obj90_nybag, obj90, 15, 0
+8736, obj90_kchau, obj90, 15, 0
+8737, obj90_redboard, obj90, 15, 0
+8738, obj90_nyboard, obj90, 15, 0
+8739, obj90_zicon, obj90, 15, 0
+8740, obj90_moroz, obj90, 15, 0
+8741, obj90_bob, obj90, 15, 0
+8742, obj90_bob_manhat2, obj90, 15, 0
+8743, obj90_bob_manhat, obj90, 15, 2097156
+8744, obj90_bob_hat4, obj90, 15, 0
+8745, obj90_bob_hat3, obj90, 15, 0
+8746, obj90_bob_hat2, obj90, 15, 0
+8747, obj90_bob_hat, obj90, 15, 0
+8748, obj90_bob_girlhat2, obj90, 15, 0
+8749, obj90_bob_girlhat, obj90, 15, 0
+8750, obj90_eye1, obj90, 15, 0
+8751, obj90_eye2, obj90, 15, 0
+8752, obj90_eye3, obj90, 15, 0
+8753, obj90_eye4, obj90, 15, 0
+8754, obj90_eye5, obj90, 15, 0
+8755, obj90_bpstrop, obj90, 15, 2097156
+8756, obj90_faxe, obj90, 15, 0
+8757, obj90_leggrabli, obj90, 15, 0
+8758, obj90_zsnake, obj90, 15, 0
+#
+#obj92 
+8759, obj92_m_electro, obj92, 15, 0
+8760, obj92_fpk, obj92, 15, 0
+8761, obj92_mol, obj92, 15, 0
+8762, obj92_effblood, obj92, 15, 0
+8763, obj92_effcolsht, obj92, 15, 0
+8764, obj92_effgroundsht, obj92, 15, 0
+8765, obj92_effwoodsht, obj92, 15, 0
+8766, obj92_clm, obj92, 15, 0
+8767, obj92_mz, obj92, 25, 0
+#
+#obj94 
+8768, obj94_ssp, obj94, 25, 0
+8769, obj94_gorbes, obj94, 25, 0
+8770, obj94_medcas, obj94, 20, 0
+#set_goose
+8771, obj96_glassmuss, obj94, 20, 0
+8772, obj94_ak471, obj94, 20, 0
+8773, obj94_deagle1, obj94, 20, 0
+8774, obj94_m41, obj94, 20, 0
+8775, obj94_soff1, obj94, 20, 0
+8776, obj94_tec91, obj94, 20, 0
+8777, obj94_muzi1, obj94, 20, 0
+8778, obj94_illaura, obj94, 20, 0
+#
+#airplane_acs
+8779, obj60_planeacc, obj60, 30, 0
+#metal_search
+8780, metal_search, metal_search, 20, 0
+8781, metal_search001, metal_search, 20, 0
+8782, metal_search002, metal_search, 20, 0
+8783, metal_search003, metal_search, 20, 0
+#bubbox
+8784, low_hi_fi_3, cj_hi_fi2, 25, 0
+#
+8785, garden_bag, garden_accs, 20, 0
+8786, garden_liner, garden_accs, 20, 2097152
+8787, garden_bag1, garden_accs, 20, 0
+8788, garden_bag2, garden_accs, 20, 0
+8789, garden_hat, garden_accs, 20, 0
+###icons of accessories for inventory###
+#10450 for 1986(veh)
+8790, deltoplan_accs, acs_31TXD, 30, 2097152
+#9814 for 9769
+8791, obj10_svech_1, obj10_hell_acc, 10, 0
+#14370 for 510
+8792, veloAks, velobike, 28, 0
+#
+#scooters
+#10447 for 10444 (veh)
+8793, e_scooter1, e_scooters, 30, 0
+#10448 for 10445 (veh)
+8794, e_scooter2, e_scooters, 30, 0
+#10449 for 10446 (veh)
+8795, e_scooter3, e_scooters, 30, 0
+#obj72
+8796, obj72_japback, obj72, 30, 0
+8797, obj72_meliodas, obj72, 30, 0
+#
+8798, obj2_bat_1, bat, 50, 0
+8799, obj2_bat_1a, bat, 50, 0
+8800, obj2_bat_1b, bat, 50, 0
+8801, obj2_bat_1c, bat, 50, 0
+#
+8802, obj12_rake_1, obj90, 20, 2097284
+end
+anim
+#surikeni
+8803, surikeni_cel1, hat_and_staf, anim_acc, 30, 0
+8804, surikeni_cel2, hat_and_staf, anim_acc, 30, 0
+8805, surikeni_cel3, hat_and_staf, anim_acc, 30, 0
+8806, surikeni_cel4, hat_and_staf, anim_acc, 30, 0
+8807, obj38_surik_1, acs_31TXD, anim_acc, 30, 4
+#
+8808, krilAks000, helloween, anim_acc, 30, 4
+8809, krilAks001, helloween, anim_acc, 30, 4
+8810, krilAks002, helloween, anim_acc, 30, 4
+8811, krilAks003, helloween, anim_acc, 30, 4
+8812, krilAks004, helloween, anim_acc, 30, 4
+#
+8813, kriliacel, angel_wings, anim_acc, 30, 4
+8814, kriliacel2, angel_wings, anim_acc, 30, 4
+8815, kriliacel3, angel_wings, anim_acc, 30, 4
+8816, kriliacel4, angel_wings, anim_acc, 30, 4
+8817, kriliacel5, angel_wings, anim_acc, 30, 4
+8818, kriliacel6, angel_wings, anim_acc, 30, 4
+8819, kriliacel7, angel_wings, anim_acc, 30, 4
+#
+8820, hawk_wings01, wings_helloween, anim_acc, 30, 4
+8821, but_wings01, wings_helloween, anim_acc, 30, 4
+8822, but_wings02, wings_helloween, anim_acc, 30, 4
+8823, but_wings03, wings_helloween, anim_acc, 30, 4
+8824, but_wings04, wings_helloween, anim_acc, 30, 4
+#
+8825, paimon_rim, hat_and_staf, anim_acc, 30, 0
+8826, obj01_candle, halloween2022, anim_acc, 30, 0
+8827, devil_wings, wings_helloween, anim_acc, 30, 0
+# halloween_2022
+8828, obj39_bat_1, obj39, anim_acc, 25, 4
+8829, obj39_tyre_1_base, obj39, anim_acc, 30, 0
+8830, obj39_pumpkin_1, obj39, anim_acc, 30, 0
+8831, obj39_shark_1, obj39, anim_acc, 30, 4
+8832, obj39_dem_wing_1, obj39, anim_acc, 30, 4
+8833, obj39_jetpack_1, obj39, anim_acc, 30, 0
+8834, obj39_sword_1, obj39, anim_acc, 30, 4
+#Cyberpunk_acc
+8835, mech_cat, mech_cat, anim_acc, 30, 0
+8836, bug_body, mech_cat, anim_acc, 30, 0
+8837, mech_teddy, mech_cat, anim_acc, 30, 0
+#new_year2023
+8838, wings_snow, new_year2023, anim_acc, 30, 0
+8839, snowflake, new_year2023, anim_acc, 30, 4
+8840, frost_crown, new_year2023, anim_acc, 30, 0
+#
+8841, wings_over, angel_wings, anim_acc, 30, 0
+#star_wars
+8842, bb8_zv, star_wars2023, anim_acc, 25, 0
+8843, little_yoda_zv, star_wars2023, anim_acc, 25, 0
+8844, death_star, star_wars2023, anim_acc, 25, 0
+8845, tiefighter, star_wars2023, anim_acc, 25, 0
+8846, xwing, star_wars2023, anim_acc, 25, 0
+8847, scifi_shovel, star_wars2023, anim_acc, 25, 0
+8848, mdetector, star_wars2023, anim_acc, 25, 0
+#easter
+8849, flyingeggs, easter_a, anim_acc, 25, 0
+8850, nestchicken, easter_a, anim_acc, 25, 0
+#acs_rick
+8851, citofricks, acs_rick, anim_acc, 25, 0
+8852, backhands, acs_rick, anim_acc, 25, 0
+8853, cromurlones, acs_rick, anim_acc, 25, 0
+#acs_ny24
+8854, starwand, acs_ny24, anim_acc, 25, 0
+8855, alphatree, acs_ny24, anim_acc, 25, 2097156
+8856, shieldsnowflake, acs_ny24, anim_acc, 25, 2097156
+8857, alphashield, acs_ny24, anim_acc, 25, 4
+8858, santarobot, acs_ny24, anim_acc, 25, 4
+#
+8859, misterioback, donateshop, anim_acc, 25, 0
+8860, citrion, arizona_accpack, anim_acc, 25, 0
+8861, donutsnimbus, arizona_accpack, anim_acc, 25, 0
+8862, gfbill, arizona_accpack, anim_acc, 25, 0
+8863, rasenshuriken, arizona_accpack, anim_acc, 25, 4
+8864, calcifer, arizona_accpack, anim_acc, 10, 4
+8865, dococ, arizona_accpack, anim_acc, 25, 0
+#dron_kiler
+8866, inspiremod, acs_dron, anim_acc, 25, 0
+#summer_2023
+8867, wing_wasp, summer_2023, anim_acc, 30, 0
+8868, planetexp, summer_2023, anim_acc, 30, 0
+8869, mechwings, summer_2023, anim_acc, 30, 0
+8870, sims, summer_2023, anim_acc, 20, 0
+8871, magic_portal, summer_2023, anim_acc, 30, 0
+8872, magic_circle, summer_2023, anim_acc, 30, 0
+8873, crown_of_thorns, summer_2023, anim_acc, 20, 0
+8874, deloreantoy, summer_2023, anim_acc, 20, 0
+8875, novochrono, summer_2023, anim_acc, 20, 5
+8876, timegear, summer_2023, anim_acc, 25, 0
+#halloween 2023
+8877, cute_bat, halloween2023, anim_acc, 20, 0
+8878, bloody_hands, halloween2023, anim_acc, 20, 0
+8879, eye_with_fire, halloween2023, anim_acc, 20, 0
+8880, grimchield, halloween2023, anim_acc, 15, 0
+8881, cuteghost, halloween2023, anim_acc, 15, 0
+#new_acc
+8882, obj60a_dragon, new_acc, anim_acc, 20, 4
+8883, obj60a_amber, new_acc, anim_acc, 20, 4
+8884, obj60a_dronguard, new_acc, anim_acc, 25, 0
+8885, obj60a_droneheart, new_acc, anim_acc, 18, 4
+#arizona_order
+8886, obj60a_eballontoy, obj60, anim_acc, 18, 2097156
+8887, obj60a_eballon, obj60, anim_acc, 200, 2097156
+#cosmonautics
+8888, obj62a_solar_system, obj62, anim_acc, 200, 2097156
+8889, obj62a_tinker, obj62, anim_acc, 200, 2097156
+8890, obj62a_voyager1, obj62, anim_acc, 200, 0
+8891, obj62a_astroback, obj62, anim_acc, 200, 0
+8892, obj62a_stars, obj62, anim_acc, 200, 0
+8893, obj62a_plasma, obj62, anim_acc, 200, 0
+8894, obj62a_cosmokot, obj62, anim_acc, 200, 2097156
+8895, obj62a_bhole, obj62, anim_acc, 200, 4
+#obj68
+8896, obj68a_rtx4090, obj68, anim_acc, 30, 0
+8897, obj68a_ironspider, obj68, anim_acc, 30, 0
+8898, obj68a_ankh, obj68, anim_acc, 30, 0
+8899, obj68a_bee, obj68, anim_acc, 30, 2097156
+8900, obj51_chain_sch, obj68, anim_acc, 30, 0
+8901, obj68_stonewings, obj68, anim_acc, 30, 0
+8902, obj68a_zelda, obj68, anim_acc, 30, 0
+8903, obj68a_di, obj68, anim_acc, 30, 2097156
+8904, obj68a_robot, obj68, anim_acc, 30, 2097156
+8905, obj68a_jejtsb, obj68, anim_acc, 30, 2097156
+8906, obj68a_helib, obj68, anim_acc, 30, 0
+8907, obj68a_hover, obj68, anim_acc, 30, 2097156
+8908, obj68a_slots, obj68, anim_acc, 30, 0
+8909, obj68a_roulette, obj68, anim_acc, 30, 0
+8910, obj68a_hammer, obj68, anim_acc, 30, 0
+8911, obj68a_sflash, obj68, anim_acc, 30, 0
+8912, obj68a_bird, obj68, anim_acc, 30, 2097156
+8913, obj68a_circle1, obj68, anim_acc, 30, 2097156
+8914, obj68a_circle2, obj68, anim_acc, 30, 2097156
+8915, obj68a_circle3, obj68, anim_acc, 30, 2097156
+#obj70
+8916, obj70a_yacht, obj70, anim_acc, 30, 2097156
+8917, obj70a_stun, obj70, anim_acc, 30, 2097156
+8918, obj70a_windmill, obj70, anim_acc, 30, 2097156
+8919, obj70a_garbages, obj70, anim_acc, 30, 0
+8920, obj70a_mahenergy, obj70, anim_acc, 30, 2097156
+8921, obj70a_bomjball, obj70, anim_acc, 30, 2097156
+8922, obj70a_hasbik, obj70, anim_acc, 30, 2097156
+8923, obj70a_cakes, obj70, anim_acc, 30, 2097156
+8924, obj70a_neoncake, obj70, anim_acc, 30, 2097156
+#obj72
+8925, obj72a_pnimb, obj72, anim_acc, 30, 2097152
+8926, obj72a_hotfork, obj72, anim_acc, 30, 0
+8927, obj72a_hothelm, obj72, anim_acc, 30, 2097152
+8928, obj72a_maneki, obj72, anim_acc, 30, 0
+8929, obj72a_shur, obj72, anim_acc, 30, 0
+8930, obj72a_noodles, obj72, anim_acc, 30, 0
+8931, obj72a_fist, obj72, anim_acc, 30, 4
+8932, obj72a_lantern, obj72, anim_acc, 30, 2097152
+8933, obj72a_stick, obj72, anim_acc, 30, 0
+#obj74
+8934, obj74a_ender, obj74, anim_acc, 30, 2097152
+8935, obj74a_club, obj74, anim_acc, 30, 4
+8936, obj74a_grim, obj74, anim_acc, 30, 0
+8937, obj74a_cat, obj74, anim_acc, 30, 0
+8938, obj74a_tnimb, obj74, anim_acc, 30, 0
+8939, obj74a_watch, obj74, anim_acc, 30, 2097156
+8940, obj74a_tentacles, obj74, anim_acc, 30, 0
+8941, obj74a_darkhalo, obj74, anim_acc, 30, 0
+#obj76 
+8942, obj76a_red_wings, obj76, anim_acc, 30, 0
+8943, obj76a_courier, obj76, anim_acc, 30, 0
+8944, obj76a_skadi, obj76, anim_acc, 30, 0
+8945, obj76a_snake, obj76, anim_acc, 30, 0
+8946, obj76a_dog, obj76, anim_acc, 30, 0
+8947, obj76a_io, obj76, anim_acc, 30, 2097156
+8948, obj76a_roll, obj76, anim_acc, 30, 0
+8949, obj76a_oracle, obj76, anim_acc, 30, 0
+8950, obj76a_tango, obj76, anim_acc, 30, 2097156
+8951, obj76a_barrel, obj76, anim_acc, 30, 0
+8952, obj76a_trax, obj76, anim_acc, 30, 0
+#obj78a
+8953, obj78a_eye, obj78, anim_acc, 30, 2097156
+8954, obj78a_crabbit, obj78, anim_acc, 30, 2097156
+8955, obj78a_ncarrot, obj78, anim_acc, 30, 2097156
+8956, obj78a_spinner, obj78, anim_acc, 30, 0
+8957, obj78a_wings, obj78, anim_acc, 30, 2097156
+8958, obj78a_sun, obj78, anim_acc, 30, 0
+8959, obj78a_duck, obj78, anim_acc, 30, 0
+8960, obj78a_nimb, obj78, anim_acc, 30, 0
+8961, obj78a_lotr, obj78, anim_acc, 30, 0
+8962, obj78a_dudec, obj78, anim_acc, 30, 2097152
+8963, obj78a_dora_n, obj78, anim_acc, 30, 2097152
+8964, obj78a_pmolli_n, obj78, anim_acc, 30, 2097152
+8965, obj78a_geom, obj78, anim_acc, 30, 2097152
+8966, obj78a_sonring, obj78, anim_acc, 30, 0
+8967, obj78a_tail, obj78, anim_acc, 30, 0
+8968, obj78a_pokeball, obj79, anim_acc, 30, 0
+8969, obj78a_rpokeball, obj79, anim_acc, 30, 2097152
+8970, obj78a_spokeball, obj79, anim_acc, 30, 0
+8971, obj78a_bpokeball, obj79, anim_acc, 30, 0
+8972, obj78a_cpokebal, obj79, anim_acc, 30, 0
+#obj80a
+8973, obj80a_elym, obj80, anim_acc, 30, 0
+8974, obj80a_staff, obj80, anim_acc, 30, 2097152
+8975, obj80a_appa, obj80, anim_acc, 30, 2097152
+8976, obj80a_stwings, obj80, anim_acc, 30, 0
+8977, obj80a_pbook, obj80, anim_acc, 30, 2097152
+8978, obj80a_pwings, obj80, anim_acc, 30, 2097152
+8979, obj80a_nemoji, obj80, anim_acc, 30, 0
+8980, obj80a_redrobot, obj80, anim_acc, 30, 2097152
+8981, obj80a_flyhand, obj80, anim_acc, 30, 2097152
+8982, obj80a_fishbp, obj81, anim_acc, 30, 2097152
+8983, obj80a_halo, obj80, anim_acc, 30, 0
+8984, obj80a_aura, obj80, anim_acc, 30, 2097152
+#obj82 
+8985, obj82a_redstar, obj82, anim_acc, 30, 2097152
+#obj84a
+8986, obj84a_rubmbleball, obj84, anim_acc, 30, 0
+8987, obj84a_akatsuki, obj84, anim_acc, 30, 0
+8988, obj84a_girl, obj84, anim_acc, 30, 2097284
+8989, obj84a_sushi, obj84, anim_acc, 30, 0
+8990, obj84a_compass, obj84, anim_acc, 30, 0
+8991, obj84a_scull, obj84, anim_acc, 30, 0
+8992, obj84a_anchor, obj84, anim_acc, 30, 0
+8993, obj84a_rudder, obj84, anim_acc, 30, 2097152
+8994, obj84a_energo_g, obj84, anim_acc, 30, 2097152
+8995, obj84a_nimb_star, obj84, anim_acc, 30, 0
+#obj86a
+8996, obj86a_labubu, obj86, anim_acc, 30, 0
+8997, obj86a_g_nimb, obj86, anim_acc, 30, 0
+8998, obj86a_wings, obj86, anim_acc, 30, 0
+8999, obj86a_drilllagann, obj86, anim_acc, 30, 0
+9000, obj86a_suitcaselab, obj86, anim_acc, 30, 0
+9001, obj86a_backpackds, obj86, anim_acc, 30, 0
+9002, obj86a_knoier, obj86, anim_acc, 30, 2097152
+9003, obj86a_heart, obj86, anim_acc, 30, 0
+9004, obj86a_dmshield, obj86, anim_acc, 30, 0
+9005, obj86a_lacola, obj86, anim_acc, 30, 0
+#
+#obj88a
+9006, obj88a_ping, obj88, anim_acc, 30, 2097152
+9007, obj88a_tdisk, obj88, anim_acc, 30, 0
+9008, obj88a_button_1, obj88, anim_acc, 30, 0
+9009, obj88a_button_2, obj88, anim_acc, 30, 0
+9010, obj88a_button_3, obj88, anim_acc, 30, 0
+#obj90a
+9011, obj90a_armywings, obj90, anim_acc, 30, 0
+9012, obj90a_armor, obj90, anim_acc, 30, 0
+9013, obj90a_chrcar, obj91, anim_acc, 30, 0
+9014, obj90a_mheli1, obj90, anim_acc, 30, 0
+9015, obj90a_eye3, obj90, anim_acc, 30, 0
+9016, obj90a_eye5, obj90, anim_acc, 30, 0
+9017, obj90a_mheli, obj90, anim_acc, 30, 0
+9018, obj90a_gdnsaw, obj90, anim_acc, 30, 0
+#obj92a 
+9019, obj92a_crown1, obj92, anim_acc, 30, 0
+9020, obj92a_crown2, obj92, anim_acc, 30, 0
+9021, obj92a_crown3, obj92, anim_acc, 30, 0
+#
+#obj94 
+9022, obj94a_pelmen, obj94, anim_acc, 25, 0
+#
+9023, Hot_Air_Bal_n1, balloon_texts, anim_acc, 30, 2097284
+9024, Hot_Air_Bal_n2, balloon_texts, anim_acc, 30, 2097284
+9025, Hot_Air_Bal_n3, balloon_texts, anim_acc, 30, 2097284
+9026, Hot_Air_Bal_n4, balloon_texts, anim_acc, 30, 2097284
+9027, Hot_Air_Bal_n5, balloon_texts, anim_acc, 30, 2097284
+9028, Hot_Air_Bal_n6, balloon_texts, anim_acc, 30, 2097284
+9029, Hot_Air_Bal_n7, balloon_texts, anim_acc, 30, 2097284
+#
+9030, obj40_fx, uppr_u_txd, anim_acc, 30, 4
+end
+txdp
+accs_new_year23, hell_new_year
+balloon_texts, balloon_texts1
+obj74, metla
+end

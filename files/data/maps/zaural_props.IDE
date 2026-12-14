@@ -1,0 +1,421 @@
+objs
+4473, ostanovka, ostanovka, 299, 0
+4474, pressa, pressa, 299, 0
+4475, ostanvka, ostanvka, 299, 0
+4476, budka, budka, 299, 0
+4477, billboard_2, billboard, 299, 0
+4478, billboard_1, billboard, 299, 0
+5096, bereza1, kgn_vegetation, 150, 2097156
+5097, bereza2, kgn_vegetation, 160, 2097156
+5098, kiparis1, kgn_vegetation, 110, 2097156
+5099, kiparis2, kgn_vegetation, 240, 2097156
+5100, kiparis3, kgn_vegetation, 290, 2097156
+5101, derevo_big, pack_derevo, 299, 2097156
+5102, derevo_kras, pack_derevo, 299, 2097156
+5103, derevo_melk, kgn_vegetation, 270, 2097156
+5104, sosna1, kgn_vegetation, 299, 2097156
+5105, sosna3, pack_derevo, 299, 2097156
+5106, sosna4, pack_derevo, 299, 2097156
+5107, sosna5, pack_derevo, 299, 2097156
+5108, vyaz1, kgn_vegetation, 90, 2097156
+5109, beton_2_4, beton_2_4, 299, 0
+5110, hatch, hatch, 299, 0
+5111, lamp1, segterra_crb, 299, 0
+5112, lamp2, segterra_crb, 299, 0
+5113, lamp3, segterra_crb, 299, 0
+5114, lamp1_rus, segterra_crb, 299, 0
+5115, projektor, segterra_crb, 299, 0
+5116, lamppark, segterra_crb, 299, 0
+5117, zabrus, zabik2_a, 299, 2097156
+5118, zabpan, zabpan, 299, 0
+5119, zab_city, zab_city, 299, 0
+5120, trubka, trubka, 299, 0
+5121, trns1, trns1_gr, 299, 0
+5122, trns2, trns1, 299, 0
+5123, svetofor, svetofor, 299, 0
+5124, parkins, parkins, 299, 0
+5125, mubak, mubak, 299, 0
+5126, lpol, lpol, 299, 0
+5127, leples, leples, 299, 0
+5128, larek00, larek00, 299, 0
+5129, garzz, garzz, 299, 0
+5130, des1, kgn_vegetation, 240, 2097156
+5131, des2, kgn_vegetation, 240, 2097156
+5132, clumba, kgn_vegetation, 299, 0
+5133, bar_s, bar_s, 299, 2097156
+5143, 4_2_3, znaki1, 299, 0
+5144, brick1, znaki1, 299, 0
+5145, bush1, kgn_vegetation, 299, 2097156
+5146, glavdor1, znaki1, 299, 0
+5147, ogr40, znaki1, 299, 0
+5148, ogr90, znaki1, 299, 0
+5149, ogr90cam, znaki1, 299, 0
+5150, ostanovka_zap1, znaki1, 299, 0
+5151, op_pov_1, znaki1, 299, 0
+5152, peshehod1, znaki1, 299, 0
+5153, ustupi_suka_1, znaki1, 299, 0
+5154, zapravka1, znaki1, 299, 0
+5155, zabik2_a, zabik2_a, 299, 2097156
+5156, skybox, skybox, 299, 0
+5164, kiosk1, kiosk1, 299, 0
+5165, kiosk3, kiosk1, 299, 0
+5166, kiosk4, kiosk1, 299, 0
+5167, garagi, garagi, 299, 0
+5181, zabor01, zabor01, 299, 2097156
+5182, ul_fonar, ul_fonar, 299, 0
+5183, skameyka, skameyka, 299, 2097156
+5184, plant, plant, 299, 0
+5185, futbol_pole, futbol_pole, 299, 0
+5186, fonar, fonar, 299, 0
+5193, dedinside, melochnyi, 299, 2097152
+5194, zabo, melochnyi, 299, 0
+5195, stolbakk, melochnyi, 299, 0
+5200, generator, nasos, 299, 0
+5201, konteyner, generator, 299, 0
+5202, konteynery, konteynery, 299, 0
+5203, kucha, cp26_kucha, 299, 0
+5204, plita, cp26_plita, 299, 0
+5205, plita2, generator, 299, 0
+5206, smes, generator, 299, 0
+5207, truba, generator, 299, 0
+5208, truba1, cp26_truba1, 299, 0
+5209, yachiki, cp26_yachiki, 299, 0
+5210, barer1, cp26_barer1, 299, 0
+5211, barer2, cp26_barer2, 299, 0
+5212, zabor, cp26_zabor, 299, 0
+5213, plsch, props_2, 299, 0
+5214, pipe2, props_2, 299, 0
+5215, pipe, props_2, 299, 0
+5216, katush, props_2, 299, 0
+5217, kacheli, props_2, 299, 0
+5218, kach2, props_2, 299, 0
+5219, gribok, props_2, 299, 0
+5220, gorodok, gorodok, 299, 0
+5221, 976850d8_2, props_2, 299, 0
+5222, 976850d8_1, props_2, 299, 0
+5223, 976850d8, props_2, 299, 0
+5224, 772b1d83, props_2, 299, 0
+5225, 111jiagbaum2, props_2, 299, 0
+5226, 7d2758f0, props_2, 299, 0
+5233, peredoh, peredoh, 299, 0
+5234, lp2, lp2, 299, 0
+5235, detizab, detizab, 299, 2097156
+5236, cercovs, cercovs, 299, 0
+5239, det5, det5_tex, 299, 0
+5240, mus39, propsma1, 299, 0
+5241, ost34, propsma1, 299, 0
+5254, kortik, kortik, 299, 2097156
+5256, sbet01, sbet01, 299, 0
+5260, klumba_01, kgn_vegetation, 299, 2097152
+5261, kumba_20, kgn_vegetation, 299, 2097156
+5301, 17-19, 17-19, 299, 0
+5302, 17-19a, 17-19, 299, 0
+5303, baner1, baner_shared, 299, 0
+5304, baner2, baner_shared, 299, 0
+5305, baner3, baner_shared, 299, 0
+5306, baner4, baner_shared, 299, 0
+5307, baner5, baner_shared, 299, 0
+5308, baner6, baner_shared, 299, 0
+5309, baner7, baner_shared, 299, 0
+5310, baner8, baner_shared, 299, 0
+5311, znak4, baner1, 299, 0
+5312, znak5, baner1, 299, 0
+5313, znak6, baner1, 299, 0
+5314, mr_bin, baner1, 299, 0
+5354, pl_03, pl_03, 299, 0
+5355, str_zem, str_msr, 299, 0
+5356, str_kub2, str_msr, 299, 0
+5357, str_kub1, str_msr, 299, 0
+5358, str_krp, str_msr, 299, 0
+5359, str_dsk2, str_msr, 299, 0
+5420, stbus1, stbus1, 299, 2097156
+5421, kb405s1, kb405, 299, 0
+5422, kb405s2, kb405, 299, 0
+5423, kb405s3, kb405, 299, 0
+5424, kb405s4, kb405, 299, 0
+5429, stellak1, l01_grassbcmat_tc, 299, 0
+5431, stellak2, stellak2, 299, 0
+5438, turma3, turma, 299, 0
+5439, turma4, turma, 299, 0
+5440, telebash, telebash, 299, 0
+5441, pareta, telebash, 299, 0
+5442, army_24, army_24, 299, 0
+5443, cachok, cachok, 299, 0
+5444, muss, muss, 299, 0
+5445, kgn_vodomat, kgn_vodomat, 299, 0
+5476, kgn_silomer, kgn_silomer, 299, 0
+5477, kgn_kacheli, kgn_kacheli, 299, 0
+5478, kgn_kacheli2, kgn_kacheli, 299, 0
+5694, krg_lamppost2, krg_lamppost, 299, 0
+5695, krg_lamppost1, krg_lamppost, 299, 0
+5696, kgn_fonstolb, kgn_fonstolb, 299, 0
+5702, krg_lamppost3, krg_lamppost, 299, 0
+5703, krg_dirstolb, krg_dirstolb, 299, 0
+5704, krg_dirstolb1, krg_dirstolb, 299, 0
+5781, grassbackground, kgn_vegetation, 90, 0
+5782, gasstationold, gasstationold, 299, 2097156
+5785, bsn01, bsn01, 299, 0
+5789, coffeepoint, coffeepoint, 299, 0
+5795, grassbackgroundclub, kgn_vegetation, 299, 2097156
+5802, floor_1, floorprops, 299, 0
+5803, floor_2, floorprops, 299, 0
+5804, garage, garage, 299, 0
+5805, polosa, polosa, 299, 0
+5807, zabor2, zabor2, 299, 0
+5808, zabr01, zabr01, 299, 0
+5809, srg_sto1c, kurgan_obj, 299, 0
+5810, taxi_arzc, kurgan_obj, 299, 0
+5811, bankomat_1, bankomat_1, 299, 0
+5812, bankomat_2, bankomat_2, 299, 0
+5829, trap, trap, 299, 0
+5835, roadpost, krg_dirstolb, 299, 0
+5843, 1b21379e, props_2, 299, 0
+5844, a271cdbc, props_2, 299, 0
+5845, kpps, kpps, 299, 0
+5846, mn, mn, 299, 0
+5847, perehs, perehs, 299, 0
+5848, s_sign_0, s_sign_0, 299, 0
+5849, teslapower1, teslapower1, 299, 0
+5850, us_azs1, us_azs1, 299, 0
+5851, tbsh, tbsh, 299, 0
+5852, fence_main_a, zabik2_a, 299, 0
+5853, mc_assaultcourse1, voen, 299, 0
+5854, mc_assaultcourse2, voen, 299, 0
+5900, turnleft, segterra_crb, 299, 0
+5901, arrowcenter, segterra_crb, 299, 0
+5902, centerturnright, segterra_crb, 299, 0
+5903, centerturnleft, segterra_crb, 299, 0
+5905, playground, playground, 299, 0
+5933, carspriz, carspriz, 299, 0
+5981, ch_chktkrg, ch_chktkrg, 299, 0
+5982, ch_chktkrg2, ch_chktkrg, 299, 0
+5983, ch_chktkrg3, ch_chktkrg, 299, 0
+5984, ch_chktkrg4, ch_chktkrg, 299, 0
+5985, ch_chktkrg6, ch_chktkrg, 299, 0
+5986, ch_chktkrg7, ch_chktkrg, 299, 0
+5987, ch_chktkrg8, ch_chktkrg, 299, 0
+5988, ch_chktkrg9, ch_chktkrg, 299, 0
+5989, ch_chktkrg10, ch_chktkrg, 299, 0
+5990, ch_chktkrg11, ch_chktkrg, 299, 0
+5991, ch_chktkrg12, ch_chktkrg, 299, 0
+5992, ch_chktkrg13, ch_chktkrg, 299, 0
+5993, cht_tchkg2, cht_tchk2, 299, 0
+6044, kgn_sosna_les1, kgn_vegetation, 299, 2097156
+6045, kgn_sosna, kgn_vegetation, 160, 2097156
+6080, fes_flatcar, fes_flatcar, 299, 0
+6086, chs4_obj, chs4_obj, 299, 0
+6087, fes3_closed, fes3_shared, 299, 0
+6088, fes3_open, fes3_shared, 299, 0
+6097, c4fes_closed, c4fes_shared, 299, 0
+6098, c4fes_open, c4fes_shared, 299, 0
+6152, rust_bus_shelter, rust_bus_shelter, 299, 0
+6197, market_kiosk, market_kiosk, 299, 0
+6370, nr_tachka, nr_tachka, 299, 0
+6371, nr_konus, nr_konus, 299, 0
+6372, nr_gormusor, nr_gormusor, 299, 0
+6444, kgn_drive, kgn_drive, 299, 0
+6445, kgn_parkomat, kgn_parkomat, 299, 0
+6534, ufo_rgb, ufo_rgb, 299, 0
+6535, krp_stela, krp_stela, 299, 0
+6536, kgn_roadworks_row, kgn_roadworks_row, 299, 0
+14810, tlod5096, kgn_treelod, 650, 2097156
+14811, tlod5097, kgn_treelod, 650, 2097156
+14812, tlod5098, kgn_treelod, 650, 2097156
+14813, tlod5099, kgn_treelod, 650, 2097156
+14814, tlod5100, kgn_treelod, 650, 2097156
+14815, tlod5103, kgn_treelod, 650, 2097156
+14816, tlod5104, kgn_treelod, 650, 2097156
+14817, tlod5108, kgn_treelod, 650, 2097156
+14818, tlod5130, kgn_treelod, 650, 2097156
+14819, tlod5131, kgn_treelod, 650, 2097156
+14820, tlod5781, kgn_treelod, 650, 2097156
+14821, tlod6044, kgn_treelod, 650, 2097156
+14822, tlod6045, kgn_treelod, 650, 2097156
+14823, kgn_star_pole, kgn_star_pole, 299, 0
+14824, kgn_lightbell, kgn_lightbell, 299, 0
+14825, kgn_icewall12, kgn_icewall12, 299, 0
+14826, kgn_iceslide, kgn_iceslide, 299, 0
+14827, kgn_garland_2row, kgn_garland_2row, 299, 0
+14828, kgn_beachperg, kgn_beachperg, 299, 0
+14829, kgn_beachkiosk, kgn_beachkiosk, 299, 0
+end
+tobj
+end
+2dfx
+end
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,310 @@
+objs
+5486, int_ment01, int_ment0, 100, 0
+5487, int_ment02, int_ment0, 100, 0
+5488, int_ment03, int_ment0, 100, 0
+5489, int_ment04, int_ment0, 100, 0
+5490, salon, salon, 100, 0
+5491, ash, ash, 100, 0
+5492, bol, bol, 100, 0
+5494, cas1, cas1, 100, 0
+5495, cas2, cas2, 100, 0
+5496, cas3, cas3, 100, 0
+5497, cas4, cas4, 100, 0
+5498, shop, shop, 100, 0
+5499, zak1, zak, 100, 0
+5500, garaj_new, garaj_new, 100, 0
+5501, garaj_ussr, garaj_ussr, 100, 0
+5502, kv1, kv1, 100, 0
+5503, kv2, kv2, 100, 0
+5504, kv3, kv3, 100, 0
+5505, sklad_int, sklad_int, 100, 0
+5507, int_zavod, int_zavod, 100, 0
+5508, int_oxota, int_oxota, 100, 0
+5509, int_ofis2, int_ofis2, 100, 0
+5510, int_guchi, int_guchi, 100, 0
+5511, int_bar, int_bar, 100, 0
+5512, int_ofis01, int_ofis01, 100, 0
+5610, MANS01, INTS, 100, 0
+5611, MANS02, INTS, 100, 0
+5612, MANS03, INTS, 100, 0
+5613, MANS04, INTS, 100, 0
+5621, OILINT01, INTS, 100, 0
+5622, OILINT02, INTS, 100, 0
+5623, MED01, med26_hospital, 100, 0
+5624, MED02, med26_hospital, 100, 0
+5625, MED03, med26_hospital, 100, 0
+5626, MENT01, INTS, 100, 0
+5627, MENT02, INTS, 100, 0
+5629, avtoschoo_int, INTS, 100, 0
+6447, kgov_01, kgov_arch, 100, 0
+6448, kgov_02, kgov_arch, 100, 0
+6449, kgov_03, kgov_arch, 100, 0
+6450, kgov_04, kgov_arch, 100, 0
+6451, kgov_05, kgov_arch, 100, 0
+6452, kgov_06, kgov_arch, 100, 0
+6453, kgov_07, kgov_arch, 100, 0
+6454, kgov_08, kgov_decor, 100, 0
+6455, kgov_09, kgov_decor, 100, 0
+6456, kgov_10, kgov_props, 100, 0
+6457, kgov_11, kgov_extra, 100, 0
+6458, kgov_12, kgov_arch, 100, 0
+6459, kgov_13, kgov_decor, 100, 0
+6460, kgov_14, kgov_props, 100, 0
+6461, kgov_15, kgov_extra, 100, 0
+6462, kgov_16, kgov_arch, 100, 0
+6463, kgov_17, kgov_arch, 100, 0
+6464, kgov_18, kgov_decor, 100, 0
+6465, kgov_19, kgov_decor, 100, 0
+6466, kgov_20, kgov_arch, 100, 0
+6467, kgov_21, kgov_arch, 100, 0
+6468, kgov_22, kgov_arch, 100, 0
+6469, kgov_23, kgov_decor, 100, 0
+6470, kgov_24, kgov_arch, 100, 0
+6471, kgov_25, kgov_decor, 100, 0
+6472, kgov_26, kgov_extra, 100, 0
+6473, kgov_27, kgov_floor, 100, 0
+6474, kgov_28, kgov_floor, 100, 0
+6475, kgov_29, kgov_entry, 100, 0
+5640, vesti_int01, INTS, 100, 0
+5641, vesti_int02, INTS, 100, 0
+5674, INT_MC01, INTS, 100, 0
+5675, INT_MC02, INTS, 100, 0
+5676, f26_fsb01_a, f26_office, 100, 0
+5677, f26_fsb02, f26_office, 100, 0
+5678, f26_fsb03, f26_office, 100, 0
+5682, INTSKLAD, INTS, 100, 0
+5683, KAZARMAINT, INTS, 100, 0
+5684, SBER01, INTS, 100, 0
+5685, SBER02, INTS, 100, 0
+5686, apartment1_sov, apartment1_sov, 100, 0
+5687, apartment2_sov, apartment2_sov, 100, 0
+5688, apartment3_sov, apartment3_sov, 100, 0
+5689, apartment4, apartment4, 100, 0
+5690, apartment5, apartment5, 100, 0
+5692, int5ka, int5ka, 100, 0
+5693, derdon, ints, 100, 0
+5814, pod2, pod2, 100, 0
+5815, prem_gar, prem_gar, 100, 0
+5816, zavod1, zavod1, 100, 0
+5817, lyxes1, lyxes1, 100, 0
+5818, kom3, kom3, 100, 0
+5819, kom2, kom2, 100, 0
+5820, kom1, kom1, 100, 0
+5821, elit_gar, elit_gar, 100, 0
+5822, 2autosal, 2autosal, 100, 0
+5823, sto, sto, 100, 0
+5831, mag, mag, 100, 0
+5855, int_kurgan, int_kurgan, 100, 0
+5856, int_kurgan2, int_kurgan, 100, 0
+5857, int_kurgan3, int_kurgan, 100, 0
+5870, sr_intk, sr_intk, 100, 0
+5871, sr_intk2, sr_intk, 100, 0
+5872, sr_intk3, sr_intk, 100, 0
+5873, int_car_market_p6, n_carsale_int, 100, 0
+5874, int_car_market_p2, n_carsale_int, 100, 0
+5875, int_car_market_p3, n_carsale_int, 100, 0
+5876, int_car_market_p1, n_carsale_int, 100, 0
+5877, int_car_market_dc_1, n_carsale_int, 60, 4
+5878, int_car_market_dc_2, n_carsale_int, 60, 4
+5879, int_car_market_dc_3, n_carsale_int, 60, 4
+5880, int_car_market_dc_4, n_carsale_int, 60, 4
+5881, int_car_market_op, n_carsale_int, 100, 0
+5882, int_car_market_dt_1, n_carsale_int, 100, 0
+5883, int_car_market_1, n_carsale_int, 100, 0
+5884, int_car_market_st_1, n_carsale_int, 60, 128
+5884, arztwn_hall, arztwn, 100, 0
+5885, arztwn_hall2, arztwn, 100, 0
+5886, arztwn_hall3, arztwn, 100, 0
+5887, arztwn_hall3_z, arztwn, 100, 0
+5889, podjezd_1, podjezd_1, 100, 0
+5890, bolnica_int, bolnica_int, 100, 0
+5891, autosalon_int, autosalon_int, 100, 0
+5904, intra_stoyanka, intra_stoyanka, 100, 0
+5932, int_gar_vip, int_gar_vip, 100, 0
+5937, voenp, voenp, 100, 0
+5938, mport, mport, 100, 0
+5939, cs_go, cs_go, 100, 0
+6006, sportik, sportik, 100, 0
+6357, limit_club, limit_club, 100, 0
+6365, limit_part2, limit_club, 100, 0
+6358, limit_part3, limit_club, 100, 0
+6359, limit_part4, limit_club, 100, 0
+6360, limit_part5, limit_club, 100, 0
+6361, limit_part6, limit_club, 100, 0
+6362, kgn_sobranie_hall, kgn_sobranie_int, 100, 0
+6363, kgn_sobranie_int, kgn_sobranie_int, 100, 0
+6364, kgn_sobranie_rooms, kgn_sobranie_int, 100, 0
+6366, limit_part7, limit_club, 100, 0
+6367, limit_part8, limit_club, 100, 0
+6368, kgn_paryshev_int, kgn_paryshev_int, 100, 0
+6373, kgn_rg_left, kgn_police_int, 100, 0
+6374, kgn_rg_right, kgn_police_int, 100, 0
+6375, fsin_west, cx_fsin_int, 100, 0
+6376, fsin_east, cx_fsin_int, 100, 0
+6377, fsin_canteen, cx_fsin_int, 100, 0
+6378, fs_d_cell, cx_fsin_int, 100, 0
+6379, fs_d_office, cx_fsin_int, 100, 0
+6380, fs_d_entry, cx_fsin_int, 100, 0
+6381, fs_d_gate, cx_fsin_int, 100, 0
+6382, smi_wing_l, kgn_smi, 100, 0
+6383, smi_wing_r, kgn_smi, 100, 0
+6384, smi_news, kgn_smi, 100, 0
+6385, smi_talk, kgn_smi, 100, 0
+6386, sm_d_office, kgn_smi, 100, 0
+6387, sm_d_entry, kgn_smi, 100, 0
+6388, sm_d_studio, kgn_smi, 100, 0
+6389, sm_d_wc, kgn_smi, 100, 0
+6393, tax_wing_l, cx_tax_int, 100, 0
+6394, tax_wing_r, cx_tax_int, 100, 0
+6395, tax_court_l, cx_tax_int, 100, 0
+6396, tax_court_r, cx_tax_int, 100, 0
+6397, tx_d_office, cx_tax_int, 100, 0
+6398, tx_d_entry, cx_tax_int, 100, 0
+6399, tx_d_court, cx_tax_int, 100, 0
+6400, tx_d_cell, cx_tax_int, 100, 0
+6401, tx_d_wc, cx_tax_int, 100, 0
+6426, zz_club_int, zz_club_int, 100, 0
+6427, zz_club_p2, zz_club_int, 100, 0
+6428, zz_club_p3, zz_club_int, 100, 0
+6429, zz_club_p4, zz_club_int, 100, 0
+6430, play_kafe_1, play_kafe, 100, 0
+6431, play_kafe_2, play_kafe, 100, 0
+6432, play_kafe_3, play_kafe, 100, 0
+6433, play_kafe_4, play_kafe, 100, 0
+6438, pt_store, pt_store, 100, 0
+6439, pt_store_p2, pt_store, 100, 0
+6440, pt_store_p3, pt_store, 100, 0
+6441, pt_store_p4, pt_store, 100, 0
+6446, sklad_int_b, sklad_int, 100, 0
+6476, f26_fsb01_b, f26_office, 100, 0
+6477, f26_fsb01_c, f26_office, 100, 0
+6478, psy_hosp_01, psy_hosp, 100, 0
+6479, psy_hosp_02, psy_hosp, 100, 0
+6480, psy_hosp_03, psy_hosp, 100, 0
+6481, psy_hosp_04, psy_hosp, 100, 0
+6482, psy_hosp_05, psy_hosp, 100, 0
+6483, psy_hosp_06, psy_hosp, 100, 0
+6484, psy_hosp_07, psy_hosp, 100, 0
+6485, tax_wing_l_2, cx_tax_int, 100, 0
+6486, tax_wing_l_3, cx_tax_int, 100, 0
+6487, tax_wing_l_4, cx_tax_int, 100, 0
+6488, tax_wing_r_2, cx_tax_int, 100, 0
+6489, tax_wing_r_3, cx_tax_int, 100, 0
+6490, tax_wing_r_4, cx_tax_int, 100, 0
+6491, tax_court_l_2, cx_tax_int, 100, 0
+6492, tax_court_r_2, cx_tax_int, 100, 0
+6493, tax_court_r_3, cx_tax_int, 100, 0
+6494, sm_add_01, kgn_smi, 100, 0
+6495, sm_add_02, kgn_smi, 100, 0
+6496, sm_add_03, kgn_smi, 100, 0
+6497, sm_add_04, kgn_smi, 100, 0
+6498, sm_add_05, kgn_smi, 100, 0
+6499, sm_add_06, kgn_smi, 100, 0
+6500, sm_add_07, kgn_smi, 100, 0
+6501, sm_add_08, kgn_smi, 100, 0
+6502, sm_add_09, kgn_smi, 100, 0
+6503, sm_add_10, kgn_smi, 100, 0
+6504, sm_add_11, kgn_smi, 100, 0
+6505, sm_add_12, kgn_smi, 100, 0
+6506, sm_add_13, kgn_smi, 100, 0
+6507, sm_add_14, kgn_smi, 100, 0
+6508, sm_add_15, kgn_smi, 100, 0
+6509, sm_add_16, kgn_smi, 100, 0
+6510, sm_add_17, kgn_smi, 100, 0
+6511, sm_add_18, kgn_smi, 100, 0
+6512, sm_add_19, kgn_smi, 100, 0
+6513, fsin_east2, cx_fsin_int, 100, 0
+6518, fsin_east3, cx_fsin_int, 100, 0
+6519, fsin_west2, cx_fsin_int, 100, 0
+6520, fsin_west3, cx_fsin_int, 100, 0
+6521, fsin_west4, cx_fsin_int, 100, 0
+6522, rg_d_office, kgn_police_int, 100, 0
+6523, rg_d_cell1, kgn_police_int, 100, 0
+6524, rg_d_cell2, kgn_police_int, 100, 0
+6525, tx_d_exit, cx_tax_int, 100, 0
+6526, kgn_rg_left2, kgn_police_int, 100, 0
+6527, kgn_rg_left3, kgn_police_int, 100, 0
+6528, kgn_rg_right2, kgn_police_int, 100, 0
+6529, cas1_p2, cas1, 100, 0
+6530, cas1_p3, cas1, 100, 0
+6531, cas1_p4, cas1, 100, 0
+6532, cas1_p5, cas1, 100, 0
+6533, cas2_p2, cas2_p2, 100, 0
+6652, med26_04, med26_hospital, 100, 0
+6653, med26_05, med26_hospital, 100, 0
+6654, med26_06, med26_hospital, 100, 0
+6655, med26_07, med26_hospital, 100, 0
+6656, med26_08, med26_hospital, 100, 0
+6657, med26_09, med26_hospital, 100, 0
+6658, med26_10, med26_hospital, 100, 0
+6659, med26_11, med26_hospital, 100, 0
+6660, med26_door_n, med26_hospital, 100, 0
+6661, med26_door_s, med26_hospital, 100, 0
+6662, med26_door_e, med26_hospital, 100, 0
+end
+tobj
+end
+2dfx
+end
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

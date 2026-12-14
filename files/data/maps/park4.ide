@@ -1,0 +1,16 @@
+objs
+12000, park4_ter00, segterra_crb, 299, 0
+12001, park4_ter01, segterra_crb, 299, 0
+12002, park4_ter02, segterra_crb, 299, 0
+12003, park4_ter03, segterra_crb, 299, 0
+12004, park4_ter10, segterra_crb, 299, 0
+12005, park4_ter11, segterra_crb, 299, 0
+12006, park4_ter12, segterra_crb, 299, 0
+12007, park4_ter13, segterra_crb, 299, 0
+12008, park4_ter20, segterra_crb, 299, 0
+12009, park4_ter21, segterra_crb, 299, 0
+12010, park4_ter22, segterra_crb, 299, 0
+12011, park4_ter23, segterra_crb, 299, 0
+12012, park4_shore, segterra_crb, 299, 0
+12013, park4_water, segterra_crb, 299, 0
+end

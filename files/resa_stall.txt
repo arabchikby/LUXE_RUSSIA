@@ -1,0 +1,366 @@
+[1403480 ms] STALL: game loop 16 ms ago, present entered 1403480 ms ago, swap idle (started 1403480 ms ago, ended 1403480 ms ago)
+[1404297 ms] recovered after 817 ms
+[1406114 ms] STALL: game loop 2006 ms ago, present entered 13 ms ago, swap idle (started 12 ms ago, ended 9 ms ago)
+[1406297 ms] recovered after 183 ms
+[22936 ms] STALL: game loop 16 ms ago, present entered 22936 ms ago, swap idle (started 22936 ms ago, ended 22936 ms ago)
+[23386 ms] recovered after 450 ms
+[25303 ms] STALL: game loop 2015 ms ago, present entered 52 ms ago, swap idle (started 52 ms ago, ended 49 ms ago)
+[25371 ms] recovered after 68 ms
+[228979 ms] STALL: game loop 35903 ms ago, present entered 35940 ms ago, swap idle (started 35940 ms ago, ended 35933 ms ago)
+[229139 ms] recovered after 160 ms
+[29453 ms] STALL: game loop 16 ms ago, present entered 29453 ms ago, swap idle (started 29453 ms ago, ended 29453 ms ago)
+[29853 ms] recovered after 400 ms
+[301069 ms] STALL: game loop 119931 ms ago, present entered 119991 ms ago, swap idle (started 119991 ms ago, ended 119984 ms ago)
+[301185 ms] recovered after 116 ms
+[417821 ms] STALL: game loop 98043 ms ago, present entered 5 ms ago, swap idle (started 5 ms ago, ended 98084 ms ago)
+[418018 ms] recovered after 197 ms
+[70924 ms] STALL: game loop 16 ms ago, present entered 70924 ms ago, swap idle (started 70924 ms ago, ended 70924 ms ago)
+[71474 ms] recovered after 550 ms
+[17112 ms] STALL: game loop 16 ms ago, present entered 17112 ms ago, swap idle (started 17112 ms ago, ended 17112 ms ago)
+[17679 ms] recovered after 567 ms
+[126750 ms] STALL: game loop 59295 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 59330 ms ago)
+[126815 ms] recovered after 65 ms
+[348696 ms] STALL: game loop 47913 ms ago, present entered 47924 ms ago, swap idle (started 47924 ms ago, ended 47906 ms ago)
+[348733 ms] recovered after 37 ms
+[557114 ms] STALL: game loop 202752 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 202783 ms ago)
+[557188 ms] recovered after 74 ms
+[54913 ms] STALL: game loop 16 ms ago, present entered 54913 ms ago, swap idle (started 54913 ms ago, ended 54913 ms ago)
+[17718 ms] STALL: game loop 16 ms ago, present entered 17718 ms ago, swap idle (started 17718 ms ago, ended 17718 ms ago)
+[18469 ms] recovered after 751 ms
+[20335 ms] STALL: game loop 2007 ms ago, present entered 0 ms ago, swap idle (started 3 ms ago, ended 1 ms ago)
+[20786 ms] recovered after 451 ms
+[175009 ms] STALL: game loop 54738 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 54788 ms ago)
+[175068 ms] recovered after 59 ms
+[361723 ms] STALL: game loop 148567 ms ago, present entered 6 ms ago, swap idle (started 6 ms ago, ended 148599 ms ago)
+[361889 ms] recovered after 166 ms
+[18135 ms] STALL: game loop 16 ms ago, present entered 18135 ms ago, swap idle (started 18135 ms ago, ended 18135 ms ago)
+[19735 ms] recovered after 1600 ms
+[21601 ms] STALL: game loop 2007 ms ago, present entered 23 ms ago, swap idle (started 23 ms ago, ended 20 ms ago)
+[22018 ms] recovered after 417 ms
+[16167 ms] STALL: game loop 14 ms ago, present entered 16167 ms ago, swap idle (started 16167 ms ago, ended 16167 ms ago)
+[16650 ms] recovered after 483 ms
+[132170 ms] STALL: game loop 40814 ms ago, present entered 1 ms ago, swap idle (started 1 ms ago, ended 40850 ms ago)
+[132276 ms] recovered after 106 ms
+[36456 ms] STALL: game loop 17 ms ago, present entered 36456 ms ago, swap idle (started 36456 ms ago, ended 36456 ms ago)
+[37056 ms] recovered after 600 ms
+[38906 ms] STALL: game loop 2008 ms ago, present entered 6 ms ago, swap idle (started 5 ms ago, ended 2 ms ago)
+[39256 ms] recovered after 350 ms
+[16945 ms] STALL: game loop 17 ms ago, present entered 16945 ms ago, swap idle (started 16945 ms ago, ended 16945 ms ago)
+[17712 ms] recovered after 767 ms
+[19562 ms] STALL: game loop 2008 ms ago, present entered 21 ms ago, swap idle (started 20 ms ago, ended 18 ms ago)
+[20045 ms] recovered after 483 ms
+[1086655 ms] STALL: game loop 296624 ms ago, present entered 296651 ms ago, swap idle (started 296651 ms ago, ended 296648 ms ago)
+[1086878 ms] recovered after 223 ms
+[22790 ms] STALL: game loop 16 ms ago, present entered 22790 ms ago, swap idle (started 22790 ms ago, ended 22790 ms ago)
+[23390 ms] recovered after 600 ms
+[25257 ms] STALL: game loop 2002 ms ago, present entered 9 ms ago, swap idle (started 8 ms ago, ended 6 ms ago)
+[25857 ms] recovered after 600 ms
+[115973 ms] STALL: game loop 24175 ms ago, present entered 24183 ms ago, swap idle (started 24183 ms ago, ended 24181 ms ago)
+[116120 ms] recovered after 147 ms
+[196066 ms] STALL: game loop 55364 ms ago, present entered 1 ms ago, swap idle (started 1 ms ago, ended 55374 ms ago)
+[196158 ms] recovered after 92 ms
+[83479 ms] STALL: game loop 15 ms ago, present entered 83479 ms ago, swap idle (started 83479 ms ago, ended 83479 ms ago)
+[84496 ms] recovered after 1017 ms
+[86329 ms] STALL: game loop 2001 ms ago, present entered 30 ms ago, swap idle (started 29 ms ago, ended 24 ms ago)
+[87080 ms] recovered after 751 ms
+[181560 ms] STALL: game loop 13329 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 13400 ms ago)
+[181692 ms] recovered after 132 ms
+[233637 ms] STALL: game loop 19107 ms ago, present entered 1 ms ago, swap idle (started 1 ms ago, ended 19160 ms ago)
+[233718 ms] recovered after 81 ms
+[296221 ms] STALL: game loop 9843 ms ago, present entered 9894 ms ago, swap idle (started 9894 ms ago, ended 9884 ms ago)
+[296353 ms] recovered after 132 ms
+[47918 ms] STALL: game loop 16 ms ago, present entered 47918 ms ago, swap idle (started 47918 ms ago, ended 47918 ms ago)
+[48718 ms] recovered after 800 ms
+[50535 ms] STALL: game loop 2010 ms ago, present entered 607 ms ago, swap idle (started 607 ms ago, ended 601 ms ago)
+[52118 ms] recovered after 1583 ms
+[104038 ms] STALL: game loop 29768 ms ago, present entered 3 ms ago, swap idle (started 3 ms ago, ended 29833 ms ago)
+[104216 ms] recovered after 178 ms
+[843165 ms] STALL: game loop 212172 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 212267 ms ago)
+[843536 ms] recovered after 371 ms
+[863586 ms] STALL: game loop 4732 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 4741 ms ago)
+[863700 ms] recovered after 114 ms
+[958060 ms] STALL: game loop 64437 ms ago, present entered 4 ms ago, swap idle (started 4 ms ago, ended 64496 ms ago)
+[958232 ms] recovered after 172 ms
+[1067265 ms] STALL: game loop 31156 ms ago, present entered 1 ms ago, swap idle (started 1 ms ago, ended 31208 ms ago)
+[1067499 ms] recovered after 234 ms
+[1428644 ms] STALL: game loop 193767 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 193799 ms ago)
+[1428805 ms] recovered after 161 ms
+[41145 ms] STALL: game loop 16 ms ago, present entered 41145 ms ago, swap idle (started 41145 ms ago, ended 41145 ms ago)
+[41846 ms] recovered after 701 ms
+[43712 ms] STALL: game loop 2008 ms ago, present entered 32 ms ago, swap idle (started 32 ms ago, ended 30 ms ago)
+[44129 ms] recovered after 417 ms
+[74037 ms] STALL: game loop 4368 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 4360 ms ago)
+[74069 ms] recovered after 32 ms
+[132212 ms] STALL: game loop 48364 ms ago, present entered 48376 ms ago, swap idle (started 48376 ms ago, ended 48332 ms ago)
+[132299 ms] recovered after 87 ms
+[267258 ms] STALL: game loop 86831 ms ago, present entered 86877 ms ago, swap idle (started 86877 ms ago, ended 86865 ms ago)
+[267442 ms] recovered after 184 ms
+[388489 ms] STALL: game loop 47660 ms ago, present entered 1 ms ago, swap idle (started 1 ms ago, ended 47704 ms ago)
+[388538 ms] recovered after 49 ms
+[26984 ms] STALL: game loop 16 ms ago, present entered 26984 ms ago, swap idle (started 26984 ms ago, ended 26984 ms ago)
+[27834 ms] recovered after 850 ms
+[29635 ms] STALL: game loop 2001 ms ago, present entered 660 ms ago, swap idle (started 657 ms ago, ended 654 ms ago)
+[31218 ms] recovered after 1583 ms
+[74028 ms] STALL: game loop 5827 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 5844 ms ago)
+[74160 ms] recovered after 132 ms
+[141395 ms] STALL: game loop 17513 ms ago, present entered 17531 ms ago, swap idle (started 17531 ms ago, ended 17524 ms ago)
+[141468 ms] recovered after 73 ms
+[200076 ms] STALL: game loop 4866 ms ago, present entered 4885 ms ago, swap idle (started 4885 ms ago, ended 4873 ms ago)
+[200157 ms] recovered after 81 ms
+[291918 ms] STALL: game loop 6232 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 6264 ms ago)
+[292011 ms] recovered after 93 ms
+[427481 ms] STALL: game loop 37271 ms ago, present entered 37291 ms ago, swap idle (started 37291 ms ago, ended 37288 ms ago)
+[427543 ms] recovered after 62 ms
+[517954 ms] STALL: game loop 17760 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 17778 ms ago)
+[517977 ms] recovered after 23 ms
+[650915 ms] STALL: game loop 84132 ms ago, present entered 3 ms ago, swap idle (started 83930 ms ago, ended 83923 ms ago)
+[651802 ms] recovered after 887 ms
+[735747 ms] STALL: game loop 33969 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 34004 ms ago)
+[735819 ms] recovered after 72 ms
+[837123 ms] STALL: game loop 88171 ms ago, present entered 88245 ms ago, swap idle (started 88245 ms ago, ended 88229 ms ago)
+[837325 ms] recovered after 202 ms
+[909545 ms] STALL: game loop 9429 ms ago, present entered 2 ms ago, swap idle (started 1 ms ago, ended 9475 ms ago)
+[909829 ms] recovered after 284 ms
+[975903 ms] STALL: game loop 44708 ms ago, present entered 1 ms ago, swap idle (started 1 ms ago, ended 44736 ms ago)
+[976107 ms] recovered after 204 ms
+[19118 ms] STALL: game loop 17 ms ago, present entered 19118 ms ago, swap idle (started 19118 ms ago, ended 19118 ms ago)
+[20184 ms] recovered after 1066 ms
+[22051 ms] STALL: game loop 2007 ms ago, present entered 96 ms ago, swap idle (started 96 ms ago, ended 95 ms ago)
+[22434 ms] recovered after 383 ms
+[18501 ms] STALL: game loop 16 ms ago, present entered 18501 ms ago, swap idle (started 18501 ms ago, ended 18501 ms ago)
+[19168 ms] recovered after 667 ms
+[21035 ms] STALL: game loop 2005 ms ago, present entered 38 ms ago, swap idle (started 38 ms ago, ended 35 ms ago)
+[21485 ms] recovered after 450 ms
+[362665 ms] STALL: game loop 55510 ms ago, present entered 55516 ms ago, swap idle (started 55516 ms ago, ended 55512 ms ago)
+[362851 ms] recovered after 186 ms
+[40918 ms] STALL: game loop 17 ms ago, present entered 40918 ms ago, swap idle (started 40918 ms ago, ended 40918 ms ago)
+[41734 ms] recovered after 816 ms
+[43601 ms] STALL: game loop 2008 ms ago, present entered 11 ms ago, swap idle (started 10 ms ago, ended 3 ms ago)
+[43701 ms] recovered after 100 ms
+[74797 ms] STALL: game loop 7002 ms ago, present entered 4 ms ago, swap idle (started 4 ms ago, ended 7033 ms ago)
+[74828 ms] recovered after 31 ms
+[151305 ms] STALL: game loop 1998 ms ago, present entered 2001 ms ago, swap idle (started 2001 ms ago, ended 1996 ms ago)
+[17888 ms] STALL: game loop 16 ms ago, present entered 17888 ms ago, swap idle (started 17888 ms ago, ended 17888 ms ago)
+[18405 ms] recovered after 517 ms
+[20255 ms] STALL: game loop 2001 ms ago, present entered 20 ms ago, swap idle (started 20 ms ago, ended 16 ms ago)
+[20655 ms] recovered after 400 ms
+[16230 ms] STALL: game loop 16 ms ago, present entered 16230 ms ago, swap idle (started 16230 ms ago, ended 16230 ms ago)
+[16764 ms] recovered after 534 ms
+[18664 ms] STALL: game loop 2016 ms ago, present entered 43 ms ago, swap idle (started 41 ms ago, ended 35 ms ago)
+[18730 ms] recovered after 66 ms
+[29385 ms] STALL: game loop 17 ms ago, present entered 29385 ms ago, swap idle (started 29385 ms ago, ended 29385 ms ago)
+[30118 ms] recovered after 733 ms
+[31984 ms] STALL: game loop 2008 ms ago, present entered 13 ms ago, swap idle (started 13 ms ago, ended 11 ms ago)
+[32434 ms] recovered after 450 ms
+[38460 ms] STALL: game loop 16 ms ago, present entered 38460 ms ago, swap idle (started 38460 ms ago, ended 38460 ms ago)
+[39343 ms] recovered after 883 ms
+[41127 ms] STALL: game loop 2006 ms ago, present entered 55 ms ago, swap idle (started 54 ms ago, ended 52 ms ago)
+[41860 ms] recovered after 733 ms
+[429077 ms] STALL: game loop 1999 ms ago, present entered 2003 ms ago, swap idle (started 2003 ms ago, ended 1996 ms ago)
+[30667 ms] STALL: game loop 17 ms ago, present entered 30667 ms ago, swap idle (started 30667 ms ago, ended 30667 ms ago)
+[31400 ms] recovered after 733 ms
+[47753 ms] STALL: game loop 16530 ms ago, present entered 14882 ms ago, swap idle (started 14880 ms ago, ended 14877 ms ago)
+[51978 ms] recovered after 4225 ms
+[135293 ms] STALL: game loop 2001 ms ago, present entered 2003 ms ago, swap idle (started 2003 ms ago, ended 1994 ms ago)
+[33301 ms] STALL: game loop 16 ms ago, present entered 33301 ms ago, swap idle (started 33301 ms ago, ended 33301 ms ago)
+[33834 ms] recovered after 533 ms
+[35701 ms] STALL: game loop 2003 ms ago, present entered 9 ms ago, swap idle (started 8 ms ago, ended 6 ms ago)
+[35934 ms] recovered after 233 ms
+[166072 ms] STALL: game loop 16 ms ago, present entered 166072 ms ago, swap idle (started 166072 ms ago, ended 166072 ms ago)
+[166772 ms] recovered after 700 ms
+[168672 ms] STALL: game loop 2011 ms ago, present entered 100 ms ago, swap idle (started 100 ms ago, ended 94 ms ago)
+[168939 ms] recovered after 267 ms
+[294535 ms] STALL: game loop 9755 ms ago, present entered 9802 ms ago, swap idle (started 9802 ms ago, ended 9800 ms ago)
+[294766 ms] recovered after 231 ms
+[364154 ms] STALL: game loop 29821 ms ago, present entered 1 ms ago, swap idle (started 1 ms ago, ended 29878 ms ago)
+[364236 ms] recovered after 82 ms
+[448030 ms] STALL: game loop 25604 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 25639 ms ago)
+[448147 ms] recovered after 117 ms
+[483850 ms] STALL: game loop 9992 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 10067 ms ago)
+[483959 ms] recovered after 109 ms
+[583968 ms] STALL: game loop 55958 ms ago, present entered 1 ms ago, swap idle (started 1 ms ago, ended 55991 ms ago)
+[584089 ms] recovered after 121 ms
+[30412 ms] STALL: game loop 17 ms ago, present entered 30412 ms ago, swap idle (started 30412 ms ago, ended 30412 ms ago)
+[31161 ms] recovered after 749 ms
+[26098 ms] STALL: game loop 16 ms ago, present entered 26098 ms ago, swap idle (started 26098 ms ago, ended 26098 ms ago)
+[26881 ms] recovered after 783 ms
+[28715 ms] STALL: game loop 2014 ms ago, present entered 577 ms ago, swap idle (started 577 ms ago, ended 572 ms ago)
+[30598 ms] recovered after 1883 ms
+[72863 ms] STALL: game loop 17 ms ago, present entered 72863 ms ago, swap idle (started 72863 ms ago, ended 72863 ms ago)
+[73737 ms] recovered after 874 ms
+[75587 ms] STALL: game loop 2004 ms ago, present entered 2 ms ago, swap idle (started 1 ms ago, ended 4 ms ago)
+[76220 ms] recovered after 633 ms
+[32081 ms] STALL: game loop 15 ms ago, present entered 32081 ms ago, swap idle (started 32081 ms ago, ended 32081 ms ago)
+[32631 ms] recovered after 550 ms
+[264159 ms] STALL: game loop 26395 ms ago, present entered 26413 ms ago, swap idle (started 26413 ms ago, ended 26409 ms ago)
+[264273 ms] recovered after 114 ms
+[26155 ms] STALL: game loop 17 ms ago, present entered 26155 ms ago, swap idle (started 26155 ms ago, ended 26155 ms ago)
+[27005 ms] recovered after 850 ms
+[28888 ms] STALL: game loop 2017 ms ago, present entered 113 ms ago, swap idle (started 112 ms ago, ended 110 ms ago)
+[29505 ms] recovered after 617 ms
+[27257 ms] STALL: game loop 16 ms ago, present entered 27257 ms ago, swap idle (started 27257 ms ago, ended 27257 ms ago)
+[27841 ms] recovered after 584 ms
+[29707 ms] STALL: game loop 2006 ms ago, present entered 1 ms ago, swap idle (started 25 ms ago, ended 23 ms ago)
+[30191 ms] recovered after 484 ms
+[30085 ms] STALL: game loop 17 ms ago, present entered 30085 ms ago, swap idle (started 30085 ms ago, ended 30085 ms ago)
+[30818 ms] recovered after 733 ms
+[228375 ms] STALL: game loop 48783 ms ago, present entered 48803 ms ago, swap idle (started 48803 ms ago, ended 48799 ms ago)
+[228500 ms] recovered after 125 ms
+[18978 ms] STALL: game loop 16 ms ago, present entered 18978 ms ago, swap idle (started 18978 ms ago, ended 18978 ms ago)
+[19612 ms] recovered after 634 ms
+[21495 ms] STALL: game loop 2012 ms ago, present entered 26 ms ago, swap idle (started 25 ms ago, ended 24 ms ago)
+[21962 ms] recovered after 467 ms
+[35287 ms] STALL: game loop 16 ms ago, present entered 35287 ms ago, swap idle (started 35287 ms ago, ended 35287 ms ago)
+[36071 ms] recovered after 784 ms
+[37921 ms] STALL: game loop 2014 ms ago, present entered 3 ms ago, swap idle (started 144 ms ago, ended 140 ms ago)
+[38487 ms] recovered after 566 ms
+[64646 ms] STALL: game loop 2000 ms ago, present entered 2002 ms ago, swap idle (started 2002 ms ago, ended 2000 ms ago)
+[43854 ms] STALL: game loop 16 ms ago, present entered 43854 ms ago, swap idle (started 43854 ms ago, ended 43854 ms ago)
+[44554 ms] recovered after 700 ms
+[46421 ms] STALL: game loop 2003 ms ago, present entered 13 ms ago, swap idle (started 12 ms ago, ended 9 ms ago)
+[46887 ms] recovered after 466 ms
+[15842 ms] STALL: game loop 17 ms ago, present entered 15842 ms ago, swap idle (started 15842 ms ago, ended 15842 ms ago)
+[16475 ms] recovered after 633 ms
+[18358 ms] STALL: game loop 2005 ms ago, present entered 93 ms ago, swap idle (started 92 ms ago, ended 89 ms ago)
+[18392 ms] recovered after 34 ms
+[104772 ms] STALL: game loop 16 ms ago, present entered 104772 ms ago, swap idle (started 104772 ms ago, ended 104772 ms ago)
+[105455 ms] recovered after 683 ms
+[107339 ms] STALL: game loop 2011 ms ago, present entered 117 ms ago, swap idle (started 116 ms ago, ended 109 ms ago)
+[107355 ms] recovered after 16 ms
+[21436 ms] STALL: game loop 16 ms ago, present entered 21436 ms ago, swap idle (started 21436 ms ago, ended 21436 ms ago)
+[21969 ms] recovered after 533 ms
+[895330 ms] STALL: game loop 2003 ms ago, present entered 51 ms ago, swap idle (started 51 ms ago, ended 42 ms ago)
+[895382 ms] recovered after 52 ms
+[18062 ms] STALL: game loop 16 ms ago, present entered 18062 ms ago, swap idle (started 18062 ms ago, ended 18062 ms ago)
+[18862 ms] recovered after 800 ms
+[20712 ms] STALL: game loop 2007 ms ago, present entered 37 ms ago, swap idle (started 36 ms ago, ended 35 ms ago)
+[21212 ms] recovered after 500 ms
+[82236 ms] STALL: game loop 25592 ms ago, present entered 25613 ms ago, swap idle (started 25613 ms ago, ended 25608 ms ago)
+[82343 ms] recovered after 107 ms
+[34389 ms] STALL: game loop 16 ms ago, present entered 34389 ms ago, swap idle (started 34389 ms ago, ended 34389 ms ago)
+[35006 ms] recovered after 617 ms
+[36889 ms] STALL: game loop 2012 ms ago, present entered 98 ms ago, swap idle (started 97 ms ago, ended 89 ms ago)
+[36906 ms] recovered after 17 ms
+[24726 ms] STALL: game loop 16 ms ago, present entered 24726 ms ago, swap idle (started 24726 ms ago, ended 24726 ms ago)
+[25443 ms] recovered after 717 ms
+[27276 ms] STALL: game loop 2012 ms ago, present entered 16 ms ago, swap idle (started 16 ms ago, ended 14 ms ago)
+[27410 ms] recovered after 134 ms
+[65270 ms] STALL: game loop 1992 ms ago, present entered 2001 ms ago, swap idle (started 2001 ms ago, ended 1999 ms ago)
+[37312 ms] STALL: game loop 16 ms ago, present entered 37312 ms ago, swap idle (started 37312 ms ago, ended 37312 ms ago)
+[38079 ms] recovered after 767 ms
+[23196 ms] STALL: game loop 17 ms ago, present entered 23196 ms ago, swap idle (started 23196 ms ago, ended 23196 ms ago)
+[23729 ms] recovered after 533 ms
+[25612 ms] STALL: game loop 2011 ms ago, present entered 36 ms ago, swap idle (started 35 ms ago, ended 33 ms ago)
+[25813 ms] recovered after 201 ms
+[18233 ms] STALL: game loop 15 ms ago, present entered 18233 ms ago, swap idle (started 18233 ms ago, ended 18233 ms ago)
+[18950 ms] recovered after 717 ms
+[20833 ms] STALL: game loop 2016 ms ago, present entered 46 ms ago, swap idle (started 45 ms ago, ended 42 ms ago)
+[22167 ms] recovered after 1334 ms
+[16043 ms] STALL: game loop 16 ms ago, present entered 16043 ms ago, swap idle (started 16043 ms ago, ended 16043 ms ago)
+[16693 ms] recovered after 650 ms
+[18576 ms] STALL: game loop 2012 ms ago, present entered 71 ms ago, swap idle (started 69 ms ago, ended 67 ms ago)
+[18593 ms] recovered after 17 ms
+[20922 ms] STALL: game loop 16 ms ago, present entered 20922 ms ago, swap idle (started 20922 ms ago, ended 20922 ms ago)
+[21422 ms] recovered after 500 ms
+[14243 ms] STALL: game loop 16 ms ago, present entered 14243 ms ago, swap idle (started 14243 ms ago, ended 14243 ms ago)
+[14776 ms] recovered after 533 ms
+[15486 ms] STALL: game loop 16 ms ago, present entered 15486 ms ago, swap idle (started 15486 ms ago, ended 15486 ms ago)
+[16069 ms] recovered after 583 ms
+[17969 ms] STALL: game loop 2011 ms ago, present entered 5 ms ago, swap idle (started 4 ms ago, ended 2 ms ago)
+[18320 ms] recovered after 351 ms
+[568044 ms] STALL: game loop 16 ms ago, present entered 568044 ms ago, swap idle (started 568044 ms ago, ended 568044 ms ago)
+[569044 ms] recovered after 1000 ms
+[571028 ms] STALL: game loop 2005 ms ago, present entered 1 ms ago, swap idle (started 26 ms ago, ended 24 ms ago)
+[572078 ms] recovered after 1050 ms
+[17056 ms] STALL: game loop 16 ms ago, present entered 17056 ms ago, swap idle (started 17056 ms ago, ended 17056 ms ago)
+[17473 ms] recovered after 417 ms
+[19473 ms] STALL: game loop 2011 ms ago, present entered 43 ms ago, swap idle (started 41 ms ago, ended 40 ms ago)
+[19823 ms] recovered after 350 ms
+[84868 ms] STALL: game loop 27491 ms ago, present entered 0 ms ago, swap idle (started 0 ms ago, ended 27596 ms ago)
+[84941 ms] recovered after 73 ms
+[313183 ms] STALL: game loop 187324 ms ago, present entered 5 ms ago, swap idle (started 1 ms ago, ended 187413 ms ago)
+[313702 ms] recovered after 519 ms
+[19330 ms] STALL: game loop 15 ms ago, present entered 19330 ms ago, swap idle (started 19330 ms ago, ended 19330 ms ago)
+[19830 ms] recovered after 500 ms
+[21814 ms] STALL: game loop 2009 ms ago, present entered 31 ms ago, swap idle (started 30 ms ago, ended 29 ms ago)
+[21981 ms] recovered after 167 ms
+[19502 ms] STALL: game loop 16 ms ago, present entered 19502 ms ago, swap idle (started 19502 ms ago, ended 19502 ms ago)
+[19969 ms] recovered after 467 ms
+[21969 ms] STALL: game loop 2016 ms ago, present entered 132 ms ago, swap idle (started 131 ms ago, ended 125 ms ago)
+[22669 ms] recovered after 700 ms
+[32456 ms] STALL: game loop 17 ms ago, present entered 32456 ms ago, swap idle (started 32456 ms ago, ended 32456 ms ago)
+[33189 ms] recovered after 733 ms
+[35139 ms] STALL: game loop 2010 ms ago, present entered 20 ms ago, swap idle (started 13 ms ago, ended 10 ms ago)
+[35740 ms] recovered after 601 ms
+[230394 ms] STALL: game loop 39171 ms ago, present entered 4 ms ago, swap idle (started 4 ms ago, ended 39334 ms ago)
+[230755 ms] recovered after 361 ms
+[310708 ms] STALL: game loop 37271 ms ago, present entered 0 ms ago, swap idle (started 0 ms ago, ended 37297 ms ago)
+[310750 ms] recovered after 42 ms
+[37644 ms] STALL: game loop 16 ms ago, present entered 37644 ms ago, swap idle (started 37644 ms ago, ended 37644 ms ago)
+[38245 ms] recovered after 601 ms
+[40228 ms] STALL: game loop 2014 ms ago, present entered 10 ms ago, swap idle (started 8 ms ago, ended 6 ms ago)
+[41245 ms] recovered after 1017 ms
+[69340 ms] STALL: game loop 15 ms ago, present entered 69340 ms ago, swap idle (started 69340 ms ago, ended 69340 ms ago)
+[69957 ms] recovered after 617 ms
+[71923 ms] STALL: game loop 2004 ms ago, present entered 96 ms ago, swap idle (started 94 ms ago, ended 92 ms ago)
+[72523 ms] recovered after 600 ms
+[148446 ms] STALL: game loop 24560 ms ago, present entered 24595 ms ago, swap idle (started 24595 ms ago, ended 24584 ms ago)
+[148616 ms] recovered after 170 ms
+[43756 ms] STALL: game loop 17 ms ago, present entered 43756 ms ago, swap idle (started 43756 ms ago, ended 43756 ms ago)
+[44389 ms] recovered after 633 ms
+[46356 ms] STALL: game loop 2016 ms ago, present entered 21 ms ago, swap idle (started 19 ms ago, ended 17 ms ago)
+[47406 ms] recovered after 1050 ms
+[198002 ms] STALL: game loop 14935 ms ago, present entered 17 ms ago, swap idle (started 17 ms ago, ended 7 ms ago)
+[198035 ms] recovered after 33 ms
+[39043 ms] STALL: game loop 17 ms ago, present entered 39043 ms ago, swap idle (started 39043 ms ago, ended 39043 ms ago)
+[39643 ms] recovered after 600 ms
+[41626 ms] STALL: game loop 2007 ms ago, present entered 18 ms ago, swap idle (started 13 ms ago, ended 9 ms ago)
+[42976 ms] recovered after 1350 ms
+[24955 ms] STALL: game loop 16 ms ago, present entered 24955 ms ago, swap idle (started 24955 ms ago, ended 24955 ms ago)
+[25555 ms] recovered after 600 ms
+[27539 ms] STALL: game loop 2007 ms ago, present entered 6 ms ago, swap idle (started 5 ms ago, ended 3 ms ago)
+[28455 ms] recovered after 916 ms
+[45235 ms] STALL: game loop 6663 ms ago, present entered 1 ms ago, swap idle (started 1 ms ago, ended 6700 ms ago)
+[45291 ms] recovered after 56 ms
+[90408 ms] STALL: game loop 27770 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 27774 ms ago)
+[90427 ms] recovered after 19 ms
+[25532 ms] STALL: game loop 13 ms ago, present entered 25532 ms ago, swap idle (started 25532 ms ago, ended 25532 ms ago)
+[26999 ms] recovered after 1467 ms
+[28982 ms] STALL: game loop 2001 ms ago, present entered 0 ms ago, swap idle (started 14 ms ago, ended 12 ms ago)
+[30149 ms] recovered after 1167 ms
+[62720 ms] STALL: game loop 6868 ms ago, present entered 1 ms ago, swap idle (started 1 ms ago, ended 7083 ms ago)
+[62877 ms] recovered after 157 ms
+[371512 ms] STALL: game loop 159349 ms ago, present entered 1 ms ago, swap idle (started 1 ms ago, ended 159432 ms ago)
+[371789 ms] recovered after 277 ms
+[450876 ms] STALL: game loop 37456 ms ago, present entered 0 ms ago, swap idle (started 0 ms ago, ended 37514 ms ago)
+[451082 ms] recovered after 206 ms
+[485664 ms] STALL: game loop 19946 ms ago, present entered 19957 ms ago, swap idle (started 19957 ms ago, ended 19954 ms ago)
+[485963 ms] recovered after 299 ms
+[511449 ms] STALL: game loop 18279 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 18320 ms ago)
+[511603 ms] recovered after 154 ms
+[33714 ms] STALL: game loop 16 ms ago, present entered 33714 ms ago, swap idle (started 33714 ms ago, ended 33714 ms ago)
+[34147 ms] recovered after 433 ms
+[36114 ms] STALL: game loop 2011 ms ago, present entered 9 ms ago, swap idle (started 6 ms ago, ended 2 ms ago)
+[36630 ms] recovered after 516 ms
+[16029 ms] STALL: game loop 17 ms ago, present entered 16029 ms ago, swap idle (started 16029 ms ago, ended 16029 ms ago)
+[16578 ms] recovered after 549 ms
+[18578 ms] STALL: game loop 2016 ms ago, present entered 137 ms ago, swap idle (started 136 ms ago, ended 135 ms ago)
+[18878 ms] recovered after 300 ms
+[34210 ms] STALL: game loop 17 ms ago, present entered 34210 ms ago, swap idle (started 34210 ms ago, ended 34210 ms ago)
+[34660 ms] recovered after 450 ms
+[36660 ms] STALL: game loop 2011 ms ago, present entered 25 ms ago, swap idle (started 24 ms ago, ended 23 ms ago)
+[37093 ms] recovered after 433 ms
+[184038 ms] STALL: game loop 83929 ms ago, present entered 2 ms ago, swap idle (started 2 ms ago, ended 84005 ms ago)
+[184180 ms] recovered after 142 ms
+[43948 ms] STALL: game loop 16 ms ago, present entered 43948 ms ago, swap idle (started 43948 ms ago, ended 43948 ms ago)
+[44481 ms] recovered after 533 ms
+[46465 ms] STALL: game loop 2003 ms ago, present entered 31 ms ago, swap idle (started 30 ms ago, ended 24 ms ago)
+[47065 ms] recovered after 600 ms
+[39872 ms] STALL: game loop 16 ms ago, present entered 39872 ms ago, swap idle (started 39872 ms ago, ended 39872 ms ago)
+[40355 ms] recovered after 483 ms
+[42355 ms] STALL: game loop 2012 ms ago, present entered 23 ms ago, swap idle (started 21 ms ago, ended 20 ms ago)
+[43438 ms] recovered after 1083 ms
+[20321 ms] STALL: game loop 16 ms ago, present entered 20321 ms ago, swap idle (started 20321 ms ago, ended 20321 ms ago)
+[21071 ms] recovered after 750 ms
+[23054 ms] STALL: game loop 2004 ms ago, present entered 16 ms ago, swap idle (started 15 ms ago, ended 9 ms ago)
+[24188 ms] recovered after 1134 ms

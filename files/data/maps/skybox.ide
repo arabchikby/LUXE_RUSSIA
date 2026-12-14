@@ -1,0 +1,228 @@
+objs
+10656, lkskybox, lkskybox, 500, 0
+10657, BR_Sky_Day, rip, 500, 0
+10658, BR_Sky_Zak, rip, 500, 0
+10659, BR_Sky_Night, rip, 500, 0
+10662, BR_Sky_Rasv_bl, rip, 500, 0
+10663, BR_Sky_Day_bl, rip, 500, 0
+10664, BR_Sky_Zak_bl, rip, 500, 0
+10665, BR_Sky_Night_bl, rip, 500, 0
+#Аксессуары1
+ 1039, xyli_glass1, xyli_accesories, 299, 0
+ 1040, xyli_glass2, xyli_accesories, 299, 0
+ 1041, xyli_glass3, xyli_accesories, 299, 0
+ 1042, xyli_glass4, xyli_accesories, 299, 0
+ 1043, xyli_glass5, xyli_accesories, 299, 0
+ 1044, xyli_hb1, xyli_accesories, 299, 0
+ 1045, xyli_hb2, xyli_accesories, 299, 0
+ 1046, xyli_hb3, xyli_accesories, 299, 0
+ 1047, xyli_hb4, xyli_accesories, 299, 0
+ 1048, xyli_hb5, xyli_accesories, 299, 0
+ 1049, xyli_kepka1, xyli_accesories, 299, 0
+ 1050, xyli_kepka2, xyli_accesories, 299, 0
+ 1051, xyli_kepka3, xyli_accesories, 299, 0
+ 1052, xyli_kepka4, xyli_accesories, 299, 0
+ 1053, xyli_kepka5, xyli_accesories, 299, 0
+ 1054, xyli_kepka6, xyli_accesories, 299, 0
+ 1055, xyli_kepka7, xyli_accesories, 299, 0
+ 1056, xyli_kepka8, xyli_accesories, 299, 0
+ 1057, xyli_kepka9, xyli_accesories, 299, 0
+ 1058, xyli_kepka10, xyli_accesories, 299, 0
+ 1059, xyli_kepka11, xyli_accesories, 299, 0
+ 1060, xyli_skateboard, xyli_accesories, 299, 0
+ 1061, xyli_backpacka1, xyli_accesories, 299, 0
+ 1062, xyli_backpacka2, xyli_accesories, 299, 0
+ 1063, xyli_backpacka3, xyli_accesories, 299, 0
+ 1064, xyli_backpacka4, xyli_accesories, 299, 0
+ 1065, xyli_backpacka5, xyli_accesories, 299, 0
+ 1066, xyli_backpacka6, xyli_accesories, 299, 0
+ 1067, xyli_bracelet1, xyli_accesories, 299, 0
+ 1068, xyli_bracelet2, xyli_accesories, 299, 0
+ 1069, xyli_watch1, xyli_accesories, 299, 0
+ 1070, xyli_watch2, xyli_accesories, 299, 0
+ 1071, xyli_guitar, xyli_accesories, 299, 0
+ 1072, atm_pf, atm_pf, 100, 0
+ 1073, jbl, xyli_accesories, 299, 0
+ 1074, xyli_pisya, xyli_accesories, 299, 0
+ 1075, xyli_pisya2, xyli_accesories, 299, 0
+ 1076, xyli_pisya3, xyli_accesories, 299, 0
+ 1077, xyli_pisya4, xyli_accesories, 299, 0
+ 1078, xyli_pisya5, xyli_accesories, 299, 0
+ 1079, xyli_pisya6, xyli_accesories, 299, 0
+ 1080, xyli_anonimus, xyli_accesories, 299, 0
+ 1081, xyli_hellokitty, xyli_accesories, 299, 0
+ 1082, xyli_kaneki, xyli_accesories, 299, 0
+ 1083, xyli_kowatik, xyli_accesories, 299, 0
+ 1084, xyli_samurai, xyli_accesories, 299, 0
+ 1085, xyli_rozib, xyli_accesories, 299, 0
+ 1086, xyli_bag1, xyli_accesories, 299, 0
+ 1087, xyli_bag2, xyli_accesories, 299, 0
+ 1088, xyli_bag3, xyli_accesories, 299, 0
+ 1089, xyli_bag4, xyli_accesories, 299, 0
+ 1090, xyli_bag5, xyli_accesories, 299, 0
+ 1091, xyli_bag6, xyli_accesories, 299, 0
+ 1092, xyli_bag7, xyli_accesories, 299, 0
+ 1093, xyli_armor1, xyli_accesories, 299, 0
+ 1094, xyli_armor2, xyli_accesories, 299, 0
+ 1095, xyli_armor3, xyli_accesories, 299, 0
+ 1096, xyli_wop4, xyli_accesories, 299, 0
+ 1097, xyli_wop4a, xyli_accesories, 299, 0
+ 1098, xyli_wop4b, xyli_accesories, 299, 0
+ 1099, xyli_wop4d, xyli_accesories, 299, 0
+ 1100, xyli_wop4c, xyli_accesories, 299, 0
+ 1101, xyli_wop5, xyli_accesories, 299, 0
+ 1102, xyli_wop5a, xyli_accesories, 299, 0
+ 1103, xyli_wop5b, xyli_accesories, 299, 0
+ 1104, xyli_wop5c, xyli_accesories, 299, 0
+ 1105, xyli_wop5d, xyli_accesories, 299, 0
+###obj68
+ 1106, obj68a_bee, obj68, 200, 0
+ 1107, obj68a_rtx4090, obj68, 200, 0
+#
+ 1108, obj68a_jejtsb, obj68, 30, 2097156
+ 1109, obj68a_hover, obj68, 30, 2097156
+#
+ 1110, obj68a_slots, obj68, 30, 0
+ 1111, obj68a_roulette, obj68, 30, 0
+ 1112, obj68a_hammer, obj68, 30, 0
+#экшен
+ 1113, obj68_bbgun, obj68, 20, 0
+ 1114, obj68_axesummer, obj68, 20, 0
+ 1115, obj68_vi, obj68, 20, 0
+ 1116, obj68_visionpro, obj68, 20, 2097284
+ 1117, obj51_helm_pubg6, obj51, 20, 0
+##
+ 1118, obj51_chebacca, obj51, 22, 0
+ 1119, obj51_hlm_chicken, obj51, 24, 0
+ 1120, obj51_mask_shrek, obj51, 24, 0
+ 1121, obj51_pepe, obj51, 26, 0
+ 1122, obj51_pepe2, obj51, 26, 0
+###obj60
+ 1123, obj60_bigbutton, obj60, 100, 0
+ 1124, obj60_freddy, obj60, 100, 0
+ 1125, obj60_frognaruto, obj60, 100, 0
+ 1126, obj60_hammer3310, obj60, 100, 0
+ 1127, obj60_hatsumiku, obj60, 100, 0
+ 1128, obj60_hokagehat, obj60, 100, 0
+ 1129, obj60_jinpuritta, obj60, 100, 0
+ 1130, obj60_karlbag, obj60, 100, 0
+ 1131, obj60_karlbp1, obj60, 100, 0
+ 1132, obj60_karlbp2, obj60, 100, 0
+ 1133, obj60_littleanimal, obj60, 100, 0
+ 1134, obj60_lvbox, obj60, 100, 0
+ 1135, obj60_magichat, obj60, 100, 0
+ 1136, obj60_mariohat, obj60, 100, 0
+ 1137, obj60_moneybag, obj60, 100, 0
+ 1138, obj60_mtoolmk2, obj60, 100, 0
+ 1139, obj60_skullgold, obj60, 100, 0
+ 1140, obj60_voodoo, obj60, 100, 0
+ 1141, obj60_standdotaacc, obj60, 100, 0
+ 1142, obj60_rifflecase, obj60, 100, 0
+###obj3010
+ 1143, obj39_spider_1, obj39, 30, 0
+ 1144, obj39_armor_1, obj39, 25, 0
+ 1145, obj39_horns_1, obj39, 25, 0
+ 1146, obj39_armor_3, obj39, 25, 0
+ 1147, obj39_armor_2, obj39, 25, 0
+ 1148, obj39_dem_shldr_1, obj39, 25, 0
+ 1149, obj39_dem_helmet_1, obj39, 25, 0
+ 1150, obj39_sat_cape_1, obj39, 25, 4
+ 1151, obj39_sat_hand_1_R, obj39, 25, 4
+ 1152, obj39_sat_hand_1_L, obj39, 25, 4
+ 1153, obj39_drag_head_1, obj39, 25, 0
+ 1154, obj39_drag_tail_1, obj39, 25, 0
+ 1155, obj39_drag_hand_1_R, obj39, 25, 0
+ 1156, obj39_drag_tail_L, obj39, 25, 0
+ 1157, obj39_drag_spine_1, obj39, 25, 0
+ 1158, obj39_drag_shldr1R, obj39, 25, 0
+ 1159, obj39_drag_shldr1L, obj39, 25, 0
+
+ 1160, obj74_deadcat, obj39, 25, 0
+ 1161, obj74_pump, obj39, 25, 0
+ 1162, obj74_rabbit, obj39, 25, 0
+ 1163, obj74_sandstone, obj39, 25, 0
+ 1164, obj74_toycat, obj39, 25, 0
+
+#obj76
+ 1165, obj76_aegis1, obj76, 25, 0
+ 1166, obj76_shb, obj76, 15, 0
+ 1167, obj76_rapier, obj76, 15, 0
+ 1168, obj76_desol, obj76, 15, 0
+ 1169, obj76_aghanim, obj76, 18, 0
+ 1170, obj76_aegis, obj76, 25, 0
+ 1171, obj76_bfury, obj76, 25, 0
+ 1172, obj76_blinkdag, obj76, 15, 0
+ 1173, obj76_radiance, obj76, 25, 0
+ 1174, obj76_shiva, obj76, 20, 2097156
+ 1175, obj76_hook, obj76, 15, 0
+ 1176, obj76_weapon_am, obj76, 18, 2097156
+ 1177, obj76_headdress_am, obj76, 20, 0
+ 1178, obj76_shoulpad_am, obj76, 20, 2097156
+ 1179, obj76_basher, obj76, 25, 0
+ 1180, obj76_cowl_cm, obj76, 18, 0
+ 1181, obj76_sword_wk, obj76, 20, 0
+ 1182, obj76_flashlight, obj76, 18, 0
+ 1183, obj76_marci, obj76, 20, 0
+ 1184, obj76_scarf, obj76, 18, 0
+ 1185, obj76_midas, obj76, 18, 0
+ 1186, obj76_hammer, obj76, 20, 0
+ 1187, obj76_shoulpads, obj76, 18, 0
+ 1188, obj76_ringbox, obj76, 20, 0
+ 1189, obj76_void, obj76, 20, 0
+ 1190, obj76_button_left, obj76, 15, 0
+ 1191, obj76_dbag, obj76, 20, 0
+ 1192, obj76_bag, obj76, 20, 0
+ 1193, obj76_chill, obj76, 20, 0
+ 2000, obj76_goblinp, obj76, 20, 0
+ 2001, obj76_mpanda, obj76, 20, 0
+ 2002, obj76_swords, obj76, 20, 0
+
+end
+anim
+##obj51
+ 2003, obj51_bb8_zv, obj51, anim_accs, 25, 0
+ 2004, obj51_death_star, obj51, anim_accs, 25, 0
+ 2005, obj51_yoda_zv, obj51, anim_accs, 25, 0
+ 2006, obj51_tiefighter, obj51, anim_accs, 25, 0
+ 2007, obj51_wings_over, obj51, anim_accs, 25, 0
+ 2008, obj51_xwing, obj51, anim_accs, 25, 0
+ 2009, obj51_chain_sch, obj51, anim_accs, 25, 0
+ 2010, obj60a_amber, obj60, anim_accs, 100, 0
+ 2011, obj60a_dragon, obj60, anim_accs, 100, 0
+ 2012, obj60a_dronguard, obj60, anim_accs, 100, 0
+###obj3010
+ 2013, obj37_mag_sphr_1, acs36_37, anim_accs, 30, 4
+ 2014, obj37_mag_sphr_2, acs36_37, anim_accs, 30, 4
+ 2015, obj37_mag_sphr_3, acs36_37, anim_accs, 30, 4
+ 2016, obj37_mag_sphr_4, acs36_37, anim_accs, 30, 4
+
+ 2017, obj39_bat_1, obj39, anim_accs, 30, 4
+ 2018, obj39_tyre_1_base, obj39, anim_accs, 30, 0###
+ 2019, obj39_pumpkin_1, obj39, anim_accs, 30, 0
+ 2020, obj39_particle1, obj39,anim_accs, 30, 4
+ 2021, obj39_sphere_1, obj39,anim_accs, 30, 4
+ 2022, obj39_shark_1, obj39,anim_accs, 30, 4
+ 2023, obj39_dem_wing_1, obj39,anim_accs, 30, 4
+ 2024, obj39_jetpack_1, obj39, anim_accs, 30, 0
+ 2025, obj39_sword_1, obj39,anim_accs, 30, 4
+
+##obj74
+ 2026, obj74a_ender, obj74, anim_accs, 25, 0
+ 2027, obj74a_darkhalo, obj74, anim_accs, 25, 0
+ 2028, obj74a_tentacles, obj74, anim_accs, 25, 0
+ 2029, obj74a_noodles, obj74, anim_accs, 25, 0
+ 2030, obj74a_maneki, obj74, anim_accs, 25, 0
+ 2031, obj74a_club, obj74, anim_accs, 25, 0
+ 2032, obj74a_cat, obj74, anim_accs, 25, 0
+ 2033, obj76a_dog, obj76, anim_accs, 100, 0
+ 2034, obj76a_inv_sphere, obj76, anim_accs, 100, 0
+ 2035, obj76a_red_wings, obj76, anim_accs, 100, 0
+# obj76 
+ 2036, obj76a_courier, obj76, anim_accs, 30, 0
+ 2037, obj76a_skadi, obj76, anim_accs, 30, 0
+ 2038, obj76a_stick_cm, obj76, anim_accs, 30, 2097156
+end
+path
+end
+2dfx
+end

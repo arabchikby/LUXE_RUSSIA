@@ -1,0 +1,17 @@
+objs
+6600, yg_m97_w, sh_mansion97, 150, 0
+6601, yg_m97_l, sh_mansion97, 150, 0
+6602, yg_m97_r, sh_mansion97, 150, 0
+6603, yg_c84_l, sh_cot84b, 150, 0
+6604, yg_c84_r, sh_cot84b, 150, 0
+6605, yg_c84_w, sh_cot84b, 150, 0
+6606, yg_lib_w, sh_lib2, 150, 0
+6607, yg_lib_l, sh_lib2, 150, 0
+6608, yg_lib_r, sh_lib2, 150, 0
+6609, yg_m99_w, sh_mansion99, 150, 0
+6610, yg_m99_l, sh_mansion99, 150, 0
+6611, yg_m99_r, sh_mansion99, 150, 0
+6612, yg_m62_l, sh_marx62, 150, 0
+6613, yg_m62_r, sh_marx62, 150, 0
+6614, yg_m62_w, sh_marx62, 150, 0
+end
