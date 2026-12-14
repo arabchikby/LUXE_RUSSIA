@@ -1,0 +1,452 @@
+objs
+4171, pb_maid2_stell1, pb_maid2_stell, 100.0, 0
+4169, pb_maid2_stell0p1, pb_maid2_stell, 100.0, 0
+4479, pb_maid2_stell0p2, pb_maid2_stell, 100.0, 0
+4176, pb_maid2_stel1Dopp1, pb_maid2_stell, 100.0, 0
+4480, pb_maid2_stel1Dopp2, pb_maid2_stell, 100.0, 0
+4174, pb_ep_flagsnat, pb_ep_flagsnat, 250.0, 2097152
+4260, pb_bvelsov2, pb_maid5builds, 250.0, 0
+4261, pb_bvelsov1, pb_maid5builds, 250.0, 0
+4236, pb_bvallob3, pb_bvallob3, 250.0, 0
+4262, pb_bmihska2, pb_maid5builds, 250.0, 0
+4263, pb_bmihska1p1, pb_maid5builds, 250.0, 0
+4481, pb_bmihska1p2, pb_maid5builds, 250.0, 0
+4135, pb_bkresh24p1, pb_bkresh24_22, 299.0, 0
+4482, pb_bkresh24p2, pb_bkresh24_22, 299.0, 0
+4483, pb_bkresh24p3, pb_bkresh24_22, 299.0, 0
+4186, pb_bkresh18, pb_bkresh18to4, 250.0, 0
+4185, pb_bkresh16, pb_bkresh18to4, 250.0, 0
+4187, pb_bkresh14, pb_bkresh18to4, 250.0, 0
+4188, pb_bkresh12, pb_bkresh18to4, 250.0, 0
+4189, pb_bkresh10, pb_bkresh18to4, 250.0, 0
+4190, pb_bkresh8, pb_bkresh18to4, 250.0, 0
+4191, pb_bkresh6, pb_bkresh18to4, 250.0, 0
+4192, pb_bkresh4, pb_bkresh18to4, 250.0, 0
+4193, pb_bkresh2, pb_bkresh2, 250.0, 0
+4264, pb_bborgrin2, pb_maid5builds, 250.0, 0
+4136, pb_bkresh22p1, pb_bkresh24_22, 290.0, 0
+4484, pb_bkresh22p2, pb_bkresh24_22, 290.0, 0
+4485, pb_bkresh22p3, pb_bkresh24_22, 290.0, 0
+4486, pb_bkresh22p4, pb_bkresh24_22, 290.0, 0
+4172, LODpb_maid2_stell1, lodpbhreshakit, 500.0, 128
+4170, LODpb_maid2_stell0, lodpbhreshakit, 500.0, 128
+4173, LODpb_ep_flagsnat, lodpbhreshakit, 600.0, 128
+4265, LODpb_bvelsov2, LODpb_maid5builds, 500.0, 128
+4266, LODpb_bvelsov1, LODpb_maid5builds, 500.0, 128
+4267, LODpb_bmihska2, LODpb_maid5builds, 500.0, 128
+4268, LODpb_bmihska1, LODpb_maid5builds, 500.0, 128
+4161, LODpb_bkresh24, lodpbhreshakit, 600.0, 128
+4162, LODpb_bkresh22, lodpbhreshakit, 600.0, 128
+4178, LODpb_bkresh18, lodpbhreshakit, 500.0, 128
+4177, LODpb_bkresh16, lodpbhreshakit, 500.0, 128
+4179, LODpb_bkresh14, lodpbhreshakit, 500.0, 128
+4180, LODpb_bkresh12, lodpbhreshakit, 500.0, 128
+4184, LODpb_bkresh10, lodpbhreshakit, 500.0, 128
+4181, LODpb_bkresh8, lodpbhreshakit, 500.0, 128
+4182, LODpb_bkresh6, lodpbhreshakit, 500.0, 128
+4183, LODpb_bkresh4, lodpbhreshakit, 500.0, 128
+4194, LODpb_bkresh2, lodpbhreshakit, 500.0, 128
+4269, LODpb_bborgrin2, LODpb_maid5builds, 500.0, 128
+4175, LODmaid2_stel1Dop, lodpbhreshakit, 500.0, 128
+4487, pb_prp_elbox1, pb_prp_elbox1or2, 200.0, 0
+4552, pb_Bpack27_2v1p1, pb_Bpack27_2, 250.0, 0
+6302, pb_Bpack27_2v1p2, pb_Bpack27_2, 250.0, 0
+6303, pb_Bpack27_2v1p3, pb_Bpack27_2, 250.0, 0
+4553, pb_Bpack27_2v2, pb_Bpack27_2, 250.0, 0
+4556, LODpb_Bpack27_2v1, LODpb_builds0, 500.0, 128
+4558, LODpb_Bpack27_9, LODpb_builds0, 400.0, 128
+4557, pb_Bpack27_9, pb_Bpack27_9, 200.0, 0
+4562, LODpb_Bpack27_4, LODpb_builds0, 500.0, 128
+4561, pb_Bpack27_4, pb_Bpack27_4, 250.0, 0
+4566, LODpb_borschag117, LODpb_builds0, 500.0, 128
+4565, pb_borschag117, pb_borschag117, 250.0, 0
+4572, pb_Bconstr_3, pb_Bconstr, 250.0, 0
+4568, LODpb_Bconstr_3, LODpb_builds0, 400.0, 2097152
+4570, pb_Bconstr_1p2, pb_Bconstr, 250.0, 0
+4567, LODpb_Bconstr_1, LODpb_builds0, 500.0, 128
+4569, pb_Bconstr_1p1, pb_Bconstr, 250.0, 0
+4571, pb_Bconstr_2, pb_Bconstr, 250.0, 0
+4577, LODpb_Bpack27_8, LODpb_builds0, 500.0, 128
+4575, pb_Bpack27_8, pb_Bpack27_8, 200.0, 0
+4581, LODpb_Bpack27_21, LODpb_builds0, 500.0, 128
+4579, pb_Bpack27_21, pb_Bpack27_21, 280.0, 0
+4583, pb_Bcerkvcf_s, pb_Bcerkvcf_s, 150.0, 0
+4584, LODpb_Bcerkvcf_s, LODpb_builds0, 400.0, 128
+4585, pb_Bpack27_16, pb_Bpack27_16, 250.0, 0
+4587, LODpb_Bpack27_16, LODpb_builds0, 500.0, 128
+4591, LODpb_Bpack27_20, LODpb_builds0, 500.0, 128
+4589, pb_Bpack27_20, pb_Bpack27_20, 250.0, 0
+4595, LODpb_Bpack27_6, LODpb_builds0, 500.0, 128
+4593, pb_Bpack27_6, pb_Bpack27_6, 250.0, 0
+4599, LODpb_Bpack27_17, LODpb_builds0, 500.0, 128
+4597, pb_Bpack27_17, pb_Bpack27_17, 250.0, 0
+4603, LODpb_Bpack27_18, LODpb_builds0, 500.0, 128
+4601, pb_Bpack27_18, pb_Bpack27_18, 200.0, 0
+4607, LODpb_Bpack27_7, LODpb_builds0, 500.0, 128
+4605, pb_Bpack27_7, pb_Bpack27_7, 250.0, 0
+4610, LODpb_Bpack27_3, LODpb_builds0, 380.0, 128
+4609, pb_Bpack27_3, pb_Bpack27_3, 100.0, 0
+4612, LODpb_Bpack27_26, LODpb_builds0, 450.0, 128
+4611, pb_Bpack27_26, pb_Bpack27_26, 200.0, 0
+4615, LODpb_Bsbu_s, LODpb_builds0, 500.0, 128
+4613, pb_Bsbu_s, pb_Bsbu_s, 250.0, 0
+4614, pb_Bsbu_s_dop, pb_Bsbu_s, 299.0, 0
+4617, LODpb_darvin6_s, LODpb_builds0, 500.0, 128
+4616, pb_darvin6_s, pb_darvin6or5_s, 250.0, 0
+4620, LODpb_buildnon1_s, LODpb_builds0, 500.0, 128
+4618, pb_buildnon1_sp1, pb_buildnon1_s, 200.0, 0
+4619, pb_buildnon1_sp2, pb_buildnon1_s, 200.0, 0
+4621, pb_bevshik1v1, pb_bevshik1, 250.0, 2097152
+4623, pb_bevshik1v3p2, pb_bevshik1, 250.0, 0
+4622, pb_bevshik1v3p1, pb_bevshik1, 250.0, 2097152
+4240, LODpb_bvallob3, LODpb_builds0, 600.0, 128
+4644, pb_VerhRadap1, pb_VerhRada, 250.0, 2097152
+4645, pb_VerhRadap2, pb_VerhRada, 250.0, 2097152
+4166, LODpb_bkresh1, lodpbhreshakit, 600.0, 128
+4165, pb_bkresh1p1, pb_bkresh1, 250.0, 0
+4646, pb_bkresh1p4, pb_bkresh1, 250.0, 0
+4647, pb_bkresh1p3, pb_bkresh1, 250.0, 0
+4648, pb_bkresh1p2, pb_bkresh1, 250.0, 0
+4131, LODpb_bkresh7, lodpbhreshakit, 600.0, 0
+4134, pb_bkresh7_a, pb_bkresh7, 299.0, 2097220
+4133, pb_bkresh7, pb_bkresh7, 299.0, 0
+4708, pb_churchinwoter, pb_churchinwoter, 200.0, 0
+4086, LODpb_maid_stel1qh, lodpbhreshakit, 600.0, 128
+4085, pb_maid_stel0, pb_maid_stel0, 100.0, 0
+4105, LODpb_ag_b1, lodpbhreshakit, 600.0, 128
+4104, pb_ag_b1p1, pb_ag_b1, 299.0, 2097152
+4709, pb_ag_b1p2, pb_ag_b1, 299.0, 2097152
+4710, pb_ag_b1p3, pb_ag_b1, 299.0, 2097152
+4711, pb_ag_b1p4, pb_ag_b1, 299.0, 2097152
+4079, LODbkresh13, lodpbhreshakit, 600.0, 128
+4061, bkresh13p1, bkresh17, 299.0, 0
+4712, bkresh13p2, bkresh17, 299.0, 0
+4713, bkresh13p3, bkresh17, 299.0, 0
+4077, bkresh13_a, bkresh17, 299.0, 2097220
+4715, LODpb_Bstrel_s, LODpb_builds0, 450.0, 0
+4714, pb_Bstrel_s, pb_Bstrel_s, 180.0, 128
+4058, lod_bkresh17, lodpbhreshakit, 600.0, 128
+4059, lod_barkakresh17, lodpbhreshakit, 600.0, 128
+4226, LODpb_pasaj03, lodpbhreshakit, 500.0, 128
+4225, LODpb_pasaj02, lodpbhreshakit, 500.0, 128
+4224, LODpb_pasaj01, lodpbhreshakit, 500.0, 128
+4057, bkresh17p1, bkresh17, 299.0, 0
+6310, bkresh17p2, bkresh17, 299.0, 0
+6311, bkresh17p3, bkresh17, 299.0, 0
+4060, barkakresh17, bkresh17, 299.0, 0
+4223, pb_pasaj03, pb_pasaj, 290.0, 2097152
+4222, pb_pasaj02, pb_pasaj, 290.0, 2097152
+4221, pb_pasaj01p1, pb_pasaj, 290.0, 2097152
+6304, pb_pasaj01p2, pb_pasaj, 290.0, 0
+6305, pb_pasaj01p3, pb_pasaj, 290.0, 0
+4076, bkresh17_a, bkresh17, 299.0, 2097220
+4038, lod_hpb_mcb0, lodpbhreshakit, 600.0, 128
+4037, pb_mcb0, pb_mcb0, 299.0, 0
+4717, LODpb_darvin5_s, LODpb_builds0, 500.0, 128
+4716, pb_darvin5_s, pb_darvin6or5_s, 250.0, 0
+4088, LODpb_maid_bhostel0, lodpbhreshakit, 600.0, 128
+4087, pb_maid_bhostel0p1, pb_maid_bhostel0, 299.0, 0
+6306, pb_maid_bhostel0p2, pb_maid_bhostel0, 299.0, 0
+6307, pb_maid_bhostel0p3, pb_maid_bhostel0, 299.0, 0
+6308, pb_maid_bhostel0p4, pb_maid_bhostel0, 299.0, 0
+6309, pb_maid_bhostel0p5, pb_maid_bhostel0, 299.0, 0
+4164, LODpb_b_agns_1, lodpbhreshakit, 500.0, 128
+4163, pb_b_agns_1p1, pb_b_agns_1, 200.0, 1
+4718, pb_b_agns_1p2, pb_b_agns_1, 200.0, 0
+4719, pb_b_agns_1p3, pb_b_agns_1, 200.0, 0
+4720, pb_b_agns_1p4, pb_b_agns_1, 200.0, 0
+4721, pb_b_agns_1p5, pb_b_agns_1, 200.0, 0
+4722, pb_b_agns_1p6, pb_b_agns_1, 200.0, 0
+4723, pb_b_agns_1p7, pb_b_agns_1, 200.0, 0
+4726, LODpb_shiyanovsk1, LODpb_builds0, 500.0, 128
+4727, LODpb_shiyanovsk1v2, LODpb_builds0, 500.0, 128
+4724, pb_shiyanovsk1, pb_shiyanovsk1, 200.0, 0
+4725, pb_shiyanovsk1v2, pb_shiyanovsk1, 200.0, 0
+4729, LODpb_Bnatbank, LODpb_builds0, 500.0, 128
+4728, pb_Bnatbank, pb_Bnatbank, 200.0, 0
+4732, LODpb_bvolod54_s, LODpb_builds0, 450.0, 128
+4730, pb_bvolod54_s, pb_bvolod54_s, 200.0, 0
+4734, FS_SocarP1, FS_Socar, 290.0, 0
+4735, FS_SocarP2, FS_Socar, 290.0, 0
+4736, pb_OfficePresp1, pb_OfficePres, 250.0, 0
+4737, pb_OfficePresp2, pb_OfficePres, 250.0, 0
+4738, pb_OfficePresp3, pb_OfficePres, 250.0, 0
+4739, pb_Bboghmel5p1, pb_Bboghmel5, 250.0, 0
+4741, pb_Bboghmel5p2, pb_Bboghmel5, 250.0, 0
+4742, pb_Bboghmel5p3, pb_Bboghmel5, 250.0, 0
+4743, pb_CasinoP1, pb_Casino, 200.0, 0
+4744, pb_CasinoP2, pb_Casino, 200.0, 0
+4746, LODpb_Bpack27_14, LODpb_builds0, 500.0, 0
+4745, pb_Bpack27_14, pb_Bpack27_14, 200.0, 0
+4016, bpghkreshvsp1, pb_builds0, 299.0, 0
+6317, bpghkreshvsp2, pb_builds0, 299.0, 0
+6318, bpghkreshvsp3, pb_builds0, 299.0, 0
+4072, bpghkreshvs_a, pb_builds0, 299.0, 2097220
+4015, bpghkreshzarap1, pb_builds0, 299.0, 0
+6319, bpghkreshzarap2, pb_builds0, 299.0, 0
+6320, bpghkreshzarap3, pb_builds0, 299.0, 0
+4071, bpghkreshzara_a, pb_builds0, 299.0, 2097220
+4067, bstar_a, pb_builds0, 299.0, 2097220
+4018, bstarp1, pb_builds0, 299.0, 0
+4838, bstarp2, pb_builds0, 299.0, 0
+4839, bstarp3, pb_builds0, 299.0, 0
+4840, bstarp4, pb_builds0, 299.0, 2097152
+4258, pb_Bbesplos2p1, pb_Bbesplos2, 250.0, 0
+6315, pb_Bbesplos2p2, pb_Bbesplos2, 250.0, 0
+6316, pb_Bbesplos2p3, pb_Bbesplos2, 250.0, 0
+4841, pb_Bkresh27a, pb_Bkresh27a, 200.0, 1
+4232, pb_Bkresh27a_an, pb_Bkresh27a, 250.0, 0
+4014, pbkresh21p1, pb_builds0, 299.0, 0
+6312, pbkresh21p2, pb_builds0, 299.0, 0
+6313, pbkresh21p3, pb_builds0, 299.0, 0
+4073, pbkresh21_a, pb_builds0, 299.0, 2097220
+4010, LODpbkresh21, lodpbhreshakit, 600.0, 128
+4842, LODpb_Bkresh27a, lodpbhreshakit, 500.0, 128
+4259, LODpb_Bbesplos2, lodpbhreshakit, 600.0, 128
+4013, LODbstar, lodpbhreshakit, 600.0, 128
+4011, LODbpghkreshzara, lodpbhreshakit, 600.0, 128
+4012, LODbpghkreshvs, lodpbhreshakit, 600.0, 128
+4843, pb_CZkv, pb_CZkv, 250.0, 0
+4844, LODpb_CZkv, LODpb_builds0, 500.0, 128
+4845, LODpb_besarab3_s, LODpb_builds0, 500.0, 128
+4846, pb_besarab3_s, pb_besarab3_s, 235.0, 0
+4848, yija_market, yija_market, 200.0, 0
+4847, doner_market1, doner_market1, 200.0, 0
+4853, LODpb_novpch3_1, LODpb_builds0, 500.0, 128
+4852, LODpb_novpch3_2, LODpb_builds0, 500.0, 128
+4850, pb_novpch3_1, pb_novpch3, 220.0, 0
+4851, pb_novpch3_2, pb_novpch3, 220.0, 0
+4854, LODpb_aerodr1, LODpb_builds0, 500.0, 128
+4855, pb_aerodr1, pb_aerodr1, 200.0, 0
+4857, LODpb_statue_mother, LODpb_builds0, 500.0, 128
+4856, pb_statue_mother, pb_statue_mother, 270.0, 0
+4858, pb_sandrcrunchp1, pb_sandrcrunch, 250.0, 2097152
+4859, pb_sandrcrunchp2, pb_sandrcrunch, 250.0, 2097152
+4860, pb_boslunov13, pb_boslunov13, 250.0, 2097152
+4864, LODpb_kolvuzv10_s, LODpb_builds0, 500.0, 128
+4863, LODpb_kolvuzv5_s, LODpb_builds0, 500.0, 128
+4862, pb_kolvuzv10_s, pb_kolvuzv10or5_s, 250.0, 0
+4861, pb_kolvuzv5_s, pb_kolvuzv10or5_s, 250.0, 0
+4472, pb_Bguliver_rec1, pb_Bguliver, 250.0, 0
+4471, pb_Bguliver_rec2, pb_Bguliver, 250.0, 0
+4865, pb_Bgulliverp1, pb_Bguliver, 299.0, 0
+6314, pb_Bgulliverp2, pb_Bguliver, 299.0, 0
+4868, LODpb_Bpack27_5, LODpb_builds0, 500.0, 128
+4866, pb_Bpack27_5, pb_Bpack27_5, 299.0, 0
+4871, LODpb_Bpack27_22, LODpb_builds0, 500.0, 128
+4872, pb_Bpack27_22, pb_Bpack27_22, 290.0, 0
+4877, LODpb_Bpack27_23, LODpb_builds0, 500.0, 128
+4874, pb_Bpack27_23, pb_Bpack27_23, 290.0, 0
+4878, LODpb_Bushinskgo25a, LODpb_builds0, 500.0, 128
+4879, pb_Bushinskgo_25a, pb_Bushinskgo_25a, 200.0, 0
+4881, LODpb_bakadshalm24, LODpb_builds0, 500.0, 128
+4880, pb_bakadshalm24, pb_bakadshalm24, 200.0, 0
+4882, LODpb_bpovsil1, LODpb_builds0, 500.0, 128
+4883, pb_bpovsil1, pb_bpovsil1, 200.0, 0
+4369, country_homeMid1, country_homeMid, 200.0, 0
+5115, LODcountry_homeMid1, LODpb_builds0, 500.0, 128
+5114, LODcountry_homeMid2, LODpb_builds0, 500.0, 128
+4370, country_homeMid2, country_homeMid, 200.0, 0
+5113, LODcountry_homeMid3, LODpb_builds0, 500.0, 128
+4371, country_homeMid3, country_homeMid, 200.0, 0
+5112, LODcountry_homeMid4, LODpb_builds0, 500.0, 128
+4372, country_homeMid4, country_homeMid, 200.0, 0
+5111, LODcountry_homeMid5, LODpb_builds0, 500.0, 128
+5110, country_homeMid5, country_homeMid, 200.0, 0
+4049, bkresh30, bkresh30, 299.0, 0
+4068, bkresh30_a, bkresh30, 299.0, 0
+4233, bkresh40, bkresh404244, 250.0, 0
+4234, bkresh42, bkresh404244, 250.0, 0
+4235, bkresh44, bkresh404244, 250.0, 0
+4004, mer00p1, pb_builds0, 299.0, 0
+6301, mer00p2, pb_builds0, 299.0, 0
+4007, mer01, pb_builds0, 299.0, 0
+4069, mer01_a, pb_builds0, 299.0, 0
+4002, p_b_cum, pb_builds0, 299.0, 0
+4070, p_b_cum_a, pb_builds0, 299.0, 0
+4341, pb_autostion1, pb_aotustation1or2, 150.0, 0
+4342, pb_autostion2, pb_aotustation1or2, 150.0, 0
+4376, pb_bkrln15p1, pb_bkrln15, 250.0, 0
+6295, pb_bkrln15p2, pb_bkrln15, 250.0, 0
+6296, pb_bkrln15p3, pb_bkrln15, 250.0, 0
+6297, pb_bkrln15p4, pb_bkrln15, 250.0, 0
+6298, pb_bkrln15p5, pb_bkrln15, 250.0, 0
+6299, pb_bkrln15p6, pb_bkrln15, 250.0, 0
+4361, pb_Bmanht1, pb_Bmanht, 290.0, 0
+4362, pb_Bmanht2, pb_Bmanht, 290.0, 0
+4380, pb_bmininf, pb_bmininf, 250.0, 0
+4332, pb_bprorizna16p1, pb_bprorizna16, 200.0, 0
+6293, pb_bprorizna16p2, pb_bprorizna16, 200.0, 0
+6294, pb_bprorizna16p3, pb_bprorizna16, 200.0, 0
+4336, pb_breduniverp1, pb_breduniver, 290.0, 0
+6288, pb_breduniverp2, pb_breduniver, 290.0, 0
+6289, pb_breduniverp3, pb_breduniver, 290.0, 0
+6290, pb_breduniverp4, pb_breduniver, 290.0, 0
+6291, pb_breduniverp5, pb_breduniver, 290.0, 0
+6292, pb_breduniverp6, pb_breduniver, 290.0, 0
+4347, pb_bstation1p1, pb_bstation1, 290.0, 0
+6284, pb_bstation1p2, pb_bstation1, 290.0, 0
+6285, pb_bstation1p3, pb_bstation1, 290.0, 0
+6286, pb_bstation1p4, pb_bstation1, 290.0, 0
+6287, pb_bstation1p5, pb_bstation1, 290.0, 0
+4348, pb_bstation1v2, pb_bstation1, 290.0, 0
+4353, pb_Btarshev14, pb_Btarshev14, 250.0, 0
+4352, pb_bvokz3, pb_bvokz3, 200.0, 0
+4363, pb_manht_land, pb_Bmanht, 290.0, 0
+4345, pb_station_Bmcdn, pb_macdonstat, 200.0, 0
+4283, pb_wallreduniver, pb_breduniver, 290.0, 0
+4383, LOD_Bmininf, LODpb_builds0, 500.0, 128
+4051, LODbkresh30, lodpbhreshakit, 600.0, 128
+4237, LODbkresh40, LODpb_kresh404244, 600.0, 128
+4238, LODbkresh42, LODpb_kresh404244, 600.0, 128
+4239, LODbkresh44, LODpb_kresh404244, 600.0, 128
+4003, LODmer00, lodpbhreshakit, 600.0, 128
+4005, LODmer01, lodpbhreshakit, 600.0, 128
+4000, LODp_b_cum, lodpbhreshakit, 600.0, 128
+4343, LODpb_autostion1, LODpb_builds0, 400.0, 128
+4344, LODpb_autostion2, LODpb_builds0, 400.0, 128
+4378, LODpb_bkrln15, LODpb_builds0, 400.0, 128
+4364, LODpb_Bmanht1, LODpb_builds0, 600.0, 128
+4365, LODpb_Bmanht2, LODpb_builds0, 600.0, 128
+4333, LODpb_bprorizna16, LODpb_builds0, 500.0, 128
+4337, LODpb_breduniver, LODpb_builds0, 600.0, 128
+4350, LODpb_bstation1, LODpb_builds0, 500.0, 128
+4355, LODpb_Btarshev14, LODpb_builds0, 400.0, 128
+4354, LODpb_bvokz3, LODpb_builds0, 400.0, 128
+4346, LODpb_station_Bmcdn, LODpb_builds0, 500.0, 128
+4338, LODpb_wallreduniver, LODpb_builds0, 600.0, 128
+5124, pb_bvolod54_sDor2, pb_bvolod54_s, 75.0, 0
+5123, pb_bvolod54_dop, pb_bvolod54_s, 299.0, 0
+5127, LAB_autbusangar, LAB_autbus, 270.0, 0
+5126, LAB_autbuskpp, LAB_autbus, 270.0, 0
+5125, LAB_autbuswall, LAB_autbus, 270.0, 0
+4375, LODpb_prp_elbox1, LODpb_builds0, 600.0, 128
+5129, LODBpack27_10, LODpb_builds0, 600.0, 128
+5128, Bpack27_10, pb_Bpack27_10, 270.0, 0
+5131, LODpb_bulvshev2_s, LODpb_builds0, 800.0, 128
+5130, pb_bulvshev2_s, pb_bulvshev2_s, 290.0, 0
+5132, LODpb_bhmel4_s, LODpb_builds0, 800.0, 128
+5133, pb_bhmel4_s, pb_bhmel4_s, 290.0, 0
+5135, LODpb_prp_elbox2, LODpb_builds0, 500.0, 128
+5134, pb_prp_elbox2, pb_prp_elbox1or2, 200.0, 0
+5136, LODpb_Bpack27_25, LODpb_builds0, 800.0, 128
+5138, pb_Bpack27_25, pb_Bpack27_25, 290.0, 0
+5140, pb_bevshik1v2p1, pb_bevshik1, 290.0, 2097152
+6300, pb_bevshik1v2p2, pb_bevshik1, 290.0, 2097152
+5141, LODpb_Bpack27_12v2, LODpb_builds0, 800.0, 128
+5142, LODpb_Bpack27_12v1, LODpb_builds0, 800.0, 128
+5143, pb_Bpack27_12v2, pb_Bpack27_12, 290.0, 0
+5144, pb_Bpack27_12v1, pb_Bpack27_12, 290.0, 0
+5146, LODpb_Bpack27_13, LODpb_builds0, 800.0, 128
+5145, pb_Bpack27_13, pb_Bpack27_13, 290.0, 0
+5147, LODpb_panelka_y1, LODpb_builds0, 800.0, 128
+5148, pb_panelka_y1, pb_panelka_y1, 290.0, 0
+5149, pb_goldgate, pb_goldgate, 290.0, 0
+5153, LODpb_Bpack27_19, LODpb_builds0, 800.0, 128
+5150, pb_Bpack27_19, pb_Bpack27_19, 290.0, 0
+5154, LODpb_Bpack27_15, LODpb_builds0, 800.0, 128
+5156, pb_Bpack27_15, pb_Bpack27_15, 290.0, 0
+5158, LODpb_Bberest12_s, LODpb_builds0, 800.0, 128
+5159, pb_Bberest12_s, pb_Bberest12_s, 290.0, 0
+5162, LODlp_mykbah1, LODpb_builds0, 700.0, 128
+5160, lp_mykbah1, lp_mykbah1, 200.0, 0
+5163, pb_SMIp1, pb_SMI, 290.0, 0
+5164, pb_SMIp2, pb_SMI, 100.0, 0
+5165, pb_SMIp3, pb_SMI, 100.0, 0
+5168, LODpb_Bpack27_24, LODpb_builds0, 800.0, 128
+5166, pb_Bpack27_24, pb_Bpack27_24, 290.0, 0
+5170, LODpb_berst11, LODpb_builds0, 800.0, 128
+5171, pb_berst11, pb_berst11, 250.0, 0
+5173, LODpb_shiyanovsk2, LODpb_builds0, 800.0, 128
+5172, pb_shiyanovsk2, pb_shiyanovsk2, 250.0, 0
+5176, pb_Bohmtdtp1, pb_Bohmtdt, 290.0, 0
+5177, pb_Bohmtdtp2, pb_Bohmtdt, 290.0, 0
+5178, pb_Bohmtdtp3, pb_Bohmtdt, 290.0, 0
+5179, pb_Bohmtdtp4, pb_Bohmtdt, 290.0, 2097152
+5174, pb_BohmtdtpDOP, pb_Bohmtdt, 290.0, 0
+5175, prp_pb_Bohmtdt, pb_Bohmtdt, 50.0, 0
+5180, tvtower, tvtower, 290.0, 0
+end
+tobj
+5169, LODNWpb_Bpack27_24, LODpb_builds0, 800.0, 2, 20, 6
+5167, NWpb_Bpack27_24, pb_Bpack27_24, 290.0, 2, 20, 6
+5161, NWlp_mykbah1, lp_mykbah1, 200.0, 2, 20, 6
+5155, LODNWpb_Bpack27_15, LODpb_builds0, 800.0, 2, 20, 6
+5157, NWpb_Bpack27_15, pb_Bpack27_15, 290.0, 2, 20, 6
+5152, LODNWpb_Bpack27_19, LODpb_builds0, 800.0, 2, 20, 6
+5151, NWpb_Bpack27_19, pb_Bpack27_19, 290.0, 2, 20, 6
+4270, nwpb_bvelsov2, LODpb_maid5builds, 500.0, 2, 20, 6
+4271, nwpb_bvelsov1, LODpb_maid5builds, 500.0, 2, 20, 6
+4272, NWpb_bmihska2, LODpb_maid5builds, 500.0, 2, 20, 6
+4273, NWpb_bmihska1, LODpb_maid5builds, 500.0, 2, 20, 6
+4274, nwpb_bborgrin2, LODpb_maid5builds, 500.0, 2, 20, 6
+4555, LODNWpb_Bpack27_2v1, LODpb_builds0, 500.0, 2, 20, 6
+4554, NWpb_Bpack27_2v1, pb_Bpack27_2, 250.0, 2, 20, 6
+4559, NWpb_Bpack27_9, pb_Bpack27_9, 200.0, 2, 20, 6
+4560, LODNWpb_Bpack27_9, LODpb_builds0, 400.0, 2, 20, 6
+4563, NWpb_Bpack27_4, pb_Bpack27_4, 250.0, 2, 20, 6
+4564, LODNWpb_Bpack27_4, LODpb_builds0, 500.0, 2, 20, 6
+4578, LODNWpb_Bpack27_8, LODpb_builds0, 500.0, 2, 20, 6
+4576, NWpb_Bpack27_8, pb_Bpack27_8, 200.0, 2, 20, 6
+4582, LODNWpb_Bpack27_21, LODpb_builds0, 500.0, 2, 20, 6
+4580, NWpb_Bpack27_21, pb_Bpack27_21, 280.0, 2, 20, 6
+4586, NWpb_Bpack27_16, pb_Bpack27_16, 250.0, 2, 20, 6
+4588, LODNWpb_Bpack27_16, LODpb_builds0, 500.0, 2, 20, 6
+4592, LODNWpb_Bpack27_20, LODpb_builds0, 500.0, 2, 20, 6
+4590, NWpb_Bpack27_20, pb_Bpack27_20, 250.0, 2, 20, 6
+4596, LODNWpb_Bpack27_6, LODpb_builds0, 500.0, 2, 20, 6
+4594, NWpb_Bpack27_6, pb_Bpack27_6, 250.0, 2, 20, 6
+4600, LODNWpb_Bpack27_17, LODpb_builds0, 500.0, 2, 20, 6
+4598, NWpb_Bpack27_17, pb_Bpack27_17, 250.0, 2, 20, 6
+4604, LODNWpb_Bpack27_18, LODpb_builds0, 500.0, 2, 20, 6
+4602, NWpb_Bpack27_18, pb_Bpack27_18, 200.0, 2, 20, 6
+4608, LODNWpb_Bpack27_7, LODpb_builds0, 500.0, 2, 20, 6
+4606, NWpb_Bpack27_7, pb_Bpack27_7, 250.0, 2, 20, 6
+4248, LODNWpb_bvallob3, LODpb_builds0, 600.0, 2, 20, 6
+4247, NWpb_bvallob3, LODpb_builds0, 250.0, 2, 20, 6
+4132, pb_bkresh7_nw, lodpbhreshakit, 600.0, 2, 20, 6
+4078, bkresh13_nw, lodpbhreshakit, 600.0, 2, 20, 6
+4075, bkresh17_nw, lodpbhreshakit, 600.0, 2, 20, 6
+4228, NWpb_pasaj03, pb_pasaj, 500.0, 2, 20, 6
+4229, NWpb_pasaj02, pb_pasaj, 500.0, 2, 20, 6
+4227, NWpb_pasaj01, pb_pasaj, 500.0, 2, 20, 6
+4733, LODpb_bvolod54_NW, LODpb_builds0, 450.0, 2, 20, 6
+4731, pb_bvolod54_NW, pb_bvolod54_s, 200.0, 2, 20, 6
+4740, NWpb_Bboghmel5, pb_Bboghmel5, 250.0, 2, 20, 6
+4008, bstar_nw, lodpbhreshakit, 600.0, 2, 20, 6
+4019, bpghkresh_nw, lodpbhreshakit, 600.0, 2, 20, 6
+4074, pbkresh21_nw, lodpbhreshakit, 600.0, 2, 20, 6
+4869, LODNWpb_Bpack27_5, LODpb_builds0, 500.0, 2, 20, 6
+4867, NWpb_Bpack27_5, pb_Bpack27_5, 299.0, 2, 20, 6
+4870, LODNWpb_Bpack27_22, LODpb_builds0, 500.0, 2, 20, 6
+4873, NWpb_Bpack27_22, pb_Bpack27_22, 290.0, 2, 20, 6
+4876, LODNWpb_Bpack27_23, LODpb_builds0, 500.0, 2, 20, 6
+4875, NWpb_Bpack27_23, pb_Bpack27_23, 290.0, 2, 20, 6
+4379, LODNWpb_bkrln15, LODpb_builds0, 400.0, 2, 20, 6
+4050, nw_bkresh30, lodpbhreshakit, 600.0, 2, 20, 6
+4377, NWpb_bkrln15, LODpb_builds0, 250.0, 2, 20, 6
+4242, LODNWbkresh40, LODpb_kresh404244, 600.0, 2, 20, 6
+4245, LODNWbkresh42, LODpb_kresh404244, 600.0, 2, 20, 6
+4246, LODNWbkresh44, LODpb_kresh404244, 600.0, 2, 20, 6
+4382, LODNWpb_Bmininf, LODpb_builds0, 500.0, 2, 20, 6
+4335, LODNWpb_bprorizna16, LODpb_builds0, 500.0, 2, 20, 6
+4340, LODNWpb_breduniver, LODpb_builds0, 600.0, 2, 20, 6
+4358, LODNWpb_Btarshev14, LODpb_builds0, 400.0, 2, 20, 6
+4359, LODNWpb_bvokz3, LODpb_builds0, 400.0, 2, 20, 6
+4351, LODpb_bstation1_NW, LODpb_builds0, 500.0, 2, 20, 6
+4006, mer01_nw, lodpbhreshakit, 600.0, 2, 20, 6
+4241, NWbkresh40, LODpb_kresh404244, 250.0, 2, 20, 6
+4243, NWbkresh42, LODpb_kresh404244, 250.0, 2, 20, 6
+4244, NWbkresh44, LODpb_kresh404244, 250.0, 2, 20, 6
+4367, NWpb_Bmanht1, LODpb_builds0, 600.0, 2, 20, 6
+4368, NWpb_Bmanht2, LODpb_builds0, 600.0, 2, 20, 6
+4381, NWpb_Bmininf, pb_bmininf, 250.0, 2, 20, 6
+4334, NWpb_bprorizna16, LODpb_builds0, 200.0, 2, 20, 6
+4339, NWpb_breduniver, LODpb_builds0, 290.0, 2, 20, 6
+4357, NWpb_Btarshev14, LODpb_builds0, 250.0, 2, 20, 6
+4360, NWpb_bvokz3, LODpb_builds0, 200.0, 2, 20, 6
+4001, p_b_cum_nlight, lodpbhreshakit, 600.0, 2, 20, 6
+4349, pb_bstation1_NW, pb_bstation1, 290.0, 2, 20, 6
+5137, LODNWpb_Bpack27_25, LODpb_builds0, 800.0, 2, 20, 6
+5139, NWpb_Bpack27_25, pb_Bpack27_25, 290.0, 2, 20, 6
+end

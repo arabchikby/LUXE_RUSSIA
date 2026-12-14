@@ -1,0 +1,8506 @@
+{
+ "axes": "DFF space of <stock>_hi.dff (= <stock>_kit.dff root): metres x the fit, barrel along +X, Z up; matrices row-major, column vectors (p_kit = M * p_module)",
+ "format": 1,
+ "guns": {
+  "ak47": {
+   "base": [],
+   "cls": "rifle",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": -0.010441,
+    "dy": 0.025555,
+    "dz": 0.10033,
+    "k": 1.22,
+    "matrix": [
+     [
+      1.219814,
+      0.0,
+      -0.021292,
+      -0.010441
+     ],
+     [
+      0.0,
+      1.22,
+      0.0,
+      0.025555
+     ],
+     [
+      0.021292,
+      0.0,
+      1.219814,
+      0.10033
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -1.0
+   },
+   "gunflash": [
+    0.97281,
+    -0.05613,
+    0.12341
+   ],
+   "hi": "ak47_hi",
+   "kit": "ak47_kit",
+   "kit_key": 2288636048,
+   "model": "ak47",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       1.084279,
+       0.0,
+       -0.018926,
+       0.788537
+      ],
+      [
+       0.0,
+       1.084445,
+       0.0,
+       0.025555
+      ],
+      [
+       0.018926,
+       0.0,
+       1.084279,
+       0.114276
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.084279,
+       0.0,
+       -0.018926,
+       0.788537
+      ],
+      [
+       0.0,
+       1.084445,
+       0.0,
+       0.025555
+      ],
+      [
+       0.018926,
+       0.0,
+       1.084279,
+       0.114276
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "grip_angled": {
+     "atomic": "mod_grip_angled",
+     "hides": null,
+     "id": 11,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.419855
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       0.025555
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.055007
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_angled",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "grip_vertical": {
+     "atomic": "mod_grip_vertical",
+     "hides": null,
+     "id": 10,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.419855
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       0.025555
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.055007
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_vertical",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.219814,
+       0.021292,
+       0.0,
+       0.483669
+      ],
+      [
+       0.0,
+       -0.0,
+       1.22,
+       -0.004335
+      ],
+      [
+       0.021292,
+       -1.219814,
+       -0.0,
+       0.104074
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.219814,
+       0.021292,
+       0.0,
+       0.483669
+      ],
+      [
+       0.0,
+       -0.0,
+       1.22,
+       -0.004335
+      ],
+      [
+       0.021292,
+       -1.219814,
+       -0.0,
+       0.104074
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "scope_4x": {
+     "atomic": "mod_scope_4x",
+     "hides": null,
+     "id": 41,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.128937
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       0.025555
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.154377
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_4x",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": null,
+     "id": 40,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.128937
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       0.025555
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.154377
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_cheek": {
+     "atomic": "mod_stock_cheek",
+     "hides": "def_stock",
+     "id": 31,
+     "shows": null,
+     "socket": "stock"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.084279,
+       0.0,
+       -0.018926,
+       0.788537
+      ],
+      [
+       0.0,
+       1.084445,
+       0.0,
+       0.025555
+      ],
+      [
+       0.018926,
+       0.0,
+       1.084279,
+       0.114276
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "grip": "mount_grip",
+    "rail": "mount_rail",
+    "sight": "mount_sight"
+   },
+   "root": "ak47",
+   "sockets": {
+    "grip": {
+     "kit": [
+      0.41986,
+      0.02555,
+      0.05501
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.352,
+     "y": 0.0,
+     "z": -0.0433
+    },
+    "muzzle": {
+     "kit": [
+      0.78854,
+      0.02555,
+      0.11428
+     ],
+     "mode": "under",
+     "r": 0.008,
+     "x": 0.655,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.48367,
+      -0.00434,
+      0.10407
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.405,
+     "y": -0.0245,
+     "z": -0.004
+    },
+    "sight": {
+     "kit": [
+      0.12894,
+      0.02555,
+      0.15438
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.115,
+     "y": 0.0,
+     "z": 0.0423
+    }
+   },
+   "texture": "w2_ak47",
+   "tris": {
+    "body": 2484,
+    "def_mag": 404,
+    "def_muzzle": 172,
+    "def_stock": 184,
+    "mod_comp": 320,
+    "mod_flash_hider": 284,
+    "mod_grip_angled": 176,
+    "mod_grip_vertical": 468,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 484,
+    "mod_mag_quick": 720,
+    "mod_scope_4x": 708,
+    "mod_sight_reflex": 600,
+    "mod_stock_cheek": 684,
+    "mod_stock_tactical": 412,
+    "mod_suppressor": 664,
+    "mount_grip": 524,
+    "mount_rail": 44,
+    "mount_sight": 900
+   }
+  },
+  "battle_rifle": {
+   "base": [],
+   "cls": "rifle",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "sight": "def_sight",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": 0.059493,
+    "dy": -0.001102,
+    "dz": 0.10033,
+    "k": 1.22,
+    "matrix": [
+     [
+      1.219814,
+      0.0,
+      -0.021292,
+      0.059493
+     ],
+     [
+      0.0,
+      1.22,
+      0.0,
+      -0.001102
+     ],
+     [
+      0.021292,
+      0.0,
+      1.219814,
+      0.10033
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -1.0
+   },
+   "gunflash": [
+    1.0164,
+    -0.05613,
+    0.12295
+   ],
+   "hi": "battle_rifle_hi",
+   "kit": "battle_rifle_kit",
+   "kit_key": 3090381896,
+   "model": "battle_rifle",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       1.423116,
+       0.0,
+       -0.02484,
+       0.808459
+      ],
+      [
+       0.0,
+       1.423333,
+       0.0,
+       -0.001102
+      ],
+      [
+       0.02484,
+       0.0,
+       1.423116,
+       0.113403
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.423116,
+       0.0,
+       -0.02484,
+       0.808459
+      ],
+      [
+       0.0,
+       1.423333,
+       0.0,
+       -0.001102
+      ],
+      [
+       0.02484,
+       0.0,
+       1.423116,
+       0.113403
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "grip_angled": {
+     "atomic": "mod_grip_angled",
+     "hides": null,
+     "id": 11,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.521281
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       -0.001102
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.068369
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_angled",
+     "shows": null,
+     "socket": "grip"
+    },
+    "grip_vertical": {
+     "atomic": "mod_grip_vertical",
+     "hides": null,
+     "id": 10,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.521281
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       -0.001102
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.068369
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_vertical",
+     "shows": null,
+     "socket": "grip"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.219814,
+       0.021292,
+       0.0,
+       0.53766
+      ],
+      [
+       0.0,
+       -0.0,
+       1.22,
+       -0.035628
+      ],
+      [
+       0.021292,
+       -1.219814,
+       -0.0,
+       0.108677
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": null,
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.219814,
+       0.021292,
+       0.0,
+       0.53766
+      ],
+      [
+       0.0,
+       -0.0,
+       1.22,
+       -0.035628
+      ],
+      [
+       0.021292,
+       -1.219814,
+       -0.0,
+       0.108677
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": null,
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "scope_4x": {
+     "atomic": "mod_scope_4x",
+     "hides": "def_sight",
+     "id": 41,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.211292
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       -0.001102
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.141782
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_4x",
+     "shows": null,
+     "socket": "sight"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": "def_sight",
+     "id": 40,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.211292
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       -0.001102
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.141782
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": null,
+     "socket": "sight"
+    },
+    "stock_cheek": {
+     "atomic": "mod_stock_cheek",
+     "hides": "def_stock",
+     "id": 31,
+     "shows": null,
+     "socket": "stock"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.423116,
+       0.0,
+       -0.02484,
+       0.808459
+      ],
+      [
+       0.0,
+       1.423333,
+       0.0,
+       -0.001102
+      ],
+      [
+       0.02484,
+       0.0,
+       1.423116,
+       0.113403
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {},
+   "root": "ak47",
+   "sa_model": "ak47",
+   "sockets": {
+    "grip": {
+     "kit": [
+      0.52128,
+      -0.0011,
+      0.06837
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.378,
+     "y": 0.0,
+     "z": -0.0328
+    },
+    "muzzle": {
+     "kit": [
+      0.80846,
+      -0.0011,
+      0.1134
+     ],
+     "mode": "under",
+     "r": 0.0105,
+     "x": 0.614,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.53766,
+      -0.03563,
+      0.10868
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.392,
+     "y": -0.0283,
+     "z": 0.0
+    },
+    "sight": {
+     "kit": [
+      0.21129,
+      -0.0011,
+      0.14178
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.125,
+     "y": 0.0,
+     "z": 0.0318
+    }
+   },
+   "texture": "w2_battle_rifle",
+   "tris": {
+    "body": 3028,
+    "def_mag": 192,
+    "def_muzzle": 220,
+    "def_sight": 476,
+    "def_stock": 776,
+    "mod_comp": 320,
+    "mod_flash_hider": 284,
+    "mod_grip_angled": 176,
+    "mod_grip_vertical": 468,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 296,
+    "mod_mag_quick": 432,
+    "mod_scope_4x": 708,
+    "mod_sight_reflex": 600,
+    "mod_stock_cheek": 684,
+    "mod_stock_tactical": 412,
+    "mod_suppressor": 664
+   }
+  },
+  "burst_rifle": {
+   "base": [],
+   "cls": "rifle",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "sight": "def_sight",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": 0.065935,
+    "dy": 0.00495,
+    "dz": 0.078513,
+    "k": 1.2,
+    "matrix": [
+     [
+      1.198355,
+      0.0,
+      -0.062803,
+      0.065935
+     ],
+     [
+      0.0,
+      1.2,
+      0.0,
+      0.00495
+     ],
+     [
+      0.062803,
+      0.0,
+      1.198355,
+      0.078513
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -3.0
+   },
+   "gunflash": [
+    0.95281,
+    -0.03872,
+    0.14876
+   ],
+   "hi": "burst_rifle_hi",
+   "kit": "burst_rifle_kit",
+   "kit_key": 747645153,
+   "model": "burst_rifle",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       1.264931,
+       0.0,
+       -0.066292,
+       0.880816
+      ],
+      [
+       0.0,
+       1.266667,
+       0.0,
+       0.00495
+      ],
+      [
+       0.066292,
+       0.0,
+       1.264931,
+       0.121219
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.264931,
+       0.0,
+       -0.066292,
+       0.880816
+      ],
+      [
+       0.0,
+       1.266667,
+       0.0,
+       0.00495
+      ],
+      [
+       0.066292,
+       0.0,
+       1.264931,
+       0.121219
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "grip_angled": {
+     "atomic": "mod_grip_angled",
+     "hides": null,
+     "id": 11,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.527786
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       0.00495
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.070514
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_angled",
+     "shows": null,
+     "socket": "grip"
+    },
+    "grip_vertical": {
+     "atomic": "mod_grip_vertical",
+     "hides": null,
+     "id": 10,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.527786
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       0.00495
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.070514
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_vertical",
+     "shows": null,
+     "socket": "grip"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.198355,
+       0.062803,
+       0.0,
+       0.578831
+      ],
+      [
+       0.0,
+       -0.0,
+       1.2,
+       -0.03105
+      ],
+      [
+       0.062803,
+       -1.198355,
+       -0.0,
+       0.105393
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": null,
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.198355,
+       0.062803,
+       0.0,
+       0.578831
+      ],
+      [
+       0.0,
+       -0.0,
+       1.2,
+       -0.03105
+      ],
+      [
+       0.062803,
+       -1.198355,
+       -0.0,
+       0.105393
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": null,
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "scope_4x": {
+     "atomic": "mod_scope_4x",
+     "hides": "def_sight",
+     "id": 41,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.181659
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       0.00495
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.117383
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_4x",
+     "shows": null,
+     "socket": "sight"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": "def_sight",
+     "id": 40,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.181659
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       0.00495
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.117383
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": null,
+     "socket": "sight"
+    },
+    "stock_cheek": {
+     "atomic": "mod_stock_cheek",
+     "hides": "def_stock",
+     "id": 31,
+     "shows": null,
+     "socket": "stock"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.264931,
+       0.0,
+       -0.066292,
+       0.880816
+      ],
+      [
+       0.0,
+       1.266667,
+       0.0,
+       0.00495
+      ],
+      [
+       0.066292,
+       0.0,
+       1.264931,
+       0.121219
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {},
+   "root": "M4",
+   "sa_model": "m4",
+   "sockets": {
+    "grip": {
+     "kit": [
+      0.52779,
+      0.00495,
+      0.07051
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.384,
+     "y": 0.0,
+     "z": -0.0268
+    },
+    "muzzle": {
+     "kit": [
+      0.88082,
+      0.00495,
+      0.12122
+     ],
+     "mode": "under",
+     "r": 0.0095,
+     "x": 0.68,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.57883,
+      -0.03105,
+      0.10539
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.428,
+     "y": -0.03,
+     "z": 0.0
+    },
+    "sight": {
+     "kit": [
+      0.18166,
+      0.00495,
+      0.11738
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.098,
+     "y": 0.0,
+     "z": 0.0273
+    }
+   },
+   "texture": "w2_burst_rifle",
+   "tris": {
+    "body": 4240,
+    "def_mag": 368,
+    "def_muzzle": 220,
+    "def_sight": 672,
+    "def_stock": 480,
+    "mod_comp": 320,
+    "mod_flash_hider": 284,
+    "mod_grip_angled": 176,
+    "mod_grip_vertical": 468,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 368,
+    "mod_mag_quick": 592,
+    "mod_scope_4x": 708,
+    "mod_sight_reflex": 600,
+    "mod_stock_cheek": 700,
+    "mod_stock_tactical": 368,
+    "mod_suppressor": 664
+   }
+  },
+  "carbine_545": {
+   "base": [],
+   "cls": "rifle",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "sight": "def_sight",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": 0.002587,
+    "dy": 0.017015,
+    "dz": 0.10033,
+    "k": 1.22,
+    "matrix": [
+     [
+      1.219814,
+      0.0,
+      -0.021292,
+      0.002587
+     ],
+     [
+      0.0,
+      1.22,
+      0.0,
+      0.017015
+     ],
+     [
+      0.021292,
+      0.0,
+      1.219814,
+      0.10033
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -1.0
+   },
+   "gunflash": [
+    0.73504,
+    -0.05613,
+    0.11903
+   ],
+   "hi": "carbine_545_hi",
+   "kit": "carbine_545_kit",
+   "kit_key": 4078110303,
+   "model": "carbine_545",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       1.057172,
+       0.0,
+       -0.018453,
+       0.514909
+      ],
+      [
+       0.0,
+       1.057333,
+       0.0,
+       0.017015
+      ],
+      [
+       0.018453,
+       0.0,
+       1.057172,
+       0.109273
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.057172,
+       0.0,
+       -0.018453,
+       0.514909
+      ],
+      [
+       0.0,
+       1.057333,
+       0.0,
+       0.017015
+      ],
+      [
+       0.018453,
+       0.0,
+       1.057172,
+       0.109273
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "grip_angled": {
+     "atomic": "mod_grip_angled",
+     "hides": null,
+     "id": 11,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.391367
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       0.017015
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.056723
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_angled",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "grip_vertical": {
+     "atomic": "mod_grip_vertical",
+     "hides": null,
+     "id": 10,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.391367
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       0.017015
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.056723
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_vertical",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.219814,
+       0.021292,
+       0.0,
+       0.395516
+      ],
+      [
+       0.0,
+       -0.0,
+       1.22,
+       -0.016535
+      ],
+      [
+       0.021292,
+       -1.219814,
+       -0.0,
+       0.098648
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.219814,
+       0.021292,
+       0.0,
+       0.395516
+      ],
+      [
+       0.0,
+       -0.0,
+       1.22,
+       -0.016535
+      ],
+      [
+       0.021292,
+       -1.219814,
+       -0.0,
+       0.098648
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "scope_4x": {
+     "atomic": "mod_scope_4x",
+     "hides": "def_sight",
+     "id": 41,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.138391
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       0.017015
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.149434
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_4x",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": "def_sight",
+     "id": 40,
+     "matrix": [
+      [
+       1.219814,
+       0.0,
+       -0.021292,
+       0.138391
+      ],
+      [
+       0.0,
+       1.22,
+       0.0,
+       0.017015
+      ],
+      [
+       0.021292,
+       0.0,
+       1.219814,
+       0.149434
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_cheek": {
+     "atomic": "mod_stock_cheek",
+     "hides": "def_stock",
+     "id": 31,
+     "shows": null,
+     "socket": "stock"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.057172,
+       0.0,
+       -0.018453,
+       0.514909
+      ],
+      [
+       0.0,
+       1.057333,
+       0.0,
+       0.017015
+      ],
+      [
+       0.018453,
+       0.0,
+       1.057172,
+       0.109273
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "grip": "mount_grip",
+    "rail": "mount_rail",
+    "sight": "mount_sight"
+   },
+   "root": "ak47",
+   "sa_model": "ak47",
+   "sockets": {
+    "grip": {
+     "kit": [
+      0.39137,
+      0.01701,
+      0.05672
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.318,
+     "y": 0.0,
+     "z": -0.0413
+    },
+    "muzzle": {
+     "kit": [
+      0.51491,
+      0.01701,
+      0.10927
+     ],
+     "mode": "under",
+     "r": 0.0078,
+     "x": 0.42,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.39552,
+      -0.01654,
+      0.09865
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.322,
+     "y": -0.0275,
+     "z": -0.007
+    },
+    "sight": {
+     "kit": [
+      0.13839,
+      0.01701,
+      0.14943
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.112,
+     "y": 0.0,
+     "z": 0.0383
+    }
+   },
+   "texture": "w2_carbine_545",
+   "tris": {
+    "body": 2168,
+    "def_mag": 504,
+    "def_muzzle": 404,
+    "def_sight": 68,
+    "def_stock": 528,
+    "mod_comp": 320,
+    "mod_flash_hider": 284,
+    "mod_grip_angled": 176,
+    "mod_grip_vertical": 468,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 552,
+    "mod_mag_quick": 628,
+    "mod_scope_4x": 708,
+    "mod_sight_reflex": 600,
+    "mod_stock_cheek": 684,
+    "mod_stock_tactical": 412,
+    "mod_suppressor": 664,
+    "mount_grip": 392,
+    "mount_rail": 104,
+    "mount_sight": 1004
+   }
+  },
+  "deagle": {
+   "base": [],
+   "cls": "pistol",
+   "defs": {
+    "mag": "def_mag"
+   },
+   "fit": {
+    "dx": 0.029101,
+    "dy": 0.018514,
+    "dz": 0.08708,
+    "k": 1.28,
+    "matrix": [
+     [
+      1.28,
+      0.0,
+      0.0,
+      0.029101
+     ],
+     [
+      0.0,
+      1.28,
+      0.0,
+      0.018514
+     ],
+     [
+      0.0,
+      0.0,
+      1.28,
+      0.08708
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": 0.0
+   },
+   "gunflash": [
+    0.50894,
+    0.00704,
+    0.09221
+   ],
+   "hi": "desert_eagle_hi",
+   "kit": "desert_eagle_kit",
+   "kit_key": 3815557649,
+   "model": "desert_eagle",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": null,
+     "id": 1,
+     "matrix": [
+      [
+       1.564444,
+       0.0,
+       0.0,
+       0.373421
+      ],
+      [
+       0.0,
+       1.564444,
+       0.0,
+       0.018514
+      ],
+      [
+       0.0,
+       0.0,
+       1.564444,
+       0.08708
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": "mount_muzzle",
+     "socket": "muzzle"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       0.9472,
+       0.0,
+       0.0,
+       0.285101
+      ],
+      [
+       0.0,
+       0.9472,
+       0.0,
+       0.018514
+      ],
+      [
+       0.0,
+       0.0,
+       0.9472,
+       0.038056
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       0.9472,
+       0.0,
+       0.0,
+       0.285101
+      ],
+      [
+       0.0,
+       0.9472,
+       0.0,
+       0.018514
+      ],
+      [
+       0.0,
+       0.0,
+       0.9472,
+       0.038056
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": null,
+     "id": 40,
+     "matrix": [
+      [
+       0.7936,
+       0.0,
+       0.0,
+       0.276141
+      ],
+      [
+       0.0,
+       0.7936,
+       0.0,
+       0.018514
+      ],
+      [
+       0.0,
+       0.0,
+       0.7936,
+       0.114088
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": null,
+     "socket": "sight"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": null,
+     "id": 3,
+     "matrix": [
+      [
+       1.564444,
+       0.0,
+       0.0,
+       0.373421
+      ],
+      [
+       0.0,
+       1.564444,
+       0.0,
+       0.018514
+      ],
+      [
+       0.0,
+       0.0,
+       1.564444,
+       0.08708
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": "mount_muzzle",
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "muzzle": "mount_muzzle",
+    "rail": "mount_rail"
+   },
+   "root": "desert_eagle",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.37342,
+      0.01851,
+      0.08708
+     ],
+     "mode": "under",
+     "r": 0.011,
+     "x": 0.269,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.2851,
+      0.01851,
+      0.03806
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.2,
+     "y": 0.0,
+     "z": -0.0383
+    },
+    "sight": {
+     "kit": [
+      0.27614,
+      0.01851,
+      0.11409
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.193,
+     "y": 0.0,
+     "z": 0.0211
+    }
+   },
+   "texture": "w2_deagle",
+   "tris": {
+    "body": 3844,
+    "def_mag": 316,
+    "mod_comp": 320,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 560,
+    "mod_mag_quick": 424,
+    "mod_sight_reflex": 600,
+    "mod_suppressor": 664,
+    "mount_muzzle": 292,
+    "mount_rail": 400
+   }
+  },
+  "dmr": {
+   "base": [],
+   "cls": "sniper",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "sight": "def_sight",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": 0.043931,
+    "dy": 0.031101,
+    "dz": 0.075546,
+    "k": 0.96,
+    "matrix": [
+     [
+      0.948181,
+      0.0,
+      -0.150177,
+      0.043931
+     ],
+     [
+      0.0,
+      0.96,
+      0.0,
+      0.031101
+     ],
+     [
+      0.150177,
+      0.0,
+      0.948181,
+      0.075546
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -9.0
+   },
+   "gunflash": [
+    1.30312,
+    -0.09087,
+    0.26903
+   ],
+   "hi": "dmr_hi",
+   "kit": "dmr_kit",
+   "kit_key": 3874760194,
+   "model": "dmr",
+   "mods": {
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       0.895504,
+       0.0,
+       -0.141834,
+       0.823336
+      ],
+      [
+       0.0,
+       0.906667,
+       0.0,
+       0.031101
+      ],
+      [
+       0.141834,
+       0.0,
+       0.895504,
+       0.198991
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "scope_4x": {
+     "atomic": "mod_scope_4x",
+     "hides": "def_sight",
+     "id": 41,
+     "matrix": [
+      [
+       0.948181,
+       0.0,
+       -0.150177,
+       0.153557
+      ],
+      [
+       0.0,
+       0.96,
+       0.0,
+       0.031101
+      ],
+      [
+       0.150177,
+       0.0,
+       0.948181,
+       0.132079
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_4x",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "scope_8x": {
+     "atomic": "mod_scope_8x",
+     "hides": "def_sight",
+     "id": 42,
+     "matrix": [
+      [
+       0.948181,
+       0.0,
+       -0.150177,
+       0.153557
+      ],
+      [
+       0.0,
+       0.96,
+       0.0,
+       0.031101
+      ],
+      [
+       0.150177,
+       0.0,
+       0.948181,
+       0.132079
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_8x",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_cheek": {
+     "atomic": "mod_stock_cheek",
+     "hides": "def_stock",
+     "id": 31,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       0.895504,
+       0.0,
+       -0.141834,
+       0.823336
+      ],
+      [
+       0.0,
+       0.906667,
+       0.0,
+       0.031101
+      ],
+      [
+       0.141834,
+       0.0,
+       0.895504,
+       0.198991
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "sight": "mount_sight"
+   },
+   "root": "cuntgun",
+   "sa_model": "cuntgun",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.82334,
+      0.0311,
+      0.19899
+     ],
+     "mode": "under",
+     "r": 0.0085,
+     "x": 0.822,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "sight": {
+     "kit": [
+      0.15356,
+      0.0311,
+      0.13208
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.122,
+     "y": 0.0,
+     "z": 0.0403
+    }
+   },
+   "texture": "w2_dmr",
+   "tris": {
+    "body": 2808,
+    "def_mag": 408,
+    "def_muzzle": 208,
+    "def_sight": 120,
+    "def_stock": 1064,
+    "mod_flash_hider": 284,
+    "mod_mag_ext": 488,
+    "mod_scope_4x": 708,
+    "mod_scope_8x": 1528,
+    "mod_stock_cheek": 956,
+    "mod_suppressor": 664,
+    "mount_sight": 1232
+   }
+  },
+  "lmg": {
+   "base": [],
+   "cls": "lmg",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "sight": "def_sight",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": -0.045827,
+    "dy": -0.00171,
+    "dz": 0.078513,
+    "k": 1.2,
+    "matrix": [
+     [
+      1.198355,
+      0.0,
+      -0.062803,
+      -0.045827
+     ],
+     [
+      0.0,
+      1.2,
+      0.0,
+      -0.00171
+     ],
+     [
+      0.062803,
+      0.0,
+      1.198355,
+      0.078513
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -3.0
+   },
+   "gunflash": [
+    0.96568,
+    -0.03872,
+    0.15529
+   ],
+   "hi": "lmg_hi",
+   "kit": "lmg_kit",
+   "kit_key": 891160029,
+   "model": "lmg",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       1.398081,
+       0.0,
+       -0.07327,
+       0.89608
+      ],
+      [
+       0.0,
+       1.4,
+       0.0,
+       -0.00171
+      ],
+      [
+       0.07327,
+       0.0,
+       1.398081,
+       0.127877
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.398081,
+       0.0,
+       -0.07327,
+       0.89608
+      ],
+      [
+       0.0,
+       1.4,
+       0.0,
+       -0.00171
+      ],
+      [
+       0.07327,
+       0.0,
+       1.398081,
+       0.127877
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "grip_angled": {
+     "atomic": "mod_grip_angled",
+     "hides": null,
+     "id": 11,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.451745
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       -0.00171
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.030929
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_angled",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "grip_vertical": {
+     "atomic": "mod_grip_vertical",
+     "hides": null,
+     "id": 10,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.451745
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       -0.00171
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.030929
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_vertical",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.198355,
+       0.062803,
+       0.0,
+       0.463846
+      ],
+      [
+       0.0,
+       -0.0,
+       1.2,
+       -0.03831
+      ],
+      [
+       0.062803,
+       -1.198355,
+       -0.0,
+       0.075183
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.198355,
+       0.062803,
+       0.0,
+       0.463846
+      ],
+      [
+       0.0,
+       -0.0,
+       1.2,
+       -0.03831
+      ],
+      [
+       0.062803,
+       -1.198355,
+       -0.0,
+       0.075183
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "scope_4x": {
+     "atomic": "mod_scope_4x",
+     "hides": "def_sight",
+     "id": 41,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.23818
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       -0.00171
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.162252
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_4x",
+     "shows": null,
+     "socket": "sight"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": "def_sight",
+     "id": 40,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.23818
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       -0.00171
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.162252
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": null,
+     "socket": "sight"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.398081,
+       0.0,
+       -0.07327,
+       0.89608
+      ],
+      [
+       0.0,
+       1.4,
+       0.0,
+       -0.00171
+      ],
+      [
+       0.07327,
+       0.0,
+       1.398081,
+       0.127877
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "grip": "mount_grip",
+    "rail": "mount_rail"
+   },
+   "root": "M4",
+   "sa_model": "m4",
+   "sockets": {
+    "grip": {
+     "kit": [
+      0.45175,
+      -0.00171,
+      0.03093
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.412,
+     "y": 0.0,
+     "z": -0.0613
+    },
+    "muzzle": {
+     "kit": [
+      0.89608,
+      -0.00171,
+      0.12788
+     ],
+     "mode": "under",
+     "r": 0.0105,
+     "x": 0.786,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.46385,
+      -0.03831,
+      0.07518
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.424,
+     "y": -0.0305,
+     "z": -0.025
+    },
+    "sight": {
+     "kit": [
+      0.23818,
+      -0.00171,
+      0.16225
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.24,
+     "y": 0.0,
+     "z": 0.0573
+    }
+   },
+   "texture": "w2_lmg",
+   "tris": {
+    "body": 3356,
+    "def_mag": 868,
+    "def_muzzle": 200,
+    "def_sight": 224,
+    "def_stock": 564,
+    "mod_comp": 320,
+    "mod_flash_hider": 284,
+    "mod_grip_angled": 176,
+    "mod_grip_vertical": 468,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 868,
+    "mod_mag_quick": 756,
+    "mod_scope_4x": 708,
+    "mod_sight_reflex": 600,
+    "mod_stock_tactical": 412,
+    "mod_suppressor": 664,
+    "mount_grip": 168,
+    "mount_rail": 84
+   }
+  },
+  "m4": {
+   "base": [],
+   "cls": "rifle",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "sight": "def_sight",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": 0.063165,
+    "dy": 0.00489,
+    "dz": 0.078513,
+    "k": 1.2,
+    "matrix": [
+     [
+      1.198355,
+      0.0,
+      -0.062803,
+      0.063165
+     ],
+     [
+      0.0,
+      1.2,
+      0.0,
+      0.00489
+     ],
+     [
+      0.062803,
+      0.0,
+      1.198355,
+      0.078513
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -3.0
+   },
+   "gunflash": [
+    0.78227,
+    -0.03872,
+    0.13997
+   ],
+   "hi": "m4_hi",
+   "kit": "m4_kit",
+   "kit_key": 4120372012,
+   "model": "m4",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       1.264931,
+       0.0,
+       -0.066292,
+       0.710277
+      ],
+      [
+       0.0,
+       1.266667,
+       0.0,
+       0.00489
+      ],
+      [
+       0.066292,
+       0.0,
+       1.264931,
+       0.112427
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.264931,
+       0.0,
+       -0.066292,
+       0.710277
+      ],
+      [
+       0.0,
+       1.266667,
+       0.0,
+       0.00489
+      ],
+      [
+       0.066292,
+       0.0,
+       1.264931,
+       0.112427
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "grip_angled": {
+     "atomic": "mod_grip_angled",
+     "hides": null,
+     "id": 11,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.414862
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       0.00489
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.062938
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_angled",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "grip_vertical": {
+     "atomic": "mod_grip_vertical",
+     "hides": null,
+     "id": 10,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.414862
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       0.00489
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.062938
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_vertical",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.198355,
+       0.062803,
+       0.0,
+       0.422672
+      ],
+      [
+       0.0,
+       -0.0,
+       1.2,
+       -0.03111
+      ],
+      [
+       0.062803,
+       -1.198355,
+       -0.0,
+       0.097354
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.198355,
+       0.062803,
+       0.0,
+       0.422672
+      ],
+      [
+       0.0,
+       -0.0,
+       1.2,
+       -0.03111
+      ],
+      [
+       0.062803,
+       -1.198355,
+       -0.0,
+       0.097354
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "scope_4x": {
+     "atomic": "mod_scope_4x",
+     "hides": "def_sight",
+     "id": 41,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.178889
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       0.00489
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.117383
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_4x",
+     "shows": null,
+     "socket": "sight"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": "def_sight",
+     "id": 40,
+     "matrix": [
+      [
+       1.198355,
+       0.0,
+       -0.062803,
+       0.178889
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       0.00489
+      ],
+      [
+       0.062803,
+       0.0,
+       1.198355,
+       0.117383
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": null,
+     "socket": "sight"
+    },
+    "stock_cheek": {
+     "atomic": "mod_stock_cheek",
+     "hides": "def_stock",
+     "id": 31,
+     "shows": null,
+     "socket": "stock"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.264931,
+       0.0,
+       -0.066292,
+       0.710277
+      ],
+      [
+       0.0,
+       1.266667,
+       0.0,
+       0.00489
+      ],
+      [
+       0.066292,
+       0.0,
+       1.264931,
+       0.112427
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "grip": "mount_grip",
+    "rail": "mount_rail"
+   },
+   "root": "M4",
+   "sockets": {
+    "grip": {
+     "kit": [
+      0.41486,
+      0.00489,
+      0.06294
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.292,
+     "y": 0.0,
+     "z": -0.0283
+    },
+    "muzzle": {
+     "kit": [
+      0.71028,
+      0.00489,
+      0.11243
+     ],
+     "mode": "under",
+     "r": 0.0095,
+     "x": 0.54,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.42267,
+      -0.03111,
+      0.09735
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.3,
+     "y": -0.03,
+     "z": 0.0
+    },
+    "sight": {
+     "kit": [
+      0.17889,
+      0.00489,
+      0.11738
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.098,
+     "y": 0.0,
+     "z": 0.0273
+    }
+   },
+   "texture": "w2_m4",
+   "tris": {
+    "body": 3244,
+    "def_mag": 448,
+    "def_muzzle": 220,
+    "def_sight": 672,
+    "def_stock": 584,
+    "mod_comp": 320,
+    "mod_flash_hider": 284,
+    "mod_grip_angled": 176,
+    "mod_grip_vertical": 468,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 448,
+    "mod_mag_quick": 672,
+    "mod_scope_4x": 708,
+    "mod_sight_reflex": 600,
+    "mod_stock_cheek": 700,
+    "mod_stock_tactical": 620,
+    "mod_suppressor": 664,
+    "mount_grip": 292,
+    "mount_rail": 220
+   }
+  },
+  "micro_uzi": {
+   "base": [],
+   "cls": "smg",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": -0.057968,
+    "dy": 0.029399,
+    "dz": 0.056238,
+    "k": 1.2,
+    "matrix": [
+     [
+      1.185226,
+      0.0,
+      -0.187721,
+      -0.057968
+     ],
+     [
+      0.0,
+      1.2,
+      0.0,
+      0.029399
+     ],
+     [
+      0.187721,
+      0.0,
+      1.185226,
+      0.056238
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -9.0
+   },
+   "gunflash": [
+    0.36821,
+    -0.01449,
+    0.1185
+   ],
+   "hi": "micro_uzi_hi",
+   "kit": "micro_uzi_kit",
+   "kit_key": 4118290080,
+   "model": "micro_uzi",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       1.11938,
+       0.0,
+       -0.177292,
+       0.231227
+      ],
+      [
+       0.0,
+       1.133333,
+       0.0,
+       0.029399
+      ],
+      [
+       0.177292,
+       0.0,
+       1.11938,
+       0.102042
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.11938,
+       0.0,
+       -0.177292,
+       0.231227
+      ],
+      [
+       0.0,
+       1.133333,
+       0.0,
+       0.029399
+      ],
+      [
+       0.177292,
+       0.0,
+       1.11938,
+       0.102042
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "grip_vertical": {
+     "atomic": "mod_grip_vertical",
+     "hides": null,
+     "id": 10,
+     "matrix": [
+      [
+       1.185226,
+       0.0,
+       -0.187721,
+       0.219759
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       0.029399
+      ],
+      [
+       0.187721,
+       0.0,
+       1.185226,
+       0.067057
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_vertical",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.185226,
+       0.187721,
+       0.0,
+       0.223811
+      ],
+      [
+       0.0,
+       -0.0,
+       1.2,
+       0.004199
+      ],
+      [
+       0.187721,
+       -1.185226,
+       -0.0,
+       0.087503
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.185226,
+       0.187721,
+       0.0,
+       0.223811
+      ],
+      [
+       0.0,
+       -0.0,
+       1.2,
+       0.004199
+      ],
+      [
+       0.187721,
+       -1.185226,
+       -0.0,
+       0.087503
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_drum": {
+     "atomic": "mod_mag_drum",
+     "hides": "def_mag",
+     "id": 22,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": null,
+     "id": 40,
+     "matrix": [
+      [
+       1.185226,
+       0.0,
+       -0.187721,
+       0.036338
+      ],
+      [
+       0.0,
+       1.2,
+       0.0,
+       0.029399
+      ],
+      [
+       0.187721,
+       0.0,
+       1.185226,
+       0.112848
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.11938,
+       0.0,
+       -0.177292,
+       0.231227
+      ],
+      [
+       0.0,
+       1.133333,
+       0.0,
+       0.029399
+      ],
+      [
+       0.177292,
+       0.0,
+       1.11938,
+       0.102042
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "grip": "mount_grip",
+    "rail": "mount_rail",
+    "sight": "mount_sight"
+   },
+   "root": "micro_uzi",
+   "sockets": {
+    "grip": {
+     "kit": [
+      0.21976,
+      0.0294,
+      0.06706
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.23,
+     "y": 0.0,
+     "z": -0.0273
+    },
+    "muzzle": {
+     "kit": [
+      0.23123,
+      0.0294,
+      0.10204
+     ],
+     "mode": "under",
+     "r": 0.0085,
+     "x": 0.244,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.22381,
+      0.0042,
+      0.0875
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.236,
+     "y": -0.021,
+     "z": -0.011
+    },
+    "sight": {
+     "kit": [
+      0.03634,
+      0.0294,
+      0.11285
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.085,
+     "y": 0.0,
+     "z": 0.0343
+    }
+   },
+   "texture": "w2_micro_uzi",
+   "tris": {
+    "body": 3612,
+    "def_mag": 184,
+    "def_muzzle": 140,
+    "def_stock": 424,
+    "mod_comp": 320,
+    "mod_flash_hider": 284,
+    "mod_grip_vertical": 468,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_drum": 524,
+    "mod_mag_ext": 184,
+    "mod_mag_quick": 464,
+    "mod_sight_reflex": 600,
+    "mod_stock_tactical": 604,
+    "mod_suppressor": 664,
+    "mount_grip": 284,
+    "mount_rail": 120,
+    "mount_sight": 664
+   }
+  },
+  "mp5": {
+   "base": [],
+   "cls": "smg",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": -0.008908,
+    "dy": 0.001105,
+    "dz": 0.060487,
+    "k": 1.08,
+    "matrix": [
+     [
+      1.074084,
+      0.0,
+      -0.112891,
+      -0.008908
+     ],
+     [
+      0.0,
+      1.08,
+      0.0,
+      0.001105
+     ],
+     [
+      0.112891,
+      0.0,
+      1.074084,
+      0.060487
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -6.0
+   },
+   "gunflash": [
+    0.64855,
+    -0.0437,
+    0.14245
+   ],
+   "hi": "mp5lng_hi",
+   "kit": "mp5lng_kit",
+   "kit_key": 1451337498,
+   "model": "mp5lng",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.504504
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.001105
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.114449
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.504504
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.001105
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.114449
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "grip_angled": {
+     "atomic": "mod_grip_angled",
+     "hides": null,
+     "id": 11,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.371684
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.001105
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.055639
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_angled",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "grip_vertical": {
+     "atomic": "mod_grip_vertical",
+     "hides": null,
+     "id": 10,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.371684
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.001105
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.055639
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_vertical",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.074084,
+       0.112891,
+       0.0,
+       0.395625
+      ],
+      [
+       0.0,
+       -0.0,
+       1.08,
+       -0.026435
+      ],
+      [
+       0.112891,
+       -1.074084,
+       -0.0,
+       0.09649
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.074084,
+       0.112891,
+       0.0,
+       0.395625
+      ],
+      [
+       0.0,
+       -0.0,
+       1.08,
+       -0.026435
+      ],
+      [
+       0.112891,
+       -1.074084,
+       -0.0,
+       0.09649
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_drum": {
+     "atomic": "mod_mag_drum",
+     "hides": "def_mag",
+     "id": 22,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": null,
+     "id": 40,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.135447
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.001105
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.133541
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.504504
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.001105
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.114449
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "grip": "mount_grip",
+    "rail": "mount_rail",
+    "sight": "mount_sight"
+   },
+   "root": "mp5lng",
+   "sockets": {
+    "grip": {
+     "kit": [
+      0.37168,
+      0.00111,
+      0.05564
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.35,
+     "y": 0.0,
+     "z": -0.0413
+    },
+    "muzzle": {
+     "kit": [
+      0.5045,
+      0.00111,
+      0.11445
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.478,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.39562,
+      -0.02643,
+      0.09649
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.376,
+     "y": -0.0255,
+     "z": -0.006
+    },
+    "sight": {
+     "kit": [
+      0.13545,
+      0.00111,
+      0.13354
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.14,
+     "y": 0.0,
+     "z": 0.0533
+    }
+   },
+   "texture": "w2_mp5",
+   "tris": {
+    "body": 4472,
+    "def_mag": 616,
+    "def_muzzle": 184,
+    "def_stock": 436,
+    "mod_comp": 320,
+    "mod_flash_hider": 284,
+    "mod_grip_angled": 176,
+    "mod_grip_vertical": 468,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_drum": 580,
+    "mod_mag_ext": 696,
+    "mod_mag_quick": 720,
+    "mod_sight_reflex": 600,
+    "mod_stock_tactical": 684,
+    "mod_suppressor": 664,
+    "mount_grip": 608,
+    "mount_rail": 68,
+    "mount_sight": 936
+   }
+  },
+  "pistol_9mm": {
+   "base": [],
+   "cls": "pistol",
+   "defs": {
+    "mag": "def_mag",
+    "sight": "def_sight"
+   },
+   "fit": {
+    "dx": 0.002692,
+    "dy": 0.029048,
+    "dz": 0.072303,
+    "k": 1.21,
+    "matrix": [
+     [
+      1.187769,
+      0.0,
+      -0.230879,
+      0.002692
+     ],
+     [
+      0.0,
+      1.21,
+      0.0,
+      0.029048
+     ],
+     [
+      0.230879,
+      0.0,
+      1.187769,
+      0.072303
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -11.0
+   },
+   "gunflash": [
+    0.33962,
+    0.03471,
+    0.13806
+   ],
+   "hi": "colt45_hi",
+   "kit": "colt45_kit",
+   "kit_key": 4292257125,
+   "model": "colt45",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": null,
+     "id": 1,
+     "matrix": [
+      [
+       0.910623,
+       0.0,
+       -0.177007,
+       0.244403
+      ],
+      [
+       0.0,
+       0.927667,
+       0.0,
+       0.029048
+      ],
+      [
+       0.177007,
+       0.0,
+       0.910623,
+       0.119287
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": "mount_muzzle",
+     "socket": "muzzle"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       0.878949,
+       0.0,
+       -0.17085,
+       0.203502
+      ],
+      [
+       0.0,
+       0.8954,
+       0.0,
+       0.029048
+      ],
+      [
+       0.17085,
+       0.0,
+       0.878949,
+       0.072878
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": null,
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       0.878949,
+       0.0,
+       -0.17085,
+       0.203502
+      ],
+      [
+       0.0,
+       0.8954,
+       0.0,
+       0.029048
+      ],
+      [
+       0.17085,
+       0.0,
+       0.878949,
+       0.072878
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": null,
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": "def_sight",
+     "id": 40,
+     "matrix": [
+      [
+       0.736417,
+       0.0,
+       -0.143145,
+       0.068665
+      ],
+      [
+       0.0,
+       0.7502,
+       0.0,
+       0.029048
+      ],
+      [
+       0.143145,
+       0.0,
+       0.736417,
+       0.11656
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": null,
+     "id": 3,
+     "matrix": [
+      [
+       0.910623,
+       0.0,
+       -0.177007,
+       0.244403
+      ],
+      [
+       0.0,
+       0.927667,
+       0.0,
+       0.029048
+      ],
+      [
+       0.177007,
+       0.0,
+       0.910623,
+       0.119287
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": "mount_muzzle",
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "muzzle": "mount_muzzle",
+    "sight": "mount_sight"
+   },
+   "root": "colt45",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.2444,
+      0.02905,
+      0.11929
+     ],
+     "mode": "under",
+     "r": 0.0069,
+     "x": 0.2035,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.2035,
+      0.02905,
+      0.07288
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.163,
+     "y": 0.0,
+     "z": -0.0312
+    },
+    "sight": {
+     "kit": [
+      0.06866,
+      0.02905,
+      0.11656
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.0605,
+     "y": 0.0,
+     "z": 0.0255
+    }
+   },
+   "texture": "w2_pistol_9mm",
+   "tris": {
+    "body": 2576,
+    "def_mag": 316,
+    "def_sight": 156,
+    "mod_comp": 320,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 696,
+    "mod_mag_quick": 448,
+    "mod_sight_reflex": 600,
+    "mod_suppressor": 664,
+    "mount_muzzle": 312,
+    "mount_sight": 384
+   }
+  },
+  "pistol_compact": {
+   "base": [],
+   "cls": "pistol",
+   "defs": {
+    "mag": "def_mag",
+    "sight": "def_sight"
+   },
+   "fit": {
+    "dx": 0.005067,
+    "dy": 0.028745,
+    "dz": 0.072303,
+    "k": 1.21,
+    "matrix": [
+     [
+      1.187769,
+      0.0,
+      -0.230879,
+      0.005067
+     ],
+     [
+      0.0,
+      1.21,
+      0.0,
+      0.028745
+     ],
+     [
+      0.230879,
+      0.0,
+      1.187769,
+      0.072303
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -11.0
+   },
+   "gunflash": [
+    0.3066,
+    0.03471,
+    0.13118
+   ],
+   "hi": "pistol_compact_hi",
+   "kit": "pistol_compact_kit",
+   "kit_key": 1769224130,
+   "model": "pistol_compact",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": null,
+     "id": 1,
+     "matrix": [
+      [
+       0.890827,
+       0.0,
+       -0.173159,
+       0.211739
+      ],
+      [
+       0.0,
+       0.9075,
+       0.0,
+       0.028745
+      ],
+      [
+       0.173159,
+       0.0,
+       0.890827,
+       0.112476
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": "mount_muzzle",
+     "socket": "muzzle"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       0.878949,
+       0.0,
+       -0.17085,
+       0.194912
+      ],
+      [
+       0.0,
+       0.8954,
+       0.0,
+       0.028745
+      ],
+      [
+       0.17085,
+       0.0,
+       0.878949,
+       0.05953
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       0.878949,
+       0.0,
+       -0.17085,
+       0.194912
+      ],
+      [
+       0.0,
+       0.8954,
+       0.0,
+       0.028745
+      ],
+      [
+       0.17085,
+       0.0,
+       0.878949,
+       0.05953
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": "def_sight",
+     "id": 40,
+     "matrix": [
+      [
+       0.736417,
+       0.0,
+       -0.143145,
+       0.050346
+      ],
+      [
+       0.0,
+       0.7502,
+       0.0,
+       0.028745
+      ],
+      [
+       0.143145,
+       0.0,
+       0.736417,
+       0.112044
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": null,
+     "id": 3,
+     "matrix": [
+      [
+       0.890827,
+       0.0,
+       -0.173159,
+       0.211739
+      ],
+      [
+       0.0,
+       0.9075,
+       0.0,
+       0.028745
+      ],
+      [
+       0.173159,
+       0.0,
+       0.890827,
+       0.112476
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": "mount_muzzle",
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "muzzle": "mount_muzzle",
+    "rail": "mount_rail",
+    "sight": "mount_sight"
+   },
+   "root": "colt45",
+   "sa_model": "colt45",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.21174,
+      0.02875,
+      0.11248
+     ],
+     "mode": "under",
+     "r": 0.0062,
+     "x": 0.174,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.19491,
+      0.02875,
+      0.05953
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.152,
+     "y": 0.0,
+     "z": -0.0403
+    },
+    "sight": {
+     "kit": [
+      0.05035,
+      0.02875,
+      0.11204
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.043,
+     "y": 0.0,
+     "z": 0.0251
+    }
+   },
+   "texture": "w2_pistol_compact",
+   "tris": {
+    "body": 3136,
+    "def_mag": 316,
+    "def_sight": 132,
+    "mod_comp": 320,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 560,
+    "mod_mag_quick": 628,
+    "mod_sight_reflex": 600,
+    "mod_suppressor": 664,
+    "mount_muzzle": 312,
+    "mount_rail": 400,
+    "mount_sight": 336
+   }
+  },
+  "pistol_silenced": {
+   "base": [
+    "suppressor"
+   ],
+   "cls": "pistol",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "sight": "def_sight"
+   },
+   "fit": {
+    "dx": 0.001553,
+    "dy": 0.035655,
+    "dz": 0.072421,
+    "k": 1.1,
+    "matrix": [
+     [
+      1.083289,
+      0.0,
+      -0.191013,
+      0.001553
+     ],
+     [
+      0.0,
+      1.1,
+      0.0,
+      0.035655
+     ],
+     [
+      0.191013,
+      0.0,
+      1.083289,
+      0.072421
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -10.0
+   },
+   "gunflash": [
+    0.57216,
+    0.05868,
+    0.17427
+   ],
+   "hi": "silenced_hi",
+   "kit": "silenced_kit",
+   "kit_key": 167108330,
+   "model": "silenced",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       0.842558,
+       0.0,
+       -0.148566,
+       0.226877
+      ],
+      [
+       0.0,
+       0.855556,
+       0.0,
+       0.035655
+      ],
+      [
+       0.148566,
+       0.0,
+       0.842558,
+       0.112152
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": "mount_muzzle",
+     "socket": "muzzle"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       0.801634,
+       0.0,
+       -0.14135,
+       0.189658
+      ],
+      [
+       0.0,
+       0.814,
+       0.0,
+       0.035655
+      ],
+      [
+       0.14135,
+       0.0,
+       0.801634,
+       0.069846
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": null,
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       0.801634,
+       0.0,
+       -0.14135,
+       0.189658
+      ],
+      [
+       0.0,
+       0.814,
+       0.0,
+       0.035655
+      ],
+      [
+       0.14135,
+       0.0,
+       0.801634,
+       0.069846
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": null,
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": "def_sight",
+     "id": 40,
+     "matrix": [
+      [
+       0.671639,
+       0.0,
+       -0.118428,
+       0.060596
+      ],
+      [
+       0.0,
+       0.682,
+       0.0,
+       0.035655
+      ],
+      [
+       0.118428,
+       0.0,
+       0.671639,
+       0.111315
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       0.842558,
+       0.0,
+       -0.148566,
+       0.226877
+      ],
+      [
+       0.0,
+       0.855556,
+       0.0,
+       0.035655
+      ],
+      [
+       0.148566,
+       0.0,
+       0.842558,
+       0.112152
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": "mount_muzzle",
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "muzzle": "mount_muzzle",
+    "sight": "mount_sight"
+   },
+   "root": "silenced",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.22688,
+      0.03566,
+      0.11215
+     ],
+     "mode": "under",
+     "r": 0.007,
+     "x": 0.208,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.18966,
+      0.03566,
+      0.06985
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.168,
+     "y": 0.0,
+     "z": -0.032
+    },
+    "sight": {
+     "kit": [
+      0.0606,
+      0.03566,
+      0.11131
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.059,
+     "y": 0.0,
+     "z": 0.0255
+    }
+   },
+   "texture": "w2_pistol_silenced",
+   "tris": {
+    "body": 2656,
+    "def_mag": 316,
+    "def_muzzle": 484,
+    "def_sight": 264,
+    "mod_comp": 320,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 560,
+    "mod_mag_quick": 940,
+    "mod_sight_reflex": 600,
+    "mod_suppressor": 664,
+    "mount_muzzle": 364,
+    "mount_sight": 384
+   }
+  },
+  "revolver": {
+   "base": [],
+   "cls": "pistol",
+   "defs": {
+    "mag": "def_mag"
+   },
+   "fit": {
+    "dx": 0.064323,
+    "dy": 0.018578,
+    "dz": 0.08708,
+    "k": 1.28,
+    "matrix": [
+     [
+      1.28,
+      0.0,
+      0.0,
+      0.064323
+     ],
+     [
+      0.0,
+      1.28,
+      0.0,
+      0.018578
+     ],
+     [
+      0.0,
+      0.0,
+      1.28,
+      0.08708
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": 0.0
+   },
+   "gunflash": [
+    0.52752,
+    0.00704,
+    0.09221
+   ],
+   "hi": "revolver_hi",
+   "kit": "revolver_kit",
+   "kit_key": 4266597893,
+   "model": "revolver",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": null,
+     "id": 1,
+     "matrix": [
+      [
+       1.308444,
+       0.0,
+       0.0,
+       0.377923
+      ],
+      [
+       0.0,
+       1.308444,
+       0.0,
+       0.018578
+      ],
+      [
+       0.0,
+       0.0,
+       1.308444,
+       0.08708
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       0.9472,
+       0.0,
+       0.0,
+       0.320323
+      ],
+      [
+       0.0,
+       0.9472,
+       0.0,
+       0.018578
+      ],
+      [
+       0.0,
+       0.0,
+       0.9472,
+       0.032296
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       0.9472,
+       0.0,
+       0.0,
+       0.320323
+      ],
+      [
+       0.0,
+       0.9472,
+       0.0,
+       0.018578
+      ],
+      [
+       0.0,
+       0.0,
+       0.9472,
+       0.032296
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": null,
+     "id": 40,
+     "matrix": [
+      [
+       0.7936,
+       0.0,
+       0.0,
+       0.237123
+      ],
+      [
+       0.0,
+       0.7936,
+       0.0,
+       0.018578
+      ],
+      [
+       0.0,
+       0.0,
+       0.7936,
+       0.132264
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    }
+   },
+   "mounts": {
+    "rail": "mount_rail",
+    "sight": "mount_sight"
+   },
+   "root": "desert_eagle",
+   "sa_model": "desert_eagle",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.37792,
+      0.01858,
+      0.08708
+     ],
+     "mode": "under",
+     "r": 0.0092,
+     "x": 0.245,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.32032,
+      0.01858,
+      0.0323
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.2,
+     "y": 0.0,
+     "z": -0.0428
+    },
+    "sight": {
+     "kit": [
+      0.23712,
+      0.01858,
+      0.13226
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.135,
+     "y": 0.0,
+     "z": 0.0353
+    }
+   },
+   "texture": "w2_revolver",
+   "tris": {
+    "body": 3620,
+    "def_mag": 904,
+    "mod_comp": 320,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 1096,
+    "mod_mag_quick": 1012,
+    "mod_sight_reflex": 600,
+    "mount_rail": 400,
+    "mount_sight": 472
+   }
+  },
+  "rifle": {
+   "base": [],
+   "cls": "sniper",
+   "defs": {
+    "mag": "def_mag",
+    "sight": "def_sight",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": 0.010135,
+    "dy": 0.032013,
+    "dz": 0.075546,
+    "k": 0.96,
+    "matrix": [
+     [
+      0.948181,
+      0.0,
+      -0.150177,
+      0.010135
+     ],
+     [
+      0.0,
+      0.96,
+      0.0,
+      0.032013
+     ],
+     [
+      0.150177,
+      0.0,
+      0.948181,
+      0.075546
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -9.0
+   },
+   "gunflash": [
+    1.16028,
+    -0.09087,
+    0.25176
+   ],
+   "hi": "cuntgun_hi",
+   "kit": "cuntgun_kit",
+   "kit_key": 818235743,
+   "model": "cuntgun",
+   "mods": {
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": null,
+     "id": 2,
+     "matrix": [
+      [
+       0.895504,
+       0.0,
+       -0.141834,
+       0.744975
+      ],
+      [
+       0.0,
+       0.906667,
+       0.0,
+       0.032013
+      ],
+      [
+       0.141834,
+       0.0,
+       0.895504,
+       0.191933
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "scope_4x": {
+     "atomic": "mod_scope_4x",
+     "hides": "def_sight",
+     "id": 41,
+     "matrix": [
+      [
+       0.948181,
+       0.0,
+       -0.150177,
+       0.106317
+      ],
+      [
+       0.0,
+       0.96,
+       0.0,
+       0.032013
+      ],
+      [
+       0.150177,
+       0.0,
+       0.948181,
+       0.118772
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_4x",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "scope_8x": {
+     "atomic": "mod_scope_8x",
+     "hides": "def_sight",
+     "id": 42,
+     "matrix": [
+      [
+       0.948181,
+       0.0,
+       -0.150177,
+       0.106317
+      ],
+      [
+       0.0,
+       0.96,
+       0.0,
+       0.032013
+      ],
+      [
+       0.150177,
+       0.0,
+       0.948181,
+       0.118772
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_8x",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_cheek": {
+     "atomic": "mod_stock_cheek",
+     "hides": "def_stock",
+     "id": 31,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": null,
+     "id": 3,
+     "matrix": [
+      [
+       0.895504,
+       0.0,
+       -0.141834,
+       0.744975
+      ],
+      [
+       0.0,
+       0.906667,
+       0.0,
+       0.032013
+      ],
+      [
+       0.141834,
+       0.0,
+       0.895504,
+       0.191933
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "sight": "mount_sight"
+   },
+   "root": "cuntgun",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.74497,
+      0.03201,
+      0.19193
+     ],
+     "mode": "under",
+     "r": 0.0085,
+     "x": 0.775,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "sight": {
+     "kit": [
+      0.10632,
+      0.03201,
+      0.11877
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.106,
+     "y": 0.0,
+     "z": 0.0288
+    }
+   },
+   "texture": "w2_rifle",
+   "tris": {
+    "body": 2484,
+    "def_mag": 120,
+    "def_sight": 248,
+    "def_stock": 1220,
+    "mod_flash_hider": 284,
+    "mod_mag_ext": 456,
+    "mod_scope_4x": 708,
+    "mod_scope_8x": 1528,
+    "mod_stock_cheek": 1480,
+    "mod_suppressor": 664,
+    "mount_sight": 1000
+   }
+  },
+  "sawnoff": {
+   "base": [],
+   "cls": "shotgun",
+   "defs": {
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": 0.122325,
+    "dy": 0.022494,
+    "dz": 0.096737,
+    "k": 1.31,
+    "matrix": [
+     [
+      1.302824,
+      0.0,
+      -0.136932,
+      0.122325
+     ],
+     [
+      0.0,
+      1.31,
+      0.0,
+      0.022494
+     ],
+     [
+      0.136932,
+      0.0,
+      1.302824,
+      0.096737
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -6.0
+   },
+   "gunflash": [
+    0.76761,
+    0.03003,
+    0.16047
+   ],
+   "hi": "sawnoff_hi",
+   "kit": "sawnoff_kit",
+   "kit_key": 2928820300,
+   "model": "sawnoff",
+   "mods": {
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.302824,
+       0.136932,
+       0.0,
+       0.468876
+      ],
+      [
+       0.0,
+       -0.0,
+       1.31,
+       -0.016806
+      ],
+      [
+       0.136932,
+       -1.302824,
+       -0.0,
+       0.133161
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.302824,
+       0.136932,
+       0.0,
+       0.468876
+      ],
+      [
+       0.0,
+       -0.0,
+       1.31,
+       -0.016806
+      ],
+      [
+       0.136932,
+       -1.302824,
+       -0.0,
+       0.133161
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": null,
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": null,
+     "id": 40,
+     "matrix": [
+      [
+       1.302824,
+       0.0,
+       -0.136932,
+       0.355974
+      ],
+      [
+       0.0,
+       1.31,
+       0.0,
+       0.022494
+      ],
+      [
+       0.136932,
+       0.0,
+       1.302824,
+       0.15462
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    }
+   },
+   "mounts": {
+    "rail": "mount_rail",
+    "sight": "mount_sight"
+   },
+   "root": "sawnoff",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.59134,
+      0.02249,
+      0.14603
+     ],
+     "mode": "under",
+     "r": 0.0108,
+     "x": 0.36,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.46888,
+      -0.01681,
+      0.13316
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.266,
+     "y": -0.03,
+     "z": 0.0
+    },
+    "sight": {
+     "kit": [
+      0.35597,
+      0.02249,
+      0.15462
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.182,
+     "y": 0.0,
+     "z": 0.0253
+    }
+   },
+   "texture": "w2_sawnoff",
+   "tris": {
+    "body": 2692,
+    "def_stock": 240,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 1356,
+    "mod_sight_reflex": 600,
+    "mod_stock_tactical": 604,
+    "mount_rail": 492,
+    "mount_sight": 1104
+   }
+  },
+  "shotgun_combat": {
+   "base": [],
+   "cls": "shotgun",
+   "defs": {
+    "mag": "def_mag",
+    "sight": "def_sight",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": 0.302839,
+    "dy": 0.004956,
+    "dz": 0.15044,
+    "k": 0.92,
+    "matrix": [
+     [
+      0.911047,
+      0.0,
+      -0.128039,
+      0.302839
+     ],
+     [
+      0.0,
+      0.92,
+      0.0,
+      0.004956
+     ],
+     [
+      0.128039,
+      0.0,
+      0.911047,
+      0.15044
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -8.0
+   },
+   "gunflash": [
+    1.05624,
+    -0.04943,
+    0.29373
+   ],
+   "hi": "shotgspa_hi",
+   "kit": "shotgspa_kit",
+   "kit_key": 3867447281,
+   "model": "shotgspa",
+   "mods": {
+    "choke": {
+     "atomic": "mod_choke",
+     "hides": null,
+     "id": 4,
+     "matrix": [
+      [
+       1.093256,
+       0.0,
+       -0.153647,
+       0.931461
+      ],
+      [
+       0.0,
+       1.104,
+       0.0,
+       0.004956
+      ],
+      [
+       0.153647,
+       0.0,
+       1.093256,
+       0.238787
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_choke",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       0.911047,
+       0.128039,
+       0.0,
+       0.790958
+      ],
+      [
+       0.0,
+       -0.0,
+       0.92,
+       -0.014364
+      ],
+      [
+       0.128039,
+       -0.911047,
+       -0.0,
+       0.187453
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       0.911047,
+       0.128039,
+       0.0,
+       0.790958
+      ],
+      [
+       0.0,
+       -0.0,
+       0.92,
+       -0.014364
+      ],
+      [
+       0.128039,
+       -0.911047,
+       -0.0,
+       0.187453
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": "def_sight",
+     "id": 40,
+     "matrix": [
+      [
+       0.911047,
+       0.0,
+       -0.128039,
+       0.407773
+      ],
+      [
+       0.0,
+       0.92,
+       0.0,
+       0.004956
+      ],
+      [
+       0.128039,
+       0.0,
+       0.911047,
+       0.197053
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    }
+   },
+   "mounts": {
+    "rail": "mount_rail",
+    "sight": "mount_sight"
+   },
+   "root": "shotgspa",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.93146,
+      0.00496,
+      0.23879
+     ],
+     "mode": "under",
+     "r": 0.0108,
+     "x": 0.69,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.79096,
+      -0.01436,
+      0.18745
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.531,
+     "y": -0.021,
+     "z": -0.034
+    },
+    "sight": {
+     "kit": [
+      0.40777,
+      0.00496,
+      0.19705
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.12,
+     "y": 0.0,
+     "z": 0.0343
+    }
+   },
+   "texture": "w2_shotgun_combat",
+   "tris": {
+    "body": 4140,
+    "def_mag": 324,
+    "def_sight": 168,
+    "def_stock": 452,
+    "mod_choke": 424,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 412,
+    "mod_sight_reflex": 600,
+    "mod_stock_tactical": 428,
+    "mount_rail": 264,
+    "mount_sight": 1152
+   }
+  },
+  "shotgun_mag": {
+   "base": [],
+   "cls": "shotgun",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": 0.244312,
+    "dy": 0.016456,
+    "dz": 0.15044,
+    "k": 0.92,
+    "matrix": [
+     [
+      0.911047,
+      0.0,
+      -0.128039,
+      0.244312
+     ],
+     [
+      0.0,
+      0.92,
+      0.0,
+      0.016456
+     ],
+     [
+      0.128039,
+      0.0,
+      0.911047,
+      0.15044
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -8.0
+   },
+   "gunflash": [
+    1.02322,
+    -0.04943,
+    0.29731
+   ],
+   "hi": "shotgun_mag_hi",
+   "kit": "shotgun_mag_kit",
+   "kit_key": 3784420524,
+   "model": "shotgun_mag",
+   "mods": {
+    "choke": {
+     "atomic": "mod_choke",
+     "hides": "def_muzzle",
+     "id": 4,
+     "matrix": [
+      [
+       1.164115,
+       0.0,
+       -0.163606,
+       0.882045
+      ],
+      [
+       0.0,
+       1.175556,
+       0.0,
+       0.016456
+      ],
+      [
+       0.163606,
+       0.0,
+       1.164115,
+       0.240067
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_choke",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       0.911047,
+       0.128039,
+       0.0,
+       0.622495
+      ],
+      [
+       0.0,
+       -0.0,
+       0.92,
+       -0.010224
+      ],
+      [
+       0.128039,
+       -0.911047,
+       -0.0,
+       0.189654
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       0.911047,
+       0.128039,
+       0.0,
+       0.622495
+      ],
+      [
+       0.0,
+       -0.0,
+       0.92,
+       -0.010224
+      ],
+      [
+       0.128039,
+       -0.911047,
+       -0.0,
+       0.189654
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_drum": {
+     "atomic": "mod_mag_drum",
+     "hides": "def_mag",
+     "id": 22,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": null,
+     "id": 40,
+     "matrix": [
+      [
+       0.911047,
+       0.0,
+       -0.128039,
+       0.347453
+      ],
+      [
+       0.0,
+       0.92,
+       0.0,
+       0.016456
+      ],
+      [
+       0.128039,
+       0.0,
+       0.911047,
+       0.209808
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    }
+   },
+   "mounts": {
+    "rail": "mount_rail",
+    "sight": "mount_sight"
+   },
+   "root": "shotgspa",
+   "sa_model": "shotgspa",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.88204,
+      0.01646,
+      0.24007
+     ],
+     "mode": "under",
+     "r": 0.0115,
+     "x": 0.7,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.62249,
+      -0.01022,
+      0.18965
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.413,
+     "y": -0.029,
+     "z": -0.015
+    },
+    "sight": {
+     "kit": [
+      0.34745,
+      0.01646,
+      0.20981
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.12,
+     "y": 0.0,
+     "z": 0.0483
+    }
+   },
+   "texture": "w2_shotgun_mag",
+   "tris": {
+    "body": 3448,
+    "def_mag": 632,
+    "def_muzzle": 256,
+    "def_stock": 296,
+    "mod_choke": 424,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_drum": 1044,
+    "mod_mag_ext": 712,
+    "mod_sight_reflex": 600,
+    "mod_stock_tactical": 412,
+    "mount_rail": 220,
+    "mount_sight": 948
+   }
+  },
+  "shotgun_pump": {
+   "base": [],
+   "cls": "shotgun",
+   "defs": {
+    "mag": "def_mag",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": 0.089323,
+    "dy": 0.015154,
+    "dz": 0.103211,
+    "k": 1.13,
+    "matrix": [
+     [
+      1.119003,
+      0.0,
+      -0.157266,
+      0.089323
+     ],
+     [
+      0.0,
+      1.13,
+      0.0,
+      0.015154
+     ],
+     [
+      0.157266,
+      0.0,
+      1.119003,
+      0.103211
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -8.0
+   },
+   "gunflash": [
+    1.24539,
+    -0.09258,
+    0.27974
+   ],
+   "hi": "chromegun_hi",
+   "kit": "chromegun_kit",
+   "kit_key": 2972371807,
+   "model": "chromegun",
+   "mods": {
+    "choke": {
+     "atomic": "mod_choke",
+     "hides": null,
+     "id": 4,
+     "matrix": [
+      [
+       1.342804,
+       0.0,
+       -0.188719,
+       0.827865
+      ],
+      [
+       0.0,
+       1.356,
+       0.0,
+       0.015154
+      ],
+      [
+       0.188719,
+       0.0,
+       1.342804,
+       0.207006
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_choke",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.119003,
+       0.157266,
+       0.0,
+       0.63328
+      ],
+      [
+       0.0,
+       -0.0,
+       1.13,
+       -0.009706
+      ],
+      [
+       0.157266,
+       -1.119003,
+       -0.0,
+       0.162542
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.119003,
+       0.157266,
+       0.0,
+       0.63328
+      ],
+      [
+       0.0,
+       -0.0,
+       1.13,
+       -0.009706
+      ],
+      [
+       0.157266,
+       -1.119003,
+       -0.0,
+       0.162542
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": null,
+     "id": 40,
+     "matrix": [
+      [
+       1.119003,
+       0.0,
+       -0.157266,
+       0.207884
+      ],
+      [
+       0.0,
+       1.13,
+       0.0,
+       0.015154
+      ],
+      [
+       0.157266,
+       0.0,
+       1.119003,
+       0.152737
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    }
+   },
+   "mounts": {
+    "rail": "mount_rail",
+    "sight": "mount_sight"
+   },
+   "root": "chromegun",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.82787,
+      0.01515,
+      0.20701
+     ],
+     "mode": "under",
+     "r": 0.0108,
+     "x": 0.66,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.63328,
+      -0.00971,
+      0.16254
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.484,
+     "y": -0.022,
+     "z": -0.015
+    },
+    "sight": {
+     "kit": [
+      0.20788,
+      0.01515,
+      0.15274
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.11,
+     "y": 0.0,
+     "z": 0.0288
+    }
+   },
+   "texture": "w2_shotgun_pump",
+   "tris": {
+    "body": 2868,
+    "def_mag": 608,
+    "def_stock": 504,
+    "mod_choke": 424,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_ext": 696,
+    "mod_sight_reflex": 600,
+    "mod_stock_tactical": 1188,
+    "mount_rail": 520,
+    "mount_sight": 960
+   }
+  },
+  "smg_fast": {
+   "base": [],
+   "cls": "smg",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "sight": "def_sight",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": -0.004009,
+    "dy": 0.009475,
+    "dz": 0.060487,
+    "k": 1.08,
+    "matrix": [
+     [
+      1.074084,
+      0.0,
+      -0.112891,
+      -0.004009
+     ],
+     [
+      0.0,
+      1.08,
+      0.0,
+      0.009475
+     ],
+     [
+      0.112891,
+      0.0,
+      1.074084,
+      0.060487
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -6.0
+   },
+   "gunflash": [
+    0.56537,
+    -0.0437,
+    0.13319
+   ],
+   "hi": "smg_fast_hi",
+   "kit": "smg_fast_kit",
+   "kit_key": 2734809339,
+   "model": "smg_fast",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       1.050215,
+       0.0,
+       -0.110382,
+       0.421328
+      ],
+      [
+       0.0,
+       1.056,
+       0.0,
+       0.009475
+      ],
+      [
+       0.110382,
+       0.0,
+       1.050215,
+       0.105192
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.050215,
+       0.0,
+       -0.110382,
+       0.421328
+      ],
+      [
+       0.0,
+       1.056,
+       0.0,
+       0.009475
+      ],
+      [
+       0.110382,
+       0.0,
+       1.050215,
+       0.105192
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "grip_angled": {
+     "atomic": "mod_grip_angled",
+     "hides": null,
+     "id": 11,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.343231
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.009475
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.062994
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_angled",
+     "shows": null,
+     "socket": "grip"
+    },
+    "grip_vertical": {
+     "atomic": "mod_grip_vertical",
+     "hides": null,
+     "id": 10,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.343231
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.009475
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.062994
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_vertical",
+     "shows": null,
+     "socket": "grip"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.074084,
+       0.112891,
+       0.0,
+       0.312678
+      ],
+      [
+       0.0,
+       -0.0,
+       1.08,
+       -0.024545
+      ],
+      [
+       0.112891,
+       -1.074084,
+       -0.0,
+       0.105718
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": null,
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.074084,
+       0.112891,
+       0.0,
+       0.312678
+      ],
+      [
+       0.0,
+       -0.0,
+       1.08,
+       -0.024545
+      ],
+      [
+       0.112891,
+       -1.074084,
+       -0.0,
+       0.105718
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": null,
+     "socket": "rail"
+    },
+    "mag_drum": {
+     "atomic": "mod_mag_drum",
+     "hides": "def_mag",
+     "id": 22,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": "def_sight",
+     "id": 40,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.151312
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.009475
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.132521
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.050215,
+       0.0,
+       -0.110382,
+       0.421328
+      ],
+      [
+       0.0,
+       1.056,
+       0.0,
+       0.009475
+      ],
+      [
+       0.110382,
+       0.0,
+       1.050215,
+       0.105192
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "sight": "mount_sight"
+   },
+   "root": "mp5lng",
+   "sa_model": "mp5lng",
+   "sockets": {
+    "grip": {
+     "kit": [
+      0.34323,
+      0.00948,
+      0.06299
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.32,
+     "y": 0.0,
+     "z": -0.0313
+    },
+    "muzzle": {
+     "kit": [
+      0.42133,
+      0.00948,
+      0.10519
+     ],
+     "mode": "under",
+     "r": 0.0088,
+     "x": 0.396,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.31268,
+      -0.02454,
+      0.10572
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.296,
+     "y": -0.0315,
+     "z": 0.011
+    },
+    "sight": {
+     "kit": [
+      0.15131,
+      0.00948,
+      0.13252
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.15,
+     "y": 0.0,
+     "z": 0.0513
+    }
+   },
+   "texture": "w2_smg_fast",
+   "tris": {
+    "body": 4240,
+    "def_mag": 208,
+    "def_muzzle": 184,
+    "def_sight": 540,
+    "def_stock": 632,
+    "mod_comp": 320,
+    "mod_flash_hider": 284,
+    "mod_grip_angled": 176,
+    "mod_grip_vertical": 468,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_drum": 524,
+    "mod_mag_ext": 208,
+    "mod_mag_quick": 488,
+    "mod_sight_reflex": 600,
+    "mod_stock_tactical": 720,
+    "mod_suppressor": 664,
+    "mount_sight": 88
+   }
+  },
+  "smg_heavy": {
+   "base": [],
+   "cls": "smg",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": -0.01579,
+    "dy": 0.004885,
+    "dz": 0.060487,
+    "k": 1.08,
+    "matrix": [
+     [
+      1.074084,
+      0.0,
+      -0.112891,
+      -0.01579
+     ],
+     [
+      0.0,
+      1.08,
+      0.0,
+      0.004885
+     ],
+     [
+      0.112891,
+      0.0,
+      1.074084,
+      0.060487
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -6.0
+   },
+   "gunflash": [
+    0.60085,
+    -0.0437,
+    0.13816
+   ],
+   "hi": "smg_heavy_hi",
+   "kit": "smg_heavy_kit",
+   "kit_key": 3403154544,
+   "model": "smg_heavy",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       1.312769,
+       0.0,
+       -0.137978,
+       0.456807
+      ],
+      [
+       0.0,
+       1.32,
+       0.0,
+       0.004885
+      ],
+      [
+       0.137978,
+       0.0,
+       1.312769,
+       0.110159
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.312769,
+       0.0,
+       -0.137978,
+       0.456807
+      ],
+      [
+       0.0,
+       1.32,
+       0.0,
+       0.004885
+      ],
+      [
+       0.137978,
+       0.0,
+       1.312769,
+       0.110159
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "grip_angled": {
+     "atomic": "mod_grip_angled",
+     "hides": null,
+     "id": 11,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.354061
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.004885
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.054511
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_angled",
+     "shows": null,
+     "socket": "grip"
+    },
+    "grip_vertical": {
+     "atomic": "mod_grip_vertical",
+     "hides": null,
+     "id": 10,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.354061
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.004885
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.054511
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_vertical",
+     "shows": null,
+     "socket": "grip"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.074084,
+       0.112891,
+       0.0,
+       0.382298
+      ],
+      [
+       0.0,
+       -0.0,
+       1.08,
+       -0.030755
+      ],
+      [
+       0.112891,
+       -1.074084,
+       -0.0,
+       0.095812
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": null,
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.074084,
+       0.112891,
+       0.0,
+       0.382298
+      ],
+      [
+       0.0,
+       -0.0,
+       1.08,
+       -0.030755
+      ],
+      [
+       0.112891,
+       -1.074084,
+       -0.0,
+       0.095812
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": null,
+     "socket": "rail"
+    },
+    "mag_drum": {
+     "atomic": "mod_mag_drum",
+     "hides": "def_mag",
+     "id": 22,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": null,
+     "id": 40,
+     "matrix": [
+      [
+       1.074084,
+       0.0,
+       -0.112891,
+       0.140208
+      ],
+      [
+       0.0,
+       1.08,
+       0.0,
+       0.004885
+      ],
+      [
+       0.112891,
+       0.0,
+       1.074084,
+       0.126077
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": null,
+     "socket": "sight"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": "def_stock",
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.312769,
+       0.0,
+       -0.137978,
+       0.456807
+      ],
+      [
+       0.0,
+       1.32,
+       0.0,
+       0.004885
+      ],
+      [
+       0.137978,
+       0.0,
+       1.312769,
+       0.110159
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {},
+   "root": "mp5lng",
+   "sa_model": "mp5lng",
+   "sockets": {
+    "grip": {
+     "kit": [
+      0.35406,
+      0.00489,
+      0.05451
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.34,
+     "y": 0.0,
+     "z": -0.0413
+    },
+    "muzzle": {
+     "kit": [
+      0.45681,
+      0.00489,
+      0.11016
+     ],
+     "mode": "under",
+     "r": 0.011,
+     "x": 0.44,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.3823,
+      -0.03075,
+      0.09581
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.37,
+     "y": -0.033,
+     "z": -0.006
+    },
+    "sight": {
+     "kit": [
+      0.14021,
+      0.00489,
+      0.12608
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.15,
+     "y": 0.0,
+     "z": 0.0453
+    }
+   },
+   "texture": "w2_smg_heavy",
+   "tris": {
+    "body": 4924,
+    "def_mag": 208,
+    "def_muzzle": 184,
+    "def_stock": 668,
+    "mod_comp": 320,
+    "mod_flash_hider": 284,
+    "mod_grip_angled": 176,
+    "mod_grip_vertical": 468,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_drum": 524,
+    "mod_mag_ext": 208,
+    "mod_mag_quick": 512,
+    "mod_sight_reflex": 600,
+    "mod_stock_tactical": 720,
+    "mod_suppressor": 664
+   }
+  },
+  "sniper": {
+   "base": [],
+   "cls": "sniper",
+   "defs": {
+    "mag": "def_mag",
+    "sight": "def_sight",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": -0.058169,
+    "dy": 0.028196,
+    "dz": 0.078328,
+    "k": 0.96,
+    "matrix": [
+     [
+      0.954741,
+      0.0,
+      -0.100347,
+      -0.058169
+     ],
+     [
+      0.0,
+      0.96,
+      0.0,
+      0.028196
+     ],
+     [
+      0.100347,
+      0.0,
+      0.954741,
+      0.078328
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -6.0
+   },
+   "gunflash": [
+    0.96895,
+    -0.06158,
+    0.18634
+   ],
+   "hi": "sniper_hi",
+   "kit": "sniper_kit",
+   "kit_key": 3982800599,
+   "model": "sniper",
+   "mods": {
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": null,
+     "id": 2,
+     "matrix": [
+      [
+       1.188122,
+       0.0,
+       -0.124877,
+       0.734266
+      ],
+      [
+       0.0,
+       1.194667,
+       0.0,
+       0.028196
+      ],
+      [
+       0.124877,
+       0.0,
+       1.188122,
+       0.161617
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "scope_4x": {
+     "atomic": "mod_scope_4x",
+     "hides": "def_sight",
+     "id": 41,
+     "matrix": [
+      [
+       0.954741,
+       0.0,
+       -0.100347,
+       0.043963
+      ],
+      [
+       0.0,
+       0.96,
+       0.0,
+       0.028196
+      ],
+      [
+       0.100347,
+       0.0,
+       0.954741,
+       0.116863
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_4x",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "scope_8x": {
+     "atomic": "mod_scope_8x",
+     "hides": "def_sight",
+     "id": 42,
+     "matrix": [
+      [
+       0.954741,
+       0.0,
+       -0.100347,
+       0.043963
+      ],
+      [
+       0.0,
+       0.96,
+       0.0,
+       0.028196
+      ],
+      [
+       0.100347,
+       0.0,
+       0.954741,
+       0.116863
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_8x",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_cheek": {
+     "atomic": "mod_stock_cheek",
+     "hides": "def_stock",
+     "id": 31,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": null,
+     "id": 3,
+     "matrix": [
+      [
+       1.188122,
+       0.0,
+       -0.124877,
+       0.734266
+      ],
+      [
+       0.0,
+       1.194667,
+       0.0,
+       0.028196
+      ],
+      [
+       0.124877,
+       0.0,
+       1.188122,
+       0.161617
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "sight": "mount_sight"
+   },
+   "root": "SNIPER",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.73427,
+      0.0282,
+      0.16162
+     ],
+     "mode": "under",
+     "r": 0.0112,
+     "x": 0.83,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "sight": {
+     "kit": [
+      0.04396,
+      0.0282,
+      0.11686
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.11,
+     "y": 0.0,
+     "z": 0.0288
+    }
+   },
+   "texture": "w2_sniper",
+   "tris": {
+    "body": 2636,
+    "def_mag": 120,
+    "def_sight": 1392,
+    "def_stock": 1324,
+    "mod_flash_hider": 284,
+    "mod_mag_ext": 456,
+    "mod_scope_4x": 708,
+    "mod_scope_8x": 1528,
+    "mod_stock_cheek": 1592,
+    "mod_suppressor": 664,
+    "mount_sight": 1000
+   }
+  },
+  "sniper_heavy": {
+   "base": [],
+   "cls": "sniper",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle",
+    "sight": "def_sight",
+    "stock": "def_stock"
+   },
+   "fit": {
+    "dx": -0.01472,
+    "dy": 0.025076,
+    "dz": 0.078328,
+    "k": 0.96,
+    "matrix": [
+     [
+      0.954741,
+      0.0,
+      -0.100347,
+      -0.01472
+     ],
+     [
+      0.0,
+      0.96,
+      0.0,
+      0.025076
+     ],
+     [
+      0.100347,
+      0.0,
+      0.954741,
+      0.078328
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -6.0
+   },
+   "gunflash": [
+    1.26063,
+    -0.06158,
+    0.21243
+   ],
+   "hi": "sniper_heavy_hi",
+   "kit": "sniper_heavy_kit",
+   "kit_key": 3310812004,
+   "model": "sniper_heavy",
+   "mods": {
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.272988,
+       0.0,
+       -0.133797,
+       0.903741
+      ],
+      [
+       0.0,
+       1.28,
+       0.0,
+       0.025076
+      ],
+      [
+       0.133797,
+       0.0,
+       1.272988,
+       0.174863
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "scope_4x": {
+     "atomic": "mod_scope_4x",
+     "hides": "def_sight",
+     "id": 41,
+     "matrix": [
+      [
+       0.954741,
+       0.0,
+       -0.100347,
+       0.192185
+      ],
+      [
+       0.0,
+       0.96,
+       0.0,
+       0.025076
+      ],
+      [
+       0.100347,
+       0.0,
+       0.954741,
+       0.148629
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_4x",
+     "shows": null,
+     "socket": "sight"
+    },
+    "scope_8x": {
+     "atomic": "mod_scope_8x",
+     "hides": "def_sight",
+     "id": 42,
+     "matrix": [
+      [
+       0.954741,
+       0.0,
+       -0.100347,
+       0.192185
+      ],
+      [
+       0.0,
+       0.96,
+       0.0,
+       0.025076
+      ],
+      [
+       0.100347,
+       0.0,
+       0.954741,
+       0.148629
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_scope_8x",
+     "shows": null,
+     "socket": "sight"
+    },
+    "stock_cheek": {
+     "atomic": "mod_stock_cheek",
+     "hides": "def_stock",
+     "id": 31,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.272988,
+       0.0,
+       -0.133797,
+       0.903741
+      ],
+      [
+       0.0,
+       1.28,
+       0.0,
+       0.025076
+      ],
+      [
+       0.133797,
+       0.0,
+       1.272988,
+       0.174863
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {},
+   "root": "SNIPER",
+   "sa_model": "sniper",
+   "sockets": {
+    "muzzle": {
+     "kit": [
+      0.90374,
+      0.02508,
+      0.17486
+     ],
+     "mode": "under",
+     "r": 0.012,
+     "x": 0.962,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "sight": {
+     "kit": [
+      0.19218,
+      0.02508,
+      0.14863
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.222,
+     "y": 0.0,
+     "z": 0.0503
+    }
+   },
+   "texture": "w2_sniper_heavy",
+   "tris": {
+    "body": 3608,
+    "def_mag": 368,
+    "def_muzzle": 300,
+    "def_sight": 1112,
+    "def_stock": 596,
+    "mod_flash_hider": 284,
+    "mod_mag_ext": 440,
+    "mod_scope_4x": 708,
+    "mod_scope_8x": 1528,
+    "mod_stock_cheek": 756,
+    "mod_suppressor": 664
+   }
+  },
+  "tec9": {
+   "base": [],
+   "cls": "smg",
+   "defs": {
+    "mag": "def_mag",
+    "muzzle": "def_muzzle"
+   },
+   "fit": {
+    "dx": 0.008914,
+    "dy": 0.024992,
+    "dz": 0.079118,
+    "k": 1.44,
+    "matrix": [
+     [
+      1.43452,
+      0.0,
+      -0.125504,
+      0.008914
+     ],
+     [
+      0.0,
+      1.44,
+      0.0,
+      0.024992
+     ],
+     [
+      0.125504,
+      0.0,
+      1.43452,
+      0.079118
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "pitch_deg": -5.0
+   },
+   "gunflash": [
+    0.69407,
+    -0.00132,
+    0.14171
+   ],
+   "hi": "tec9_hi",
+   "kit": "tec9_kit",
+   "kit_key": 2974225771,
+   "model": "tec9",
+   "mods": {
+    "comp": {
+     "atomic": "mod_comp",
+     "hides": "def_muzzle",
+     "id": 1,
+     "matrix": [
+      [
+       1.402642,
+       0.0,
+       -0.122715,
+       0.442139
+      ],
+      [
+       0.0,
+       1.408,
+       0.0,
+       0.024992
+      ],
+      [
+       0.122715,
+       0.0,
+       1.402642,
+       0.11702
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_comp",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "flash_hider": {
+     "atomic": "mod_flash_hider",
+     "hides": "def_muzzle",
+     "id": 2,
+     "matrix": [
+      [
+       1.402642,
+       0.0,
+       -0.122715,
+       0.442139
+      ],
+      [
+       0.0,
+       1.408,
+       0.0,
+       0.024992
+      ],
+      [
+       0.122715,
+       0.0,
+       1.402642,
+       0.11702
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_flash_hider",
+     "shows": null,
+     "socket": "muzzle"
+    },
+    "grip_angled": {
+     "atomic": "mod_grip_angled",
+     "hides": null,
+     "id": 11,
+     "matrix": [
+      [
+       1.43452,
+       0.0,
+       -0.125504,
+       0.356876
+      ],
+      [
+       0.0,
+       1.44,
+       0.0,
+       0.024992
+      ],
+      [
+       0.125504,
+       0.0,
+       1.43452,
+       0.067208
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_angled",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "grip_vertical": {
+     "atomic": "mod_grip_vertical",
+     "hides": null,
+     "id": 10,
+     "matrix": [
+      [
+       1.43452,
+       0.0,
+       -0.125504,
+       0.356876
+      ],
+      [
+       0.0,
+       1.44,
+       0.0,
+       0.024992
+      ],
+      [
+       0.125504,
+       0.0,
+       1.43452,
+       0.067208
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_grip_vertical",
+     "shows": "mount_grip",
+     "socket": "grip"
+    },
+    "laser": {
+     "atomic": "mod_laser",
+     "hides": null,
+     "id": 50,
+     "matrix": [
+      [
+       1.43452,
+       0.125504,
+       0.0,
+       0.395804
+      ],
+      [
+       0.0,
+       -0.0,
+       1.44,
+       -0.005968
+      ],
+      [
+       0.125504,
+       -1.43452,
+       -0.0,
+       0.101403
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_laser",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "light": {
+     "atomic": "mod_light",
+     "hides": null,
+     "id": 51,
+     "matrix": [
+      [
+       1.43452,
+       0.125504,
+       0.0,
+       0.395804
+      ],
+      [
+       0.0,
+       -0.0,
+       1.44,
+       -0.005968
+      ],
+      [
+       0.125504,
+       -1.43452,
+       -0.0,
+       0.101403
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_light",
+     "shows": "mount_rail",
+     "socket": "rail"
+    },
+    "mag_drum": {
+     "atomic": "mod_mag_drum",
+     "hides": "def_mag",
+     "id": 22,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_ext": {
+     "atomic": "mod_mag_ext",
+     "hides": "def_mag",
+     "id": 20,
+     "shows": null,
+     "socket": "mag"
+    },
+    "mag_quick": {
+     "atomic": "mod_mag_quick",
+     "hides": "def_mag",
+     "id": 21,
+     "shows": null,
+     "socket": "mag"
+    },
+    "sight_reflex": {
+     "atomic": "mod_sight_reflex",
+     "hides": null,
+     "id": 40,
+     "matrix": [
+      [
+       1.43452,
+       0.0,
+       -0.125504,
+       0.145568
+      ],
+      [
+       0.0,
+       1.44,
+       0.0,
+       0.024992
+      ],
+      [
+       0.125504,
+       0.0,
+       1.43452,
+       0.136318
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_sight_reflex",
+     "shows": "mount_sight",
+     "socket": "sight"
+    },
+    "stock_tactical": {
+     "atomic": "mod_stock_tactical",
+     "hides": null,
+     "id": 30,
+     "shows": null,
+     "socket": "stock"
+    },
+    "suppressor": {
+     "atomic": "mod_suppressor",
+     "hides": "def_muzzle",
+     "id": 3,
+     "matrix": [
+      [
+       1.402642,
+       0.0,
+       -0.122715,
+       0.442139
+      ],
+      [
+       0.0,
+       1.408,
+       0.0,
+       0.024992
+      ],
+      [
+       0.122715,
+       0.0,
+       1.402642,
+       0.11702
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "model": "w2m_suppressor",
+     "shows": null,
+     "socket": "muzzle"
+    }
+   },
+   "mounts": {
+    "grip": "mount_grip",
+    "rail": "mount_rail",
+    "sight": "mount_sight"
+   },
+   "root": "tec9",
+   "sockets": {
+    "grip": {
+     "kit": [
+      0.35688,
+      0.02499,
+      0.06721
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.24,
+     "y": 0.0,
+     "z": -0.0293
+    },
+    "muzzle": {
+     "kit": [
+      0.44214,
+      0.02499,
+      0.11702
+     ],
+     "mode": "under",
+     "r": 0.0088,
+     "x": 0.302,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "rail": {
+     "kit": [
+      0.3958,
+      -0.00597,
+      0.1014
+     ],
+     "mode": "side",
+     "r": 0.009,
+     "x": 0.269,
+     "y": -0.0215,
+     "z": -0.008
+    },
+    "sight": {
+     "kit": [
+      0.14557,
+      0.02499,
+      0.13632
+     ],
+     "mode": "under",
+     "r": 0.009,
+     "x": 0.098,
+     "y": 0.0,
+     "z": 0.0313
+    }
+   },
+   "texture": "w2_tec9",
+   "tris": {
+    "body": 3612,
+    "def_mag": 268,
+    "def_muzzle": 228,
+    "mod_comp": 320,
+    "mod_flash_hider": 284,
+    "mod_grip_angled": 176,
+    "mod_grip_vertical": 468,
+    "mod_laser": 560,
+    "mod_light": 688,
+    "mod_mag_drum": 524,
+    "mod_mag_ext": 184,
+    "mod_mag_quick": 464,
+    "mod_sight_reflex": 600,
+    "mod_stock_tactical": 660,
+    "mod_suppressor": 664,
+    "mount_grip": 436,
+    "mount_rail": 128,
+    "mount_sight": 760
+   }
+  }
+ },
+ "mod_ids": {
+  "choke": 4,
+  "comp": 1,
+  "flash_hider": 2,
+  "grip_angled": 11,
+  "grip_vertical": 10,
+  "laser": 50,
+  "light": 51,
+  "mag_drum": 22,
+  "mag_ext": 20,
+  "mag_quick": 21,
+  "scope_4x": 41,
+  "scope_8x": 42,
+  "sight_reflex": 40,
+  "stock_cheek": 31,
+  "stock_tactical": 30,
+  "suppressor": 3
+ },
+ "modules": {
+  "choke": {
+   "key": 114860482,
+   "model": "w2m_choke",
+   "source": "modules.py",
+   "texture": "w2_modules",
+   "tris": 424
+  },
+  "comp": {
+   "key": 2566491519,
+   "model": "w2m_comp",
+   "source": "modules.py",
+   "texture": "w2_modules",
+   "tris": 320
+  },
+  "flash_hider": {
+   "key": 1190138122,
+   "model": "w2m_flash_hider",
+   "source": "modules.py",
+   "texture": "w2_modules",
+   "tris": 284
+  },
+  "grip_angled": {
+   "key": 2506148176,
+   "model": "w2m_grip_angled",
+   "source": "modules.py",
+   "texture": "w2_modules",
+   "tris": 176
+  },
+  "grip_vertical": {
+   "key": 3634135629,
+   "model": "w2m_grip_vertical",
+   "source": "modules.py",
+   "texture": "w2_modules",
+   "tris": 468
+  },
+  "laser": {
+   "key": 1817460306,
+   "model": "w2m_laser",
+   "source": "modules.py",
+   "texture": "w2_modules",
+   "tris": 560
+  },
+  "light": {
+   "key": 1724172389,
+   "model": "w2m_light",
+   "source": "modules.py",
+   "texture": "w2_modules",
+   "tris": 688
+  },
+  "mag_drum": {
+   "key": 740396219,
+   "model": "w2m_mag_drum",
+   "origin_in_gun": [
+    0.244,
+    -0.0,
+    -0.038
+   ],
+   "source": "guns/mp5.py (mag_drum)",
+   "texture": "w2_mp5",
+   "tris": 580
+  },
+  "mag_ext": {
+   "key": 3692428981,
+   "model": "w2m_mag_ext",
+   "origin_in_gun": [
+    0.2552,
+    -0.0,
+    -0.036
+   ],
+   "source": "guns/ak47.py (mag_ext)",
+   "texture": "w2_ak47",
+   "tris": 484
+  },
+  "mag_quick": {
+   "key": 1610495759,
+   "model": "w2m_mag_quick",
+   "origin_in_gun": [
+    0.23757,
+    -0.0,
+    -0.036
+   ],
+   "source": "guns/ak47.py (mag_quick)",
+   "texture": "w2_ak47",
+   "tris": 720
+  },
+  "scope_4x": {
+   "key": 742385193,
+   "model": "w2m_scope_4x",
+   "source": "modules.py",
+   "texture": "w2_modules",
+   "tris": 708
+  },
+  "scope_8x": {
+   "key": 3361182106,
+   "model": "w2m_scope_8x",
+   "source": "modules.py",
+   "texture": "w2_modules",
+   "tris": 1528
+  },
+  "sight_reflex": {
+   "key": 852347419,
+   "model": "w2m_sight_reflex",
+   "source": "modules.py",
+   "texture": "w2_modules",
+   "tris": 600
+  },
+  "stock_cheek": {
+   "key": 1097869186,
+   "model": "w2m_stock_cheek",
+   "origin_in_gun": [
+    0.6203,
+    0.0,
+    -0.0665
+   ],
+   "source": "guns/sniper.py (stock_cheek)",
+   "texture": "w2_sniper",
+   "tris": 1592
+  },
+  "stock_tactical": {
+   "key": 3940852814,
+   "model": "w2m_stock_tactical",
+   "origin_in_gun": [
+    -0.0,
+    -0.0,
+    -0.0485
+   ],
+   "source": "guns/ak47.py (stock_tactical)",
+   "texture": "w2_ak47",
+   "tris": 412
+  },
+  "suppressor": {
+   "key": 3390616435,
+   "model": "w2m_suppressor",
+   "source": "modules.py",
+   "texture": "w2_modules",
+   "tris": 664
+  }
+ },
+ "rarity_textures": {
+  "common": "w2_modules",
+  "elite": "w2_modules_elite",
+  "rare": "w2_modules_rare"
+ },
+ "rule": "draw body + def_<socket> for empty sockets; for each installed mod (one per socket): mod_<id> visible, def_<socket> hidden, mount_<socket> visible; with no module on a socket the gun's 'base' mods count as installed"
+}

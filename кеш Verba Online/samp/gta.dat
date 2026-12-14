@@ -1,0 +1,83 @@
+#
+# Load IDEs first, then the models and after that the IPLs
+#
+
+IMG DATA\SCRIPT\SCRIPT.IMG
+
+#
+# Object types
+#
+#IDE DATA\MAPS\generic\vegepart.IDE
+IDE DATA\MAPS\generic\barriers.IDE
+IDE DATA\MAPS\generic\dynamic.IDE
+IDE DATA\MAPS\generic\dynamic2.IDE
+IDE DATA\MAPS\generic\multiobj.IDE
+IDE DATA\MAPS\generic\procobj.IDE
+IDE DATA\MAPS\leveldes\levelxre.IDE
+
+IDE DATA\MAPS\verbamobile\SAMP.IDE
+IDE DATA\MAPS\verbamobile\accessories.IDE
+IDE DATA\MAPS\verbalb\lb_ints.IDE
+
+IDE DATA\MAPS\verbamobile2\verbalb\lb_land.IDE
+IDE DATA\MAPS\verbamobile2\verbalb\lb_builds.IDE
+IDE DATA\MAPS\verbamobile2\verbapb\PB_kyiv_Lands.IDE
+IDE DATA\MAPS\verbamobile2\verbapb\PB_kyiv_Builds.IDE
+IDE DATA\MAPS\verbamobile2\props\nature.IDE
+IDE DATA\MAPS\verbamobile2\props\props.IDE
+IDE DATA\MAPS\verbamobile2\country\country_builds.IDE
+IDE DATA\MAPS\verbamobile2\country\country_lands.IDE
+IDE DATA\MAPS\verbamobile2\halloween\halloween.IDE
+IDE DATA\MAPS\verbamobile2\odesa\odesa.IDE
+IDE DATA\MAPS\verbamobile2\port\port_cont.IDE
+IDE DATA\MAPS\verbamobile2\port\port_ship.IDE
+
+# vehicle upgrade models
+IDE DATA\MAPS\veh_mods\veh_mods.IDE
+
+# txd parents
+IDE DATA\TXDCUT.IDE
+
+# have to load map.zon before any of the IPLs
+IPL DATA\MAP.ZON
+# IPL DATA\NAVIG.ZON
+IPL DATA\INFO.ZON
+
+#
+# Scene information
+#
+IPL DATA\MAPS\verbamobile2\verbalb\lb_island.IPL
+IPL DATA\MAPS\verbamobile2\verbalb\lb_kyivWS.IPL
+IPL DATA\MAPS\verbamobile2\verbalb\lb_kyivES.IPL
+IPL DATA\MAPS\verbamobile2\verbalb\lb_kyivWE.IPL
+IPL DATA\MAPS\verbamobile2\verbalb\lb_kyivE.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_WN1.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_WN2.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_WN3.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_NE1.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_NE2.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_NE3.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_ES1.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_ES2.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_ES3.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_ES4.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_WS1.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_WS2.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_WS3.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_WS4.IPL
+IPL DATA\MAPS\verbamobile2\verbapb\PB_kyiv_WS5.IPL
+IPL DATA\MAPS\verbamobile2\country\country_NW.IPL
+IPL DATA\MAPS\verbamobile2\country\country_W.IPL
+IPL DATA\MAPS\verbamobile2\country\country_WS.IPL
+IPL DATA\MAPS\verbamobile2\country\country_NE.IPL
+IPL DATA\MAPS\verbamobile2\country\country_E1.IPL
+IPL DATA\MAPS\verbamobile2\country\country_E2.IPL
+IPL DATA\MAPS\verbamobile2\country\country_C.IPL
+IPL DATA\MAPS\verbamobile2\odesa\od_country.IPL
+IPL DATA\MAPS\verbamobile2\odesa\od_ES.IPL
+IPL DATA\MAPS\verbamobile2\odesa\od_NE.IPL
+IPL DATA\MAPS\verbamobile2\odesa\od_WN.IPL
+IPL DATA\MAPS\verbamobile2\odesa\od_WS.IPL
+IPL DATA\MAPS\verbamobile2\verba_occl.IPL
+
+IPL DATA\MAPS\verbalb\lb_ints.IPL

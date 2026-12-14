@@ -1,0 +1,378 @@
+objs
+9500, a_watchb, accs, 50, 0
+9501, a_watchp, accs, 50, 0
+9502, backpack5, accs, 50, 0
+9503, ddevil, accs, 50, 0
+9504, ddevil2, accs, 50, 0
+9505, ddevil3, accs, 50, 0
+9506, E_Aks_Akul, accs, 50, 0
+9507, E_Aks_BatterKrl, accs, 50, 0
+9508, E_Aks_CaseDr2, accs, 50, 0
+9509, E_Aks_CatEars, accs, 50, 0
+9510, E_Aks_ConeHat1, accs, 50, 0
+9511, E_Aks_ConeHat2, accs, 50, 0
+9512, E_Aks_ConeHat3, accs, 50, 0
+9513, E_Aks_Crocodil, accs, 50, 0
+9514, E_Aks_DemWings, accs, 50, 0
+9515, E_Aks_DemWingsL, accs, 50, 0
+9516, E_Aks_DemWingsR, accs, 50, 0
+9517, E_Aks_Diadema, accs, 50, 0
+9518, E_Aks_DollarOcul, accs, 50, 0
+9519, E_Aks_Edinorog, accs, 50, 0
+9520, E_Aks_EyesGlass, accs, 50, 0
+9521, E_Aks_FireGlass2, accs, 50, 0
+9522, E_Aks_Flamingo, accs, 50, 0
+9523, E_Aks_Gamepod, accs, 50, 0
+9524, E_Aks_GlassHeart, accs, 50, 0
+9525, E_Aks_GlassStar, accs, 50, 0
+9526, E_Aks_JatBackP, accs, 50, 0
+9527, E_Aks_Katana1, accs, 50, 0
+9528, E_Aks_Katana2, accs, 50, 0
+9529, E_Aks_KlenBag, accs, 50, 0
+9530, E_Aks_Kosa2, accs, 50, 0
+9531, E_Aks_MaskJason, accs, 50, 0
+9532, E_Aks_NeonGlass5, accs, 50, 0
+9533, E_Aks_NeonGlass6, accs, 50, 0
+9534, E_Aks_SamuraiMask, accs, 50, 0
+9535, E_Aks_SamurHelm, accs, 50, 0
+9536, E_Aks_Shar1, accs, 50, 0
+9537, E_Aks_Shar4, accs, 50, 0
+9539, gsumka1, accs, 50, 0
+9540, gsumka4, accs, 50, 0
+9541, guccibackp1, accs, 50, 0
+9542, kepka5gucci, accs, 50, 0
+9543, o4ko3, accs, 50, 0
+9544, sumka1, accs, 50, 0
+9545, sumkagucci1, accs, 50, 0
+9546, zomb2, accs, 50, 0
+9547, zskull2, accs, 50, 0
+9548, zskull3, accs, 50, 0
+#
+9549, E_acc_PresentIns, accs2, 50, 4
+9550, E_Aks_ArbHelmet, accs2, 50, 4
+9551, E_Aks_BpWerefolf, accs2, 50, 4
+9552, E_Aks_ButterGlass, accs2, 50, 4
+9553, E_Aks_CaseDr3, accs2, 50, 4
+9554, E_Aks_DMask2, accs2, 50, 4
+9555, E_Aks_EyesBp, accs2, 50, 4
+9556, E_Aks_FrontManMask, accs2, 50, 4
+9557, E_Aks_GoldMan, accs2, 50, 4
+9558, E_Aks_GolubKR, accs2, 50, 4
+9559, E_Aks_GuitarS1, accs2, 50, 4
+9560, E_Aks_GuitarS2, accs2, 50, 4
+9561, E_Aks_GuyFawMask, accs2, 50, 4
+9562, E_Aks_HeartBP, accs2, 50, 4
+9563, E_Aks_HGucci1, accs2, 50, 4
+9564, E_Aks_HNike3, accs2, 50, 4
+9565, E_Aks_HNike5, accs2, 50, 4
+9566, E_Aks_MaskB, accs2, 50, 4
+9567, E_Aks_MaskF, accs2, 50, 4
+9568, E_Aks_Morgenstern, accs2, 50, 4
+9569, E_Aks_NeonGlass2, accs2, 50, 4
+9570, E_Aks_OculMine, accs2, 50, 4
+9571, E_Aks_OrangeSpace, accs2, 50, 4
+9572, E_Aks_PanamaSum2, accs2, 50, 4
+9573, E_Aks_Parrot2, accs2, 50, 4
+9574, E_Aks_RacerBag, accs2, 50, 4
+9575, E_Aks_SerfLaguna, accs2, 50, 4
+9576, E_Aks_SerfSiyan, accs2, 50, 4
+9577, E_Aks_Skate3, accs2, 50, 4
+9578, E_Aks_Sombrero, accs2, 50, 4
+9579, E_Aks_SqMaskQ, accs2, 50, 4
+9580, E_Aks_SqMaskT, accs2, 50, 4
+9581, E_Aks_SuitCaseS3, accs2, 50, 4
+9582, E_Aks_SummerBP, accs2, 50, 4
+9583, E_Aks_SummerSerf, accs2, 50, 4
+9584, E_Aks_Sumochka1, accs2, 50, 4
+9585, E_Aks_Sumochka2, accs2, 50, 4
+9586, E_Aks_SunGlass, accs2, 50, 4
+9587, E_Aks_SunHat, accs2, 50, 4
+9588, E_Aks_Surf2, accs2, 50, 4
+9589, E_Aks_SurfDesk, accs2, 50, 4
+9590, E_Aks_WarnGlass, accs2, 50, 4
+9591, E_Aks_WingsGlass, accs2, 50, 4
+9592, SM_acc_bag_sunrise, accs2, 50, 4
+9593, SM_acc_bagpack, accs2, 50, 4
+9594, SM_acc_BaskBackP, accs2, 50, 4
+9595, SM_acc_bcpck_mchnck, accs2, 50, 4
+9596, SM_acc_chainsaw, accs2, 50, 4
+9597, SM_acc_ColorBlock, accs2, 50, 4
+9598, SM_acc_hat_hawai, accs2, 50, 4
+9599, SM_acc_InflatVest, accs2, 50, 4
+9600, SM_acc_knuckle_bag, accs2, 50, 4
+9601, SM_acc_pink_cap, accs2, 50, 4
+9602, SM_acc_pinkstyle, accs2, 50, 4
+9603, SM_acc_spdpack, accs2, 50, 4
+9604, SM_acc_street, accs2, 50, 4
+9605, SM_acc_SubWay, accs2, 50, 4
+9606, SM_acc_summer_hat, accs2, 50, 4
+9607, SM_acc_Sunray, accs2, 50, 4
+9608, SM_acc_SuperVest, accs2, 50, 4
+9609, SM_acc_TennisR, accs2, 50, 4
+9610, SM_acc_TouristBP, accs2, 50, 4
+9611, SM_acc_WaterGun, accs2, 50, 4
+9612, SM_acc_WinStick, accs2, 50, 4
+9613, SM_bp_acc_PirateHat, accs2, 50, 4
+9614, SM_se25_moneybag, accs2, 50, 4
+9615, SM_tp_acc_gamer_bp, accs2, 50, 4
+#
+9616, pickup_ammo, pickups, 50, 2097284
+9617, pickup_auction, pickups, 50, 2097284
+9618, pickup_box, pickups, 50, 2097284
+9619, pickup_doorin, pickups, 50, 2097284
+9620, pickup_doorout, pickups, 50, 2097284
+9621, pickup_energy, pickups, 50, 2097284
+9622, pickup_fuel, pickups, 50, 2097284
+9623, pickup_gamebon, pickups, 50, 2097284
+9624, pickup_gov, pickups, 50, 2097284
+9625, pickup_head, pickups, 50, 2097284
+9626, pickup_homebuy, pickups, 50, 2097284
+9627, pickup_homesell, pickups, 50, 2097284
+9628, pickup_key, pickups, 50, 2097284
+9629, pickup_market, pickups, 50, 2097284
+9630, pickup_medical, pickups, 50, 2097284
+9631, pickup_money, pickups, 50, 2097284
+9632, pickup_quest, pickups, 50, 2097284
+9633, pickup_recycle, pickups, 50, 2097284
+9634, pickup_sto, pickups, 50, 2097284
+9635, pickup_wardrobe, pickups, 50, 2097284
+9655, pickup_weddingring, pickups, 50, 2097284
+9656, ivent_bell, pickups, 50, 2097284
+9657, pickup_c_house, pickups, 50, 2097284
+9658, pickup_c_garage, pickups, 50, 2097284
+9659, pickup_c_door, pickups, 50, 2097284
+9660, pickup_c_money, pickups, 50, 2097284
+9661, pickup_c_sto, pickups, 50, 2097284
+9662, pickup_c_med, pickups, 50, 2097284
+9663, pickup_c_fuel, pickups, 50, 2097284
+9664, pickup_c_key, pickups, 50, 2097284
+9665, pickup_c_gov, pickups, 50, 2097284
+9666, pickup_c_wardrobe, pickups, 50, 2097284
+9667, pickup_c_dice, pickups, 50, 2097284
+9668, pickup_c_quest, pickups, 50, 2097284
+9669, pickup_c_bolt, pickups, 50, 2097284
+9670, pickup_c_cart, pickups, 50, 2097284
+9671, pickup_c_scooter, pickups, 50, 2097284
+9672, pickup_c_zags, pickups, 50, 2097284
+9673, pickup_c_joystick, pickups, 50, 2097284
+9674, pickup_c_weapon, pickups, 50, 2097284
+9675, pickup_c_info, pickups, 50, 2097284
+9676, pickup_c_mats, pickups, 50, 2097284
+9677, pickup_c_cuffs, pickups, 50, 2097284
+#
+9636, potuznolit, acs, 50, 0
+9637, E_Aks_HuntMask, acs, 50, 0
+9638, E_Aks_HuntPanama, acs, 50, 0
+9639, E_Aks_GuitarKR, acs, 50, 0
+9640, SM_acc_StarGlass, acs, 50, 0
+9642, E_Aks_ZontBlack, acs, 50, 0
+9643, SM_bp_acc_Katana, acs, 50, 0
+9644, E_Aks_Monkey, acs, 50, 0
+9645, SM_tp_acc_boost_gls, acs, 50, 0
+9646, E_Aks_PanamSI, acs, 50, 0
+9647, E_Aks_PanamaSum4, acs, 50, 0
+9648, E_Aks_IkeaShark, acs, 50, 0
+9649, E_Aks_Parrot1, acs, 50, 0
+#
+9650, nkl_amaskb1, acs, 50, 0
+9651, nkl_amasnf, acs, 50, 0
+9652, nkl_aoboss, acs, 50, 0
+9653, nkl_aruk1hp, acs, 50, 0
+9654, nkl_atopd, acs, 50, 0
+#
+7927, acs_ftrstvizor, acs_cinemaIVENT, 50.0, 0
+7928, acs_goldkinostat, acs_cinemaIVENT, 50.0, 0
+7929, acs_kinohlop1, acs_cinemaIVENT, 50.0, 0
+7930, acs_kinokamera1, acs_cinemaIVENT, 50.0, 0
+7931, acs_kinokatushka1, acs_cinemaIVENT, 50.0, 0
+7932, acs_maskscream, acs_cinemaIVENT, 50.0, 0
+7933, acs_megaphone, acs_cinemaIVENT, 50.0, 0
+7934, acs_microphone, acs_cinemaIVENT, 50.0, 0
+7935, acs_scrptfldr, acs_cinemaIVENT, 50.0, 0
+7936, acs_starglases, acs_cinemaIVENT, 50.0, 0
+7974, acs_minikalmar, acs_cinemaIVENT, 50.0, 0
+7973, acs_kinoyashik, acs_cinemaIVENT, 50.0, 0
+7975, acs_kinookulyari, acs_cinemaIVENT, 50.0, 0
+7972, acs_trost, acs_cinemaIVENT, 50.0, 0
+7971, acs_kinocowboy, acs_cinemaIVENT, 50.0, 0
+3500, acs_serf1, acs, 50.0, 0
+3501, acs_ring1, acs, 50.0, 0
+3502, acs_ring2, acs, 50.0, 0
+3503, m1_flamingo26, acs, 50.0, 0
+#
+3504, acs_MetalDetector1, acs, 50.0, 0
+3505, m1_domin_cross, acs, 50.0, 0
+3506, m1_glass_sport1, acs, 50.0, 0
+3507, m1_lambochain, acs, 50.0, 0
+3508, acs_helmet, acs, 50.0, 0
+#
+3509, acs01_bp01, acs, 50.0, 0
+3510, acs04_bp01, acs, 50.0, 0
+3511, guccibag2, acs, 50.0, 0
+3512, louisbag1, acs, 50.0, 0
+#
+# ID свои (блок 3500-3999), из пакета взяты только имена моделей и текстур.
+3513, kriliacel, acs, 50.0, 0
+3514, kriliacel1, acs, 50.0, 0
+3515, jbl, acs, 50.0, 0
+3516, k_ears_1, acs, 50.0, 0
+3517, k_ears_2, acs, 50.0, 0
+3518, k_ears_3, acs, 50.0, 0
+3519, matrp_tvbag, acs, 50.0, 0
+3520, SM_acc_techo, acs, 50.0, 0
+3521, SM_acc_BckSub, acs, 50.0, 0
+#
+# Половинки крыльев под процедурный взмах: клиент на 3513/3514 создаёт ПАРУ таких
+# объектов и крутит их в противофазе. В каталоге аксессуаров
+# (appearance_accessories) их НЕТ и быть не должно — это внутренние модели клиента.
+3522, kriliacel_l, acs, 50.0, 0
+3523, kriliacel_r, acs, 50.0, 0
+3524, kriliacel1_l, acs, 50.0, 0
+3525, kriliacel1_r, acs, 50.0, 0
+#
+# заказ #16 (29.08.2026): 3526-3534. ID свои (блок 3500-3999). Модели и текстуры
+#   переименованы под нашу схему acs_*: рюкзаки 1/2, шапочка выпускника, сумка,
+#   корона, рюкзак-крип, рюкзаки 8/9, рюкзак-кошка.
+3526, acs_backpack1, acs, 50.0, 0
+3527, acs_backpack2, acs, 50.0, 0
+3528, acs_gradcap, acs, 50.0, 0
+3529, acs_satchel, acs, 50.0, 0
+3530, acs_crown, acs, 50.0, 0
+3531, acs_creepbag, acs, 50.0, 0
+3532, acs_bpack8, acs, 50.0, 0
+3533, acs_bpack9, acs, 50.0, 0
+3534, acs_kitty, acs, 50.0, 0
+#
+# заказ #19 (01.09.2026): 3535-3541. ID свои (блок 3500-3999), из пакета взяты только имена
+#   моделей и текстур; чужие ID (0, 11607, 11247, 11513, 11362, 10219, 10385) не годятся.
+3535, hummerban, acs, 50.0, 0
+3536, m1_oniwolf, acs, 50.0, 0
+3537, matrp_ghost_m, acs, 50.0, 0
+3538, m1_phoenixwings, acs, 50.0, 0
+3539, m1_capglas, acs, 50.0, 0
+3540, astracase, acs, 50.0, 0
+3541, skatepurp, acs, 50.0, 0
+#
+3542, obj78_backpack, acs, 50.0, 0
+3543, kissy_missy, acs, 50.0, 0
+3544, huggy_wuggy, acs, 50.0, 0
+#
+# заказ #23 (16.09.2026): 3545. ID свой (блок 3500-3999), из пакета взяты только модель и
+#   текстура, переименованы под нашу схему acs_*. RC-дрон: носится на голове, по кнопке
+#   «use» в полёт уходит транспорт 738 rcdrone (vehicles.ide), этот аксессуар на время снимается.
+3545, acs_drone, acs, 100.0, 0
+#
+# ветка Vadim (17.09.2026, «+ Dron»): пульт и дрон. В ветке стояли 3526/3527 — они заняты
+#   заказом #16, при мерже сдвинуты на следующие свободные.
+3546, unkn_dronepult, acs, 25.0, 0
+3547, unkn_drone, acs, 250.0, 0
+#
+# заказ #24 (17.09.2026): 3548-3550, для кейсов. ID свои (блок 3500-3999), из пакета взяты
+#   только модели и текстуры, переименованы под нашу схему acs_*.
+3548, acs_upvnlo, acs, 50.0, 0
+3549, acs_robbdggy, acs, 50.0, 0
+3550, acs_rndfutur, acs, 50.0, 0
+3551, acs_taxihat, acs, 50.0, 0
+3552, acs_taxicase, acs, 50.0, 0
+3553, acs_stichf, acs, 50.0, 0
+3554, acs_bird, acs, 50.0, 0
+3555, h24acs_wing, h24acs_wing, 50, 0
+3556, harrystick, harrystick, 50, 0
+3557, luxe_mask_16, luxe_mask_16, 50, 0
+3558, survivalbp, survivalbp, 50, 0
+3559, xyli_wlyapa_potter, xyli_wlyapa_potter, 50, 0
+3560, xyli_pump1mask, xyli_pump1mask, 50, 0
+3561, xyli_pochita, xyli_pochita, 50, 0
+3562, mask_04, mask_04, 50, 0
+3563, mask_07, mask_07, 50, 0
+3564, mask_03, mask_03, 50, 0
+3565, m1_syndicatcase, m1_syndicatcase, 50, 0
+3566, halloween_shovel, halloween_shovel, 50, 0
+# 23.10.2026: заказ #29 — аксессуары 3567-3586. ID свои, из пакета взяты только модели и текстуры: наушники, крылья, рюкзаки и сумки, шляпы, очки, цепь, накидка.
+3567, acs_headph01, acs_headph01, 50, 0
+3568, acs_cupwings, acs_cupwings, 50, 0
+3569, acs_bpfuel, acs_bpfuel, 50, 0
+3570, acs_exilehat, acs_exilehat, 50, 0
+3571, acs_btrfly2, acs_btrfly2, 50, 0
+3572, acs_btrfly3, acs_btrfly3, 50, 0
+3573, acs_bwwings, acs_bwwings, 50, 0
+3574, acs_cape, acs_cape, 50, 0
+3575, acs_capchain1, acs_capchain1, 50, 0
+3576, acs_hatital, acs_hatital, 50, 0
+3577, acs_ljglasses, acs_ljglasses, 50, 0
+3578, acs_repchain, acs_repchain, 50, 0
+3579, acs_bpbrown, acs_bpbrown, 50, 0
+3580, acs_panama, acs_panama, 50, 0
+3581, acs_unicornbag, acs_unicornbag, 50, 0
+3582, acs_xbp1, acs_xbp1, 50, 0
+3583, acs_xbp2, acs_xbp2, 50, 0
+3584, acs_xbp4, acs_xbp4, 50, 0
+3585, acs_xbp5, acs_xbp5, 50, 0
+3586, acs_xtoy3, acs_xtoy3, 50, 0
+3587, acs_bwwings_l, acs_bwwings, 50, 0
+3588, acs_bwwings_r, acs_bwwings, 50, 0
+# 06.11.2026: заказ #30 — аксессуары 3589-3591: маска чумного доктора (CyberRussia), ледяные крылья (одним атомиком), топор (Rodina).
+3589, acs_voron, acs_voron, 50, 0
+3590, acs_icywings, acs_icywings, 50, 0
+3591, acs_desol, acs_desol, 50, 0
+# 06.11.2026: половинки крыльев для процедурного взмаха (пары — data/wing_pairs.dat, резка — tools/pipeline/split_wing_halves.py).
+3592, E_Aks_BatterKrlL, accs, 50, 0
+3593, E_Aks_BatterKrlR, accs, 50, 0
+3594, phoenixwings_l, acs, 50.0, 0
+3595, phoenixwings_r, acs, 50.0, 0
+3596, h24acs_wing_l, h24acs_wing, 50, 0
+3597, h24acs_wing_r, h24acs_wing, 50, 0
+3598, acs_cupwings_l, acs_cupwings, 50, 0
+3599, acs_cupwings_r, acs_cupwings, 50, 0
+3600, acs_btrfly2_l, acs_btrfly2, 50, 0
+3601, acs_btrfly2_r, acs_btrfly2, 50, 0
+3602, acs_btrfly3_l, acs_btrfly3, 50, 0
+3603, acs_btrfly3_r, acs_btrfly3, 50, 0
+3604, acs_icywings_l, acs_icywings, 50, 0
+3605, acs_icywings_r, acs_icywings, 50, 0
+3606, football_scarf, football_scarf, 50, 0
+3607, acs_football, acs_football, 50, 0
+# 22.11.2026: кейс «Чорна п'ятниця» — аксессуары 3608-3615: крылья (цельные + половинки для взмаха, пара — data/wing_pairs.dat), цепь, маска, пакеты, очки, кепка.
+3608, acs_bf_wings, acs_bf_wings, 50, 0
+3609, acs_bf_wings_l, acs_bf_wings, 50, 0
+3610, acs_bf_wings_r, acs_bf_wings, 50, 0
+3611, acs_bf_chain, acs_bf_chain, 50, 0
+3612, acs_bf_catmask, acs_bf_catmask, 50, 0
+3613, acs_bf_bags, acs_bf_bags, 50, 0
+3614, acs_bf_glasses, acs_bf_glasses, 50, 0
+3615, acs_bf_cap, acs_bf_cap, 50, 0
+# 28.11.2026: season 'Mykolai's Post' battle-pass track, accessories 3616-3622: Mykolai hat, gift-box backpack (kraft / green paper), snowman shoulder pet, ice wings (whole + halves for the flap, pair in data/wing_pairs.dat).
+3616, acs_mykhat, acs_mykhat, 50, 0
+3617, acs_giftbox, acs_giftbox, 50, 0
+3618, acs_giftbox_g, acs_giftbox_g, 50, 0
+3619, acs_snowpet, acs_snowpet, 50, 0
+3620, acs_icewings, acs_icewings, 50, 0
+3621, acs_icewings_l, acs_icewings, 50, 0
+3622, acs_icewings_r, acs_icewings, 50, 0
+# 28.11.2026: winter season case accessories 3626-3631: antlers with garland, fur headphones x2, snowboard, star-singer star, goat mask.
+3626, acs_antlers, acs_antlers, 50, 0
+3627, acs_furphone_w, acs_furphone_w, 50, 0
+3628, acs_furphone_c, acs_furphone_c, 50, 0
+3629, acs_snowboard, acs_snowboard, 50, 0
+3630, acs_kolstar, acs_kolstar, 50, 0
+3631, acs_kozamask, acs_kozamask, 50, 0
+3632, ny_acc_snowman, ny_acc_snowman, 50, 0
+3633, ny_backpackwg, ny_backpackwg, 50, 0
+3634, ny_candy_cane, ny_candy_cane, 50, 0
+3635, ny_deer_antlers, ny_deer_antlers, 50, 0
+3636, ny_hat, ny_hat, 50, 0
+3637, ny_headphone, ny_headphone, 50, 0
+3638, ny_ornament, ny_ornament, 50, 4
+3643, ny_orn_glass, ny_orn_glass, 50, 68
+3639, ny_scarf, ny_scarf, 50, 0
+3640, ny_snowboard, ny_snowboard, 50, 0
+3641, ny_snowgun, ny_snowgun, 50, 0
+3642, ny_wings, ny_wings, 50, 2097152
+3644, ny_caroles_star, ny_caroles_star, 50, 0
+3645, ny_litsnowman, ny_litsnowman, 50, 0
+# 04.12.2026: «Кібер-сет» (вітрина «Ексклюзив»), accessories 3646-3648: cyber wings (one connected mesh with a central hub — no flap halves), cyber ears, cyber gas mask (UV-animated equalizer).
+3646, acs_cyb_wings, acs_cyb_wings, 50, 0
+3647, acs_cyb_ears, acs_cyb_ears, 50, 0
+3648, acs_cyb_gasmask, acs_cyb_gasmask, 50, 0
+3649, snowmancos_ice, snowmancos_ice, 50, 68
+end

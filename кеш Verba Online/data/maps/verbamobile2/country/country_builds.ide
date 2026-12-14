@@ -1,0 +1,224 @@
+objs
+8013, nkl_svalkaZ01, country_svalka, 299.0, 0
+8014, nkl_svalkaZ02, country_svalka, 299.0, 0
+8015, nkl_svalkaZ03, country_svalka, 299.0, 0
+8016, nkl_svalkaZ04, country_svalka, 299.0, 0
+7998, nkl_svalkaK, country_svalka, 100.0, 0
+7999, nkl_svalkaP, country_svalka, 100.0, 0
+8000, nkl_svalkaP1, country_svalka, 100.0, 0
+8006, LODnkl_svalkaK, LODcountry_svalka, 600.0, 0
+8007, LODnkl_svalkaP, LODcountry_svalka, 600.0, 0
+8008, LODnkl_svalkaP1, LODcountry_svalka, 600.0, 0
+7985, nkl_zabvodp_fence, nkl_zabvodp, 240.0, 0
+7983, nkl_zabvodp, nkl_zabvodp, 175.0, 0
+7982, LODnkl_zabvodp, country_lods, 700.0, 0
+7885, nkl_fishkoisk, nkl_fishkoisk, 75.0, 1
+7886, LODnkl_fishkoisk, country_lods, 400.0, 1
+5182, LODpb_Bpack27_27, country_lods, 1500.0, 0
+5181, pb_Bpack27_27, pb_Bpack27_27, 299.0, 0
+5471, prp_sawmill4v4, sawmill0, 290.0, 0
+5472, MIL_watchtower, MilitaryW, 290.0, 2097152
+5473, MIL_BcheckP, MilitaryW, 290.0, 0
+5474, MIL_BcheckPDor, MilitaryW, 150.0, 0
+5483, ctry_sawmill1, sawmill0, 290.0, 0
+5476, MIL_Bbarrack, MilitaryW, 290.0, 0
+5475, MIL_hangar1, MilitaryW, 290.0, 0
+5924, contry_shopArcade, contry_shopArcade, 290.0, 0
+5925, nkl_stellakyiv, nkl_stellakyiv, 290.0, 0
+5926, ctry_sawmill2, sawmill0, 290.0, 0
+5931, prp_sawmill4v1, sawmill0, 290.0, 0
+5932, prp_sawmill4v2, sawmill0, 290.0, 0
+5933, prp_sawmill4v3, sawmill0, 290.0, 0
+5935, ctry_sawmill3, sawmill0, 290.0, 0
+5936, ctry_sawmill3_int0, sawmill0, 290.0, 0
+5937, country_homeLow1, country_homeLow, 290.0, 0
+5938, country_homeLow2, country_homeLow, 290.0, 0
+5939, country_homeLow3, country_homeLow, 290.0, 0
+5940, country_homeLow4, country_homeLow, 290.0, 0
+5941, country_homeLow5, country_homeLow, 290.0, 0
+5947, LOD_max_klubniydom, country_lods, 800.0, 0
+5948, LOD_tex_stanciyamax, country_lods, 800.0, 0
+5949, max_klubniydom, country_builds, 290.0, 0
+5956, tex_stanciyamax, country_builds, 290.0, 0
+5945, country_GS1, country_GS1, 290.0, 2097152
+5942, country_build1, country_builds, 290.0, 0
+5943, country_build2, country_builds, 290.0, 0
+5946, country_store1, country_builds, 290.0, 0
+5944, country_cps1, country_builds, 290.0, 2097152
+6250, LODpb_vyshkit, country_lods, 1000.0, 0
+6249, pb_vyshkit, pb_vyshkit, 290.0, 0
+6251, country_busstop1, country_builds, 250.0, 0
+6252, count_homHigh1, count_homHigh, 280.0, 0
+6253, count_homHigh1_G, count_homHigh, 125.0, 0
+6254, count_homHigh2, count_homHigh, 280.0, 2097152
+6255, count_homHigh2_G, count_homHigh, 125.0, 0
+6256, count_homHigh3, count_homHigh, 280.0, 0
+6257, count_homHigh4, count_homHigh, 280.0, 0
+6258, count_homHigh5, count_homHigh, 280.0, 0
+6259, count_homHigh5_G, count_homHigh, 125.0, 0
+6261, LODpb_meliora1, country_lods, 800.0, 0
+6260, pb_meliora1, pb_meliora1, 290.0, 0
+6471, LODcountry_GS1, country_lods, 1300.0, 0
+6472, LODcountry_busstop1, country_lods, 1300.0, 0
+6473, LODcount_homHigh1, country_lods, 1300.0, 0
+6474, LODcnt_homHigh5_G, country_lods, 1300.0, 0
+6475, LODcnt_homHigh5, country_lods, 1300.0, 0
+6476, LODcnt_homHigh4, country_lods, 1300.0, 0
+6477, LODcnt_homHigh3, country_lods, 1300.0, 0
+6478, LODcnt_homHigh2_G, country_lods, 1300.0, 0
+6479, LODcnt_homHigh2, country_lods, 1300.0, 0
+6480, LODcnt_homHigh1_G, country_lods, 1300.0, 0
+7698, LODMIL_Bbarrack, country_lods, 1100.0, 0
+7707, LODcountry_cps1, country_lods, 600.0, 0
+7708, LODcountry_store1, country_lods, 600.0, 0
+7709, LODcountry_build2, country_lods, 900.0, 0
+7710, LODcountry_build1, country_lods, 700.0, 0
+7711, LODcountry_homeLow1, country_lods, 700.0, 0
+7712, LODcountry_homeLow2, country_lods, 700.0, 0
+7713, LODcountry_homeLow3, country_lods, 700.0, 0
+7714, LODcountry_homeLow4, country_lods, 700.0, 0
+7715, LODcountry_homeLow5, country_lods, 700.0, 0
+7716, LODctry_sawmill3, country_lods, 600.0, 0
+7717, LODprp_sawmill4v1, country_lods, 600.0, 0
+7718, LODprp_sawmill4v2, country_lods, 600.0, 0
+7719, LODprp_sawmill4v3, country_lods, 600.0, 0
+7720, LODctry_sawmill2, country_lods, 1000.0, 0
+7721, LODnkl_stellakyiv, country_lods, 600.0, 0
+7722, LODcontry_shopArc, country_lods, 600.0, 0
+7723, LODMIL_hangar1, country_lods, 900.0, 0
+7724, LODctry_sawmill1, country_lods, 900.0, 0
+7725, LODMIL_BcheckP, country_lods, 700.0, 0
+7726, LODprp_sawmill4v4, country_lods, 600.0, 0
+7727, LODMIL_watchtower, country_lods, 600.0, 2097152
+4737, country_homeLow1Dor, country_homeLow, 125.0, 0
+4645, country_homeLow2Dor, country_homeLow, 125.0, 0
+7828, country_homeLow3Dor, country_homeLow, 125.0, 0
+7829, country_homeLow4Dor, country_homeLow, 125.0, 0
+4738, country_homeLow5Dor, country_homeLow, 125.0, 0
+8040, count_sc_home1D2, count_sc_home1, 275.0, 0
+8041, count_sc_home1, count_sc_home1, 200.0, 0
+8042, count_sc_home1D1, count_sc_home1, 125.0, 0
+8043, count_sc_home1F1, count_sc_home1, 290.0, 0
+8046, LODcount_sc_home1, count_sc_lods, 1000.0, 0
+8054, count_sc_home2Pr, count_sc_home2, 150.0, 0
+8053, count_sc_home2gate, count_sc_home2, 100.0, 0
+8052, count_sc_home2gate2, count_sc_home2, 100.0, 0
+8050, count_sc_home2G, count_sc_home2, 150.0, 0
+8051, count_sc_home2, count_sc_home2, 250.0, 0
+8057, LODcount_sc_home2, count_sc_lods, 1000.0, 0
+8058, LODcount_sc_home2G, count_sc_lods, 1000.0, 0
+8060, count_sc_home2F2, count_sc_home2, 290.0, 0
+8070, LODcount_sc_home5, count_sc_lods, 1000.0, 0
+8067, count_sc_home5, count_sc_home5, 200.0, 0
+8069, count_sc_home5ZAB, count_sc_home5, 290.0, 0
+8075, LODcount_sc_home4, count_sc_lods, 1000.0, 0
+8071, count_sc_home4, count_sc_home4, 200.0, 0
+8073, count_sc_home4PRP2, count_sc_home4, 200.0, 0
+8072, count_sc_home4prp, count_sc_home4, 200.0, 0
+8074, count_sc_home4zab, count_sc_home4, 200.0, 0
+8082, LODcount_sc_home3, count_sc_lods, 1000.0, 0
+8081, count_sc_home3, count_sc_home3, 200.0, 0
+8080, count_sc_home3ZAB, count_sc_home3, 290.0, 0
+8083, count_sc_bhigh, count_sc_bhigh, 250.0, 0
+8084, count_sc_bhighprp, count_sc_bhigh, 200.0, 0
+8087, LODcount_sc_bhigh, count_sc_lods, 1000.0, 0
+8109, LODcount_sc_garage, count_sc_lods, 600.0, 0
+8114, LODcount_sc_school, count_sc_lods, 900.0, 0
+8115, LODcount_sc_wrks, count_sc_lods, 500.0, 0
+8089, count_sc_garage, count_sc_loc, 150.0, 0
+8098, count_sc_landpr1, count_sc_loc, 125.0, 0
+8100, count_sc_landpr3, count_sc_loc, 125.0, 0
+8101, count_sc_landpr4, count_sc_loc, 125.0, 0
+8102, count_sc_landpr5, count_sc_loc, 125.0, 0
+8103, count_sc_landzab01, count_sc_loc, 200.0, 0
+8104, count_sc_landzab02, count_sc_loc, 200.0, 0
+8105, count_sc_landzab03, count_sc_loc, 200.0, 0
+8106, count_sc_landzab04, count_sc_loc, 200.0, 0
+8107, count_sc_school, count_sc_loc, 250.0, 0
+8108, count_sc_wrks, count_sc_loc, 250.0, 0
+8170, count_sc_home1Gate, count_sc_home1, 60.0, 0
+8171, count_sc_home2Gate3, count_sc_home2, 60.0, 0
+8172, count_sc_home3Gate, count_sc_home3, 60.0, 0
+8173, count_sc_home4Gate, count_sc_home4, 60.0, 0
+8174, count_sc_home5Gate, count_sc_home5, 60.0, 0
+12496, count_medvil_1, country_homeLow, 290.0, 0
+12497, count_medvil_4, country_homeLow, 290.0, 0
+12498, count_medvilg_4, country_homeLow, 290.0, 0
+12499, count_medvill_b2, country_homeLow, 290.0, 0
+12500, count_medvill_b3, country_homeLow, 290.0, 0
+12501, count_medvill_b5, country_homeLow, 290.0, 0
+12502, count_medvill_hrm1, country_homeLow, 290.0, 0
+12517, LODcount_mdl_hrm1, country_lods, 1300.0, 0
+12518, LODcount_medvil_1, country_lods, 1300.0, 0
+12519, LODcount_medvil_4, country_lods, 1300.0, 0
+12520, LODcount_medvilg_4, country_lods, 1300.0, 0
+12521, LODcount_medvill_b2, country_lods, 1300.0, 0
+12522, LODcount_medvill_b3, country_lods, 1300.0, 0
+12523, LODcount_medvill_b5, country_lods, 1300.0, 0
+12418, count_medvill_hmnz1, country_homeLow, 290.0, 0
+12419, countB_lowvil1, country_homeLow, 290.0, 0
+12420, countB_lowvil2, country_homeLow, 290.0, 0
+12421, countB_lowvil3, country_homeLow, 290.0, 0
+12422, countB_lowvil4, country_homeLow, 290.0, 0
+12423, countB_lowvil5, country_homeLow, 290.0, 0
+12424, countG_lowvil2, country_homeLow, 290.0, 0
+12425, od_selclub_01, country_homeLow, 290.0, 0
+12426, prp_kaplycia1, country_homeLow, 290.0, 0
+12427, prp_memor_brt_moh, country_homeLow, 290.0, 0
+12448, LODcnt_mdvll_hmnz1, country_lods, 1300.0, 0
+12449, LODcountB_lowvil1, country_lods, 1300.0, 0
+12450, LODcountB_lowvil2, country_lods, 1300.0, 0
+12451, LODcountB_lowvil3, country_lods, 1300.0, 0
+12452, LODcountB_lowvil4, country_lods, 1300.0, 0
+12453, LODcountB_lowvil5, country_lods, 1300.0, 0
+12454, LODcountG_lowvil2, country_lods, 1300.0, 0
+12471, LODod_selclub_01, country_lods, 1300.0, 0
+12472, LODprp_kaplycia1, country_lods, 1300.0, 0
+12473, LODprp_mmr_brt_moh, country_lods, 1300.0, 0
+12582, pris_angar, country_homeLow, 290.0, 0
+12583, pris_B1, country_homeLow, 290.0, 0
+12584, pris_B2, country_homeLow, 290.0, 0
+12585, pris_B3, country_homeLow, 290.0, 0
+12586, pris_B4, country_homeLow, 290.0, 0
+12587, pris_B5, country_homeLow, 290.0, 0
+12588, pris_B6, country_homeLow, 290.0, 0
+12589, pris_B7, country_homeLow, 290.0, 0
+12590, pris_B8, country_homeLow, 290.0, 0
+12591, pris_KPP, country_homeLow, 290.0, 0
+12592, pris_prichal, country_homeLow, 290.0, 0
+12622, LODpris_angar, country_lods, 1300.0, 0
+12623, LODpris_B1, country_lods, 1300.0, 0
+12624, LODpris_B2, country_lods, 1300.0, 0
+12625, LODpris_B3, country_lods, 1300.0, 0
+12626, LODpris_B4, country_lods, 1300.0, 0
+12627, LODpris_B5, country_lods, 1300.0, 0
+12628, LODpris_B6, country_lods, 1300.0, 0
+12629, LODpris_B7, country_lods, 1300.0, 0
+12630, LODpris_B8, country_lods, 1300.0, 0
+12631, LODpris_KPP, country_lods, 1300.0, 0
+12644, LODpris_prichal, country_lods, 1300.0, 0
+14408, ny_KvnHouse, ny_kvn, 290.0, 0
+14409, LODny_KvnHouse, ny_kvn, 1000.0, 0
+end
+tobj
+7699, LODnwMIL_Bbarrack, country_lods, 1100.0, 2, 20, 6
+7700, nwMIL_Bbarrack, MilitaryW, 290.0, 2, 20, 6
+6485, NWpb_vyshkit, pb_vyshkit, 290.0, 2, 20, 6
+6481, LODNWpb_vyshkit, country_lods, 1300.0, 2, 20, 6
+12508, nw_pris_B1, country_homeLow, 290.0, 2, 20, 6
+12827, LODnw_pris_B1, country_lods, 1300.0, 2, 20, 6
+12299, nw_pris_KPP, country_homeLow, 290.0, 2, 20, 6
+12305, LODnw_pris_KPP, country_lods, 1300.0, 2, 20, 6
+12330, NWpris_B2, country_homeLow, 290.0, 2, 20, 6
+12349, LODnwpris_B2, country_lods, 1300.0, 2, 20, 6
+12389, nwpris_B4, country_homeLow, 290.0, 2, 20, 6
+12915, LODnwpris_B4, country_lods, 1300.0, 2, 20, 6
+12921, nwpris_B6, country_homeLow, 290.0, 2, 20, 6
+12939, LODnwpris_B6, country_lods, 1300.0, 2, 20, 6
+12954, nwpris_B7, country_homeLow, 290.0, 2, 20, 6
+12976, LODnwpris_B7, country_lods, 1300.0, 2, 20, 6
+12979, nwpris_B8, country_homeLow, 290.0, 2, 20, 6
+12987, LODnwpris_B8, country_lods, 1300.0, 2, 20, 6
+14410, NWny_KvnHouse, ny_kvn, 290.0, 2, 20, 6
+14411, LODNWny_KvnHouse, ny_kvn, 1000.0, 2, 20, 6
+end

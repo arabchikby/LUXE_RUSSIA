@@ -1,0 +1,36 @@
+objs
+10219, lb_busstop0, lb_props0, 299.0, 2097152
+10226, lb_prp_bench0, lb_props0, 150.0, 2097152
+10253, lb_prp_BB00, lb_prp_BB, 200.0, 0
+10254, lb_prp_BB01, lb_prp_BB, 200.0, 0
+10255, lb_prp_BB02, lb_prp_BB, 200.0, 0
+10256, lb_prp_BB03, lb_prp_BB, 200.0, 0
+10257, lb_prp_BB04, lb_prp_BB, 200.0, 0
+10258, lb_prp_BB05, lb_prp_BB, 200.0, 0
+10259, lb_prp_BB06, lb_prp_BB, 200.0, 0
+10260, lb_prp_BB07, lb_prp_BB, 200.0, 0
+10261, lb_prp_BB08, lb_prp_BB, 200.0, 0
+#10263, lb_prp_watM0, lb_props0, 100.0, 0
+10264, lb_prp_stell0, lb_props0, 100.0, 0
+#10266, lb_prp_trashC00, lb_props0, 120.0, 0
+#10267, lb_prp_trashC01, lb_props0, 120.0, 0
+10269, lb_prp_trashC02, lb_props0, 120.0, 0
+10270, lb_prp_FB00, lb_props0, 100.0, 0
+10271, lb_prp_ravcafe, lb_props0, 200.0, 0
+10274, lb_prp_plgr00, lb_prp_plgr0, 250.0, 0
+10275, lb_prp_plgr01, lb_prp_plgr0, 250.0, 0
+10276, lb_prp_plgr02, lb_prp_plgr0, 150.0, 0
+10277, lb_prp_plgr03, lb_prp_plgr0, 200.0, 0
+10278, lb_prp_plgr04, lb_prp_plgr0, 100.0, 0
+10279, lb_prp_plgr05, lb_prp_plgr0, 150.0, 0
+4386, pb_prp_tree5, tree, 150, 4
+4387, pb_prp_tree6, tree, 150, 4
+4388, pb_prp_tree7, tree, 150, 4
+#10624, tree00v0, tree, 150, 4
+10626, tree00v1, tree, 150, 4
+10627, tree00v2, tree, 150, 4
+10628, tree00v3, tree, 150, 4
+10629, tree00v4, tree, 150, 4
+4391, pb_prp_pine1v1, tree, 150, 4
+4392, pb_prp_pine1v2, tree, 150, 4
+end

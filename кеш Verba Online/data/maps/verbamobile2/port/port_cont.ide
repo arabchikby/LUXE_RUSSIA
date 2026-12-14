@@ -1,0 +1,33 @@
+# Контейнер 20 футов, аукцион порта — генерирует tools/port_container/build_models.py, руками не править
+objs
+15300, pcon_cn, port_cont, 150.0, 0
+15301, pcon_cn_dl, port_cont, 150.0, 0
+15302, pcon_cn_dr, port_cont, 150.0, 0
+15303, pcon_tr, port_cont, 150.0, 0
+15304, pcon_tr_dl, port_cont, 150.0, 0
+15305, pcon_tr_dr, port_cont, 150.0, 0
+15306, pcon_de, port_cont, 150.0, 0
+15307, pcon_de_dl, port_cont, 150.0, 0
+15308, pcon_de_dr, port_cont, 150.0, 0
+15309, pcon_jp, port_cont, 150.0, 0
+15310, pcon_jp_dl, port_cont, 150.0, 0
+15311, pcon_jp_dr, port_cont, 150.0, 0
+15312, pcon_us, port_cont, 150.0, 0
+15313, pcon_us_dl, port_cont, 150.0, 0
+15314, pcon_us_dr, port_cont, 150.0, 0
+15315, pcon_ae, port_cont, 150.0, 0
+15316, pcon_ae_dl, port_cont, 150.0, 0
+15317, pcon_ae_dr, port_cont, 150.0, 0
+15318, pcon_dp, port_cont, 150.0, 0
+15319, pcon_dp_dl, port_cont, 150.0, 0
+15320, pcon_dp_dr, port_cont, 150.0, 0
+15321, pcon_seal_1, port_cont, 30.0, 0
+15322, pcon_seal_2, port_cont, 30.0, 0
+15323, pcon_seal_3, port_cont, 30.0, 0
+15324, pcon_seal_4, port_cont, 30.0, 0
+15325, pcon_stk_0, port_cont, 40.0, 0
+15326, pcon_stk_1, port_cont, 40.0, 0
+15327, pcon_stk_2, port_cont, 40.0, 0
+15328, pcon_stk_3, port_cont, 40.0, 0
+15329, pcon_stk_4, port_cont, 40.0, 0
+end

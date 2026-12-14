@@ -1,0 +1,4 @@
+# Судно-фидер у STS порта — генерирует tools/port_ship/build_ship.py, руками не править
+objs
+15330, pship_feeder, port_ship, 500.0, 0
+end

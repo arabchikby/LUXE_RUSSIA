@@ -1,0 +1,283 @@
+objs
+7950, kinostud_67, kinostud_67, 125.0, 0
+7951, LODkinostud_67, LODpb_builds0, 800.0, 0
+7888, nkl_lagman, nkl_lagman, 100.0, 0
+7889, LODnkl_lagman, LODlb_builds, 450.0, 0
+10611, lbout_mag00p1, lbout_mag00, 200.0, 0
+10695, lbout_mag00p2, lbout_mag00, 200.0, 0
+10674, lbout_mag00p3, lbout_mag00, 200.0, 0
+10612, LODlbout_mag00, LODlb_builds, 450.0, 0
+10273, lb_landprop28, lb_landprop28, 250.0, 0
+10262, lb_landprop25, lb_landprop25, 299.0, 0
+10250, lb_landprop22, lb_landprop, 299.0, 0
+10249, lb_landprop21, lb_landprop, 299.0, 0
+10239, lb_landprop14, lb_landprop, 299.0, 0
+10227, lb_landprop05, lb_land, 299.0, 0
+10661, lb_landprop04p2, lb_landprop, 200.0, 0
+10225, lb_landprop04p1, lb_landprop, 200.0, 0
+10662, lb_landprop03p2, lb_landprop, 200.0, 0
+10224, lb_landprop03p1, lb_landprop, 200.0, 0
+10667, lb_landprop02v2p5, lb_landprop, 200.0, 0
+10666, lb_landprop02v2p4, lb_landprop, 200.0, 0
+10665, lb_landprop02v2p3, lb_landprop, 200.0, 0
+10664, lb_landprop02v2p2, lb_landprop, 200.0, 0
+10637, lb_landprop02v2p1, lb_landprop, 200.0, 0
+10668, lb_landprop02p2, lb_landprop, 299.0, 0
+10223, lb_landprop02p1, lb_landprop, 299.0, 0
+10222, lb_landprop01, lb_landprop, 299.0, 0
+10388, lb_build23, lb_build23, 250.0, 0
+10387, lb_build22, lb_build22, 250.0, 0
+10386, lb_build21, lb_build21, 250.0, 0
+10385, lb_build20, lb_build20, 250.0, 0
+10670, lb_build19p3, lb_build19, 250.0, 0
+10669, lb_build19p2, lb_build19, 250.0, 0
+10384, lb_build19p1, lb_build19, 250.0, 0
+10383, lb_build18v1, lb_build18, 250.0, 0
+10671, lb_build17v3p2, lb_build17, 200.0, 0
+10376, lb_build17v3p1, lb_build17, 200.0, 0
+10375, lb_build17v2, lb_build17, 200.0, 0
+10673, lb_build17v1p3, lb_build17, 200.0, 0
+10672, lb_build17v1p2, lb_build17, 200.0, 0
+10374, lb_build17v1p1, lb_build17, 200.0, 0
+10372, lb_build16, lb_build16, 250.0, 0
+10366, lb_build15v1, lb_build15, 250.0, 0
+10350, lb_build10v1, lb_build10, 200.0, 0
+10346, lb_build09v1, lb_build09, 290.0, 0
+10343, lb_build08v4, lb_build08, 150.0, 0
+10341, lb_build08v2, lb_build08, 150.0, 0
+10337, lb_build07, lb_build07, 200.0, 0
+10329, lb_build05v2, lb_build05, 250.0, 0
+10328, lb_build05v1, lb_build05, 250.0, 0
+10399, LODlb_build23, LODlb_builds, 500.0, 0
+10398, LODlb_build22, LODlb_builds, 500.0, 0
+10397, LODlb_build21, LODlb_builds, 500.0, 0
+10396, LODlb_build20, LODlb_builds, 500.0, 0
+10395, LODlb_build19, LODlb_builds, 500.0, 0
+10381, LODlb_build18v1, LODlb_builds, 500.0, 0
+10379, LODlb_build17v3, LODlb_builds, 350.0, 0
+10378, LODlb_build17v2, LODlb_builds, 500.0, 0
+10377, LODlb_build17v1, LODlb_builds, 500.0, 0
+10373, LODlb_build16, LODlb_builds, 400.0, 0
+10370, LODlb_build15v1, LODlb_builds, 400.0, 0
+10352, LODlb_build10v1, LODlb_builds, 500.0, 0
+10348, LODlb_build09v1, LODlb_builds, 600.0, 0
+10345, LODlb_build08v4, LODlb_builds, 400.0, 0
+10340, LODlb_build08v2, LODlb_builds, 400.0, 0
+10336, LODlb_build07, LODlb_builds, 500.0, 0
+10332, LODlb_build05v2, LODlb_builds, 600.0, 0
+10331, LODlb_build05v1, LODlb_builds, 600.0, 0
+10268, lb_landprop27, lb_landprop, 120.0, 0
+10247, lb_landprop19v2, lb_land, 299.0, 0
+10246, lb_landprop19v1, lb_land, 299.0, 0
+10244, lb_landprop18, lb_landprop, 200.0, 0
+10243, lb_landprop17, lb_land, 299.0, 0
+10241, lb_landprop16v2, lb_landprop, 299.0, 0
+10242, lb_landprop16v1, lb_landprop, 299.0, 0
+10240, lb_landprop15, lb_landprop15, 299.0, 0
+10236, lb_landprop11, lb_landprop, 250.0, 0
+10228, lb_landprop06, lb_landprop, 299.0, 0
+10394, lb_build29, lb_build29, 250.0, 0
+10393, lb_build28, lb_build28, 250.0, 0
+10659, lb_build27p3, lb_build27, 250.0, 0
+10658, lb_build27p2, lb_build27, 250.0, 0
+10392, lb_build27p1, lb_build27, 250.0, 0
+10391, lb_build26, lb_build26, 250.0, 0
+10390, lb_build25, lb_build25, 250.0, 0
+10382, lb_build18v2, lb_build18, 250.0, 0
+10660, lb_build15v2p2, lb_build15, 250.0, 0
+10367, lb_build15v2p1, lb_build15, 250.0, 0
+10351, lb_build10v2, lb_build10, 200.0, 0
+10309, lb_build03v17, lb_build03, 200.0, 0
+10308, lb_build03v16, lb_build03, 200.0, 0
+10307, lb_build03v15, lb_build03, 200.0, 0
+10306, lb_build03v14, lb_build03, 290.0, 0
+10305, lb_build03v13, lb_build03, 290.0, 0
+10304, lb_build03v12, lb_build03, 200.0, 0
+10303, lb_build03v11, lb_build03, 200.0, 0
+10302, lb_build03v10, lb_build03, 200.0, 0
+10301, lb_build03v9, lb_build03, 290.0, 0
+10300, lb_build03v8, lb_build03, 200.0, 0
+10299, lb_build03v7, lb_build03, 200.0, 0
+10298, lb_build03v6, lb_build03, 200.0, 0
+10297, lb_build03v5, lb_build03, 200.0, 0
+10296, lb_build03v4, lb_build03, 200.0, 0
+10295, lb_build03v3, lb_build03, 200.0, 0
+10294, lb_build03v2, lb_build03, 200.0, 0
+10292, lb_build03v1, lb_build03, 200.0, 0
+10290, lb_build03v0, lb_build03, 250.0, 0
+10291, LODlb_build03v0, LODlb_builds, 500.0, 0
+10293, LODlb_build03v1, LODlb_builds, 600.0, 0
+10310, LODlb_build03v2, LODlb_builds, 600.0, 0
+10312, LODlb_build03v4, LODlb_builds, 600.0, 0
+10313, LODlb_build03v5, LODlb_builds, 600.0, 0
+10314, LODlb_build03v6, LODlb_builds, 600.0, 0
+10315, LODlb_build03v7, LODlb_builds, 600.0, 0
+10316, LODlb_build03v8, LODlb_builds, 600.0, 0
+10317, LODlb_build03v9, LODlb_builds, 600.0, 0
+10318, LODlb_build03v10, LODlb_builds, 600.0, 0
+10319, LODlb_build03v11, LODlb_builds, 600.0, 0
+10320, LODlb_build03v12, LODlb_builds, 600.0, 0
+10321, LODlb_build03v13, LODlb_builds, 600.0, 0
+10322, LODlb_build03v14, LODlb_builds, 600.0, 0
+10323, LODlb_build03v15, LODlb_builds, 600.0, 0
+10324, LODlb_build03v16, LODlb_builds, 600.0, 0
+10325, LODlb_build03v17, LODlb_builds, 600.0, 0
+10311, LODlb_build03v3, LODlb_builds, 600.0, 0
+10353, LODlb_build10v2, LODlb_builds, 500.0, 0
+10371, LODlb_build15v2, LODlb_builds, 400.0, 0
+10380, LODlb_build18v2, LODlb_builds, 500.0, 0
+10401, LODlb_build25, LODlb_builds, 500.0, 0
+10402, LODlb_build26, LODlb_builds, 500.0, 0
+10403, LODlb_build27, LODlb_builds, 500.0, 0
+10404, LODlb_build28, LODlb_builds, 500.0, 0
+10405, LODlb_build29, LODlb_builds, 500.0, 0
+10389, lb_build24p1, lb_build24, 250.0, 0
+7796, lb_build24p2, lb_build24, 250.0, 0
+10334, lb_build06, lb_build06, 200.0, 0
+10342, lb_build08v3, lb_build08, 150.0, 0
+10338, lb_build08v1, lb_build08, 150.0, 0
+10326, lb_build04p1, lb_build04, 250.0, 0
+10358, lb_build12v3, lb_build12, 250.0, 0
+10356, lb_build12v1, lb_build12, 250.0, 0
+10357, lb_build12v2, lb_build12, 250.0, 0
+10359, lb_build12v4, lb_build12, 250.0, 0
+10365, lb_build14, lb_build14, 250.0, 0
+10354, lb_build11, lb_build11, 250.0, 0
+10330, lb_build05v3, lb_build05, 250.0, 0
+10364, lb_build13, lb_build13, 250.0, 0
+10347, lb_build09v2, lb_build09, 290.0, 0
+10234, lb_landprop10v3, lb_landprop, 299.0, 0
+10233, lb_landprop10v2, lb_landprop, 290.0, 0
+10232, lb_landprop10v1, lb_landprop, 299.0, 0
+10217, lb_azswog0p1, lb_azswog0, 299.0, 0
+10230, lb_landprop08, lb_landprop08, 299.0, 0
+10238, lb_landprop13, lb_landprop, 299.0, 0
+10237, lb_landprop12, lb_landprop, 299.0, 0
+10251, lb_landprop23, lb_land, 299.0, 1
+10252, lb_landprop24, lb_landprop, 200.0, 0
+10231, lb_landprop09p1, lb_landprop09, 299.0, 0
+10235, lb_landprop10v4, lb_landprop, 299.0, 0
+10218, lb_landprop00, lb_landprop, 299.0, 0
+10648, lb_landprop09p2, lb_landprop09, 290.0, 0
+10649, lb_landprop09p3, lb_landprop09, 290.0, 0
+10650, lb_build04p2, lb_build04, 200.0, 0
+10651, lb_build04p3, lb_build04, 250.0, 0
+10652, lb_build04p4, lb_build04, 250.0, 0
+10653, lb_azswog0p2, lb_azswog0, 150.0, 0
+10327, LODlb_build04, LODlb_builds, 500.0, 0
+10333, LODlb_build05v3, LODlb_builds, 600.0, 0
+10335, LODlb_build06, LODlb_builds, 500.0, 0
+10339, LODlb_build08v1, LODlb_builds, 400.0, 0
+10344, LODlb_build08v3, LODlb_builds, 400.0, 0
+10349, LODlb_build09v2, LODlb_builds, 600.0, 0
+10355, LODlb_build11, LODlb_builds, 450.0, 0
+10360, LODlb_build12v1, LODlb_builds, 450.0, 0
+10361, LODlb_build12v2, LODlb_builds, 450.0, 0
+10362, LODlb_build12v3, LODlb_builds, 450.0, 0
+10363, LODlb_build12v4, LODlb_builds, 450.0, 0
+10368, LODlb_build13, LODlb_builds, 400.0, 0
+10369, LODlb_build14, LODlb_builds, 400.0, 0
+10400, LODlb_build24, LODlb_builds, 500.0, 0
+10248, lb_landprop20, lb_landprop, 299.0, 0
+10229, lb_landprop07, lb_landprop, 299.0, 0
+10245, lb_un_gar02, lb_landprop, 299.0, 0
+10221, lb_un_gar01, lb_landprop, 299.0, 0
+10220, lb_un_gar00, lb_landprop, 299.0, 0
+10288, lb_build02v1, lb_build02, 200.0, 0
+10286, lb_build02v0, lb_build02, 200.0, 0
+10684, lb_build01v1p4, lb_builds01, 290.0, 0
+10683, lb_build01v1p3, lb_builds01, 290.0, 0
+10682, lb_build01v1p2, lb_builds01, 290.0, 0
+10283, lb_build01v1p1, lb_builds01, 290.0, 0
+10681, lb_build01v0p4, lb_builds01, 290.0, 0
+10680, lb_build01v0p3, lb_builds01, 290.0, 0
+10679, lb_build01v0p2, lb_builds01, 290.0, 0
+10284, lb_build01v0p1, lb_builds01, 290.0, 0
+10698, lb_build00p3, lb_build00, 290.0, 0
+10676, lb_build00p2, lb_build00, 290.0, 0
+10280, lb_build00p1, lb_build00, 290.0, 0
+10289, LODlb_build02v1, LODlb_builds, 600.0, 0
+10287, LODlb_build02v0, LODlb_builds, 600.0, 0
+10282, LODlb_build01v1, LODlb_builds, 600.0, 0
+10285, LODlb_build01v0, LODlb_builds, 600.0, 0
+10281, LODlb_build00, LODlb_builds, 600.0, 0
+7704, LODlb_azswog0, LODlb_builds, 900.0, 0
+7854, LODnkl_dsns01, LODlb_builds, 850.0, 0
+7843, LODnkl_dsns02, LODlb_builds, 600.0, 0
+7844, nkl_dsns01, nkl_DSNS, 250.0, 0
+7845, nkl_dsns02, nkl_DSNS, 175.0, 0
+7850, nkl_dsnszab01, nkl_DSNS, 250.0, 0
+7851, nkl_dsnszab02, nkl_DSNS, 250.0, 0
+7852, nkl_dsnszab03, nkl_DSNS, 250.0, 0
+7853, nkl_dsnszab04, nkl_DSNS, 250.0, 0
+end
+tobj
+7737, nwlb_build18v1, lb_build18, 250.0, 2, 20, 6
+7738, LODnwlb_build18v1, LODlb_builds, 500.0, 2, 20, 6
+4425, NWlb_build16, lb_build16, 240.0, 2, 20, 6
+4424, LODNWlb_build16, LODlb_builds, 400.0, 2, 20, 6
+4428, LODNWlb_build15v1, LODlb_builds, 400.0, 2, 20, 6
+4429, NWlb_build15v1, lb_build15, 240.0, 2, 20, 6
+4427, LODNWlb_build15v2, LODlb_builds, 400.0, 2, 20, 6
+4426, NWlb_build15v2, lb_build15, 240.0, 2, 20, 6
+4411, LODNWlb_build10v2, LODlb_builds, 500.0, 2, 20, 6
+4410, NWlb_build10v2, lb_build10, 200.0, 2, 20, 6
+4409, LODNWlb_build10v1, LODlb_builds, 500.0, 2, 20, 6
+4408, NWlb_build10v1, lb_build10, 200.0, 2, 20, 6
+4423, LODNWlb_build09v2, LODlb_builds, 280.0, 2, 20, 6
+4422, NWlb_build09v2, lb_build09, 280.0, 2, 20, 6
+4420, LODNWlb_build09v1, LODlb_builds, 500.0, 2, 20, 6
+4421, NWlb_build09v1, lb_build09, 280.0, 2, 20, 6
+4416, LODNWlb_build05v3, LODlb_builds, 500.0, 2, 20, 6
+4417, NWlb_build05v3, lb_build05, 240.0, 2, 20, 6
+4419, LODNWlb_build05v2, LODlb_builds, 240.0, 2, 20, 6
+4418, NWlb_build05v2, lb_build05, 240.0, 2, 20, 6
+4414, NWlb_build05v1, lb_build05, 250.0, 2, 20, 6
+4415, LODNWlb_build05v1, LODlb_builds, 500.0, 2, 20, 6
+4432, LODNWlb_build04, LODlb_builds, 400.0, 2, 20, 6
+4433, NWlb_build04, lb_build04, 240.0, 2, 20, 6
+4452, LODNWlb_build03v0, LODlb_builds, 400.0, 2, 20, 6
+4435, NWlb_build03v0, lb_build03, 240.0, 2, 20, 6
+4453, LODNWlb_build03v1, LODlb_builds, 400.0, 2, 20, 6
+4436, NWlb_build03v1, lb_build03, 190.0, 2, 20, 6
+4454, LODNWlb_build03v2, LODlb_builds, 400.0, 2, 20, 6
+4434, NWlb_build03v2, lb_build03, 190.0, 2, 20, 6
+4455, LODNWlb_build03v3, LODlb_builds, 400.0, 2, 20, 6
+4437, NWlb_build03v3, lb_build03, 190.0, 2, 20, 6
+4456, LODNWlb_build03v4, LODlb_builds, 400.0, 2, 20, 6
+4438, NWlb_build03v4, lb_build03, 190.0, 2, 20, 6
+4457, LODNWlb_build03v5, LODlb_builds, 400.0, 2, 20, 6
+4439, NWlb_build03v5, lb_build03, 190.0, 2, 20, 6
+4458, LODNWlb_build03v6, LODlb_builds, 400.0, 2, 20, 6
+4440, NWlb_build03v6, lb_build03, 190.0, 2, 20, 6
+4459, LODNWlb_build03v7, LODlb_builds, 400.0, 2, 20, 6
+4441, NWlb_build03v7, lb_build03, 190.0, 2, 20, 6
+4460, LODNWlb_build03v8, LODlb_builds, 400.0, 2, 20, 6
+4442, NWlb_build03v8, lb_build03, 190.0, 2, 20, 6
+4461, LODNWlb_build03v9, LODlb_builds, 400.0, 2, 20, 6
+4443, NWlb_build03v9, lb_build03, 280.0, 2, 20, 6
+4462, LODNWlb_build03v10, LODlb_builds, 400.0, 2, 20, 6
+4444, NWlb_build03v10, lb_build03, 190.0, 2, 20, 6
+4463, LODNWlb_build03v11, LODlb_builds, 400.0, 2, 20, 6
+4445, NWlb_build03v11, lb_build03, 190.0, 2, 20, 6
+4464, LODNWlb_build03v12, LODlb_builds, 400.0, 2, 20, 6
+4446, NWlb_build03v12, lb_build03, 190.0, 2, 20, 6
+4465, LODNWlb_build03v13, LODlb_builds, 400.0, 2, 20, 6
+4447, NWlb_build03v13, lb_build03, 280.0, 2, 20, 6
+4466, LODNWlb_build03v14, LODlb_builds, 400.0, 2, 20, 6
+4448, NWlb_build03v14, lb_build03, 280.0, 2, 20, 6
+4467, LODNWlb_build03v15, LODlb_builds, 400.0, 2, 20, 6
+4449, NWlb_build03v15, lb_build03, 190.0, 2, 20, 6
+4468, LODNWlb_build03v16, LODlb_builds, 400.0, 2, 20, 6
+4450, NWlb_build03v16, lb_build03, 190.0, 2, 20, 6
+4469, LODNWlb_build03v17, LODlb_builds, 400.0, 2, 20, 6
+4451, NWlb_build03v17, lb_build03, 190.0, 2, 20, 6
+4431, LODNWlb_build18v2, LODlb_builds, 400.0, 2, 20, 6
+4430, NWlb_build18v2, lb_build18, 240.0, 2, 20, 6
+4407, LODNWlb_build01v1, LODlb_builds, 400.0, 2, 20, 6
+4406, LODNWlb_build01v0, LODlb_builds, 400.0, 2, 20, 6
+4405, NWlb_build01v1, lb_builds01, 290.0, 2, 20, 6
+4404, NWlb_build01v0, lb_builds01, 290.0, 2, 20, 6
+4412, LODNWlb_build00, LODlb_builds, 500.0, 2, 20, 6
+4413, NWlb_build00, lb_build00, 280.0, 2, 20, 6
+end

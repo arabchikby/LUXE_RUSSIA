@@ -1,0 +1,15 @@
+# Halloween: территория снята с карты 22.11.2026. Остались только объекты, которые создаёт сервер
+# (dev_mode, Features/Halloween: HALLOWEEN_OBJ_*).
+objs
+15085, hw_floodl_broken, halloween, 45.0, 0
+15086, hw_floodlight_on, halloween, 45.0, 0
+15093, hw_genera_fixed, halloween, 45.0, 0
+15094, hw_generator, halloween, 45.0, 0
+# BEGIN halloween gameplay props (tools/halloween_props/build_props.py)
+15331, hw_barric_dmgd, halloween, 70.0, 0
+15332, hw_ammo_cooldown, halloween, 70.0, 0
+15335, hw_gate_seal_off, halloween, 70.0, 0
+15336, hw_shield_dome, halloween, 100.0, 4
+15342, hw_power_shard, halloween, 55.0, 0
+# END halloween gameplay props
+end

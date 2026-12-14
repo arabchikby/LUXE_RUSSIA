@@ -1,0 +1,1 @@
+[{"deeps":[{"isActive":false,"name":"","value":0}],"paramId":-1,"title":"НАСТРОЙКА УПРАВЛЕНИЯ","type":"BUTTON"},{"deeps":[{"isActive":false,"name":"ДЖОЙСТИК  ","value":0},{"isActive":true,"name":"КНОПКИ  ","value":1}],"paramId":1,"title":"СЕНСОРНЫЙ РУЛЬ ","type":"CHECKBOX"}]

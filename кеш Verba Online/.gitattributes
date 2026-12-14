@@ -1,0 +1,9 @@
+"anim/anim.img" filter=lfs diff=lfs merge=lfs -text
+"anim/cuts.img" filter=lfs diff=lfs merge=lfs -text
+"texdb/cutscene.img" filter=lfs diff=lfs merge=lfs -text
+"texdb/gta3.img" filter=lfs diff=lfs merge=lfs -text
+"texdb/player.img" filter=lfs diff=lfs merge=lfs -text
+"texdb/gta3/gta3.dxt.dat.00[12]" filter=lfs diff=lfs merge=lfs -text
+"texdb/mobile/mobile.dxt.dat" filter=lfs diff=lfs merge=lfs -text
+"texdb/samp/samp.dxt.dat" filter=lfs diff=lfs merge=lfs -text
+
