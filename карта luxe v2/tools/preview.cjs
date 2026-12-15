@@ -2,6 +2,10 @@ const fs=require('fs'), sharp=require('sharp')
 const path=__dirname+'/../',img=fs.readFileSync(path+'files/texdb/luxe2.img')
 const rows=Object.fromEntries(fs.readFileSync(path+'models.csv','utf8').trim().split('\n').slice(1).map(line=>{let [name,,,x,y,z]=line.split(',');return [name,[+x,+y,+z]]}))
 const woods={}
+for(const row of fs.readFileSync(path+'files/data/maps/TETRTALA/int/V2.IPL','latin1').split('\n')){
+ const [,name,,x,y,z]=row.split(', ')
+ if(name?.startsWith('lx2_int'))(woods[name]??=[]).push([+x,+y,+z])
+}
 for(let i=1;i<=7;i++){
  for(const row of fs.readFileSync(path+'files/data/maps/TETRTALA/luxe'+i+'.IPL','latin1').split('\n')){
    const [,name,,x,y,z]=row.split(', ')
@@ -24,6 +28,7 @@ function scene(eye){
  for(let i=0;i<u(4);i++){
  let d=i*32+8,off=u(d)*2048,n=img.toString('ascii',d+8,img.indexOf(0,d+8)).slice(0,-4)
  for(const center of (woods[n]||[rows[n]])){
+ if(n.startsWith('lx2_int')&&Math.hypot(center[0]-eye[0],center[1]-eye[1])>45)continue
  if(woods[n]&&Math.hypot(center[0]-eye[0],center[1]-eye[1])>190)continue
  if(Math.abs(center[2]-eye[2])>250||Math.hypot(center[0]-eye[0],center[1]-eye[1])>640)continue
  let p=off+36
@@ -74,6 +79,13 @@ function draw(name,eye,look,fov=74,room=false){
    if(tex[(sy*256+sx)*4+3]<112)continue
  }
  if(!shadow){
+ if(room){
+   rgb=rgb&0xff000000
+   for(let ch=0;ch<3;ch++){
+     const i=ch+5
+     rgb|=Math.round(((1-u-v)*a[i]+u*b[i]+v*c[i])/q)<<(8*ch)
+   }
+ }
  let color=rgb
  if(tex){
  let X=(a[3]*(1-u-v)+b[3]*u+c[3]*v)/q*256-.5,Y=(a[4]*(1-u-v)+b[4]*u+c[4]*v)/q*256-.5
@@ -92,13 +104,13 @@ buf[k]=q
  }
  }
  }
- function proj(p){return [W/2+lens*p[0]/p[2],H/2-lens*p[1]/p[2],1/p[2],p[3]/p[2],p[4]/p[2]]}
+ function proj(p){return [W/2+lens*p[0]/p[2],H/2-lens*p[1]/p[2],1/p[2],p[3]/p[2],p[4]/p[2],p[5]/p[2],p[6]/p[2],p[7]/p[2]]}
  const sh=p=>[(p[0]-eye[0]-sun[0]*p[2])*scale+S/2,(p[1]-eye[1]-sun[1]*p[2])*scale+S/2,p[2]]
  for(let [a,b,c,color,tex,uv] of faces){
  if(!room&&Math.max(a[2],b[2],c[2])>3.2&&Math.hypot(a[0]-eye[0],a[1]-eye[1])<175){
    tri([...sh(a),...uv[0]],[...sh(b),...uv[1]],[...sh(c),...uv[2]],0,true,tex)
  }
- let poly=[a,b,c].map((t,index)=>{let p=sub(t,eye);return [dot(p,rt),dot(p,up),dot(p,fw),...uv[index]]})
+ let poly=[a,b,c].map((t,index)=>{let p=sub(t,eye);return [dot(p,rt),dot(p,up),dot(p,fw),...uv[index],color[index]&255,(color[index]>>8)&255,(color[index]>>16)&255]})
  if(poly.every(p=>p[2]<.08))continue
  if(poly.some(p=>p[2]<.08)){
  let next=[]
@@ -139,7 +151,16 @@ buf[k]=q
  return sharp(out,{raw:{width:W,height:H,channels:3}}).resize(Math.min(1600,W)).png().toFile(path+'views/'+name+'.png')
 }
 const [x,y]=JSON.parse(fs.readFileSync(path+'doors.json')).find(d=>d.kind==='villa').center
+const coords=kind=>JSON.parse(fs.readFileSync(path+'doors.json')).find(d=>d.kind===kind).center
+const [a,b]=coords('cottage'),[g,h]=coords('warehouse'),[p,q]=coords('showroom')
 const views=[
+['loft',[x+6.6,y-2,821.63],[x+10,y-11,821.52],83,true],
+['suite',[x+11.7,y+3.6,821.6],[x+16,y+7.9,821.45],84,true],
+['counter',[x-5.12,y+4.75,821.62],[x-13,y+7,821.55],73,true],
+['flat',[a+2,b-1.49,821.6],[a+5.3,b-4.5,821.28],83,true],
+['stock',[g+.35,h-9,821.7],[g+5,h+6,821.83],77,true],
+['dealer',[p+1,q-9,821.7],[p+7,q+3,821.8],76,true],
+['corner',[326,1650,5.1],[352,1700,11.4],75],
 ['border',[112,1248,4.8],[93,1263,5.4],72],
 ['drive',[-2060,2257,5.1],[-2061,2318,7.5],64],
 ['walk',[314,1594,4.7],[273,1668,7.5],66],
@@ -170,7 +191,7 @@ const views=[
 ]
 ;(async()=>{await load();fs.mkdirSync(path+'views',{recursive:true});for(const v of views)if(process.argv.length<3||process.argv.includes(v[0]))await draw(...v)
  if(process.argv.length===2){
-   const layers=await Promise.all(['avenue','manor','houses','high'].map(async(n,i)=>({
+   const layers=await Promise.all(['corner','loft','manor','counter'].map(async(n,i)=>({
      input:await sharp(path+'views/'+n+'.png').resize(800,450).toBuffer(),
      left:i%2*808,top:Math.floor(i/2)*458
    })))

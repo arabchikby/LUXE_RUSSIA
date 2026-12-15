@@ -25,7 +25,11 @@ def tile(x,y):
 
 from materials import rgb
 from district import exterior,decor,streetscape,finish_room,yard,villa_roof,plaza
+from architecture import fittings,frontage,bake
 interior_origins={}
+room_types={}
+room_light={}
+placements=defaultdict(list)
 
 def face(m,p,c,s=None):
     m.append((p,rgb(c) if c else None,s))
@@ -42,10 +46,10 @@ def cube(m,x,y,z,w,d,h,c,solid=True):
     g=[(x,y,z+h) for x,y,z in f]
     s=0 if solid else None
     for i in range(4):
-        quad(m,f[i-1],f[i],g[i],g[i-1],rgb(c,[.72,.94,.83,.66][i]),s)
+        quad(m,f[i-1],f[i],g[i],g[i-1],rgb(c,[.72,.94,.83,.66][i]) if c else None,s)
     quad(m,*g,c,s)
     if z>BASE+.12 and (solid or w*d>.28):
-        quad(m,*reversed(f),rgb(c,.6),s)
+        quad(m,*reversed(f),rgb(c,.6) if c else None,s)
 
 def surface(m,g,z,col,mat=None):
     if g.is_empty:return
@@ -184,19 +188,32 @@ def rotate(mesh,x,y,q):
 def room(m,w,d,h,seed,role):
     # A clear 3m central hall and offset doors lead into each side room.
     trim_color='493b32'
-    oak=['a97c52','80553f','b49572','876b50'][seed%4]
+    oak=['624128','be8965','976635','7f5436'][seed%4]
     fabric=['397880','865353','657694','4d7452','ad713c'][seed%5]
     def piece(x,y,z,b,t,k,c,solid=True):
         cube(m,x,y,BASE+z,b,t,k,c,solid)
-    piece(0,0,0,w-.2,d-.2,.075,'c4bca1' if role in ('showroom','warehouse') else 'e3b389',False)
-    piece(0,0,.076,2.35,d*.76,.018,'b5a488',False)
+    finish={'showroom':'e0e0db','warehouse':'c4bca1','villa':'624128','club':'be8965'}.get(role,['deb98c','7f5436','e3b389'][seed%3])
+    piece(0,0,0,w-.2,d-.2,.075,finish,False)
+    if role not in ('showroom','warehouse'):piece(0,0,.076,2.35,d*.76,.018,'34353a',False)
     bounds=[]
     def furniture(x,y,b,t,k,c):
         assert abs(x)-b/2>1.4 and abs(x)+b/2<w/2-.18 and abs(y)+t/2<d/2-.18
         p=box(x-b/2,y-t/2,x+b/2,y+t/2)
         assert all(p.intersection(u).area<.001 for u in bounds)
         bounds.append(p)
-        piece(x,y,.08,b,t,k,c)
+        slim=(b,t) in [(1,2.3),(.55,.56),(1.3,2.4),(.78,1.4),(.49,.49),(.62,.65),(1.35,3)]
+        if slim:
+            # Continuous collision hull, open leg space in the visible geometry.
+            piece(x,y,.08,b,t,k,None)
+            chair=b<.7
+            piece(x,y,k-.014,b,t,.094,c,False)
+            for a in (-1,1):
+                for v in (-1,1):
+                    leg=.05 if chair else .079
+                    piece(x+a*(b/2-.078),y+v*(t/2-.078),.08,leg,leg,k-.094,'302e2b',False)
+            if b==1.35:piece(x,y,k+.079,b+.08,t+.09,.052,'624128',False)
+        else:
+            piece(x,y,.08,b,t,k,c)
     for sign in [-1,1]:
         # Vestibule, two openings per side, full-height partition.
         edge=w/2
@@ -266,7 +283,7 @@ def room(m,w,d,h,seed,role):
                             piece(cx+dz*2.47,y,.53,.14,3,.61,fabric)
                     elif side>0 and mode==1:
                         furniture(cx,y,1.55,3.7,.91,oak)
-                        piece(cx,y,1,1.72,3.84,.09,'d0cec2')
+                        piece(cx,y,1,1.72,3.84,.09,'ddd6cd')
                         for j in (-1,0,1):
                             furniture(cx-sign*1.44,y+j,.49,.49,.65,trim_color)
                     else:
@@ -288,8 +305,8 @@ def room(m,w,d,h,seed,role):
                     piece(sign*w*.23+k*1.8,y,0,.22,.27,3.65,'3a5272')
                 piece(sign*w*.23,y,3.66,4.1,.35,.15,'edc660')
 
-            piece(sign*w*.24,y,h-.11,1.25,.44,.09,'fff0b4',False)
-    for y in [-d*.3,0,d*.3]:
+            if role in ('warehouse','showroom'):piece(sign*w*.24,y,h-.11,1.25,.44,.09,'fff0b4',False)
+    for y in ([-d*.3,0,d*.3] if role in ('showroom','warehouse') else []):
         piece(0,y,h-.09,.46,1,.08,'fff2cd',False)
 
 def house(x,y,w,d,kind,index,openhouse):
@@ -308,7 +325,12 @@ def house(x,y,w,d,kind,index,openhouse):
     elif index%7==2:color='e3d6bf'
     elif index%9==1:color='ddab87'
     if kind=='warehouse':color=('758198' if index%2 else 'a14428')
+    if kind in ('urban','office'):
+        color=['bb5b39','d8cdb4','e3d6bf','849591',color,'a25842','ddab87'][index%7]
+    if kind=='club' and index%2:color='e5d5b6'
+    if kind=='warehouse' and index%2:color='79868e'
     cube(m,0,0,3,w,d,H,color)
+    frontage(m,w,d,H,kind,index,cube,quad)
     exterior(cube,m,w,d,H,kind,index,openhouse,trim)
     yard(cube,m,w,d,kind,len(blocks))
     if openhouse:
@@ -316,16 +338,23 @@ def house(x,y,w,d,kind,index,openhouse):
         # One closed shell per address. The original interiors start at Z=1000.
         keyint=('int',token%12,token//12)
         ix,iy,iz=-2550+keyint[1]*122,-2510+keyint[2]*124,820
-        interior_origins[keyint]=(ix,iy,iz)
-        interior=meshes[keyint]
-        cube(interior,0,0,2.7,w+.4,d+.4,.3,'b7b8ad')
-        for sign in (-1,1):
-            cube(interior,0,sign*(d/2-.1),3,w,.2,h,'e0dbcc')
-            cube(interior,sign*(w/2-.1),0,3,.2,d-.4,h,'ece2d1')
-        cube(interior,0,0,3+h,w+.2,d+.2,.24,'f5f2e7')
-        room(interior,w,d,h,index,kind)
-        decor(cube,interior,w,d,h,kind,index)
-        finish_room(cube,interior,w,d,h,kind,index)
+        style=token if kind=='villa' else index% (2 if kind=='warehouse' else 5)
+        template=(kind,round(w,6),round(d,6),style)
+        keyint=room_types.setdefault(template,keyint)
+        placements[keyint].append((ix,iy,iz))
+        interior_origins.setdefault(keyint,(ix,iy,iz))
+        if keyint not in room_light:
+            interior=meshes[keyint]
+            cube(interior,0,0,2.7,w+.4,d+.4,.3,'b7b8ad')
+            for sign in (-1,1):
+                cube(interior,0,sign*(d/2-.1),3,w,.2,h,'e0dbcc')
+                cube(interior,sign*(w/2-.1),0,3,.2,d-.4,h,'ece2d1')
+            cube(interior,0,0,3+h,w+.2,d+.2,.24,'f5f2e7')
+            room(interior,w,d,h,index,kind)
+            decor(cube,interior,w,d,h,kind,index)
+            finish_room(cube,interior,w,d,h,kind,index)
+            fittings(interior,w,d,h,kind,index,cube,quad)
+            room_light[keyint]=bake(interior,w,d,h,kind,index)
     if kind not in ('shed','villa','cottage','club'):
         cube(m,0,-d/2-.78,5.92,3.75,1.65,.19,trim,False)
     if openhouse:
@@ -351,7 +380,14 @@ def house(x,y,w,d,kind,index,openhouse):
                     if (side>0)!=bool(axis):a.reverse()
                     if not i and side==-1 and not axis and kind in ('office','urban') and w>=14 and index%3!=1:
                         continue
+                    if i and (index+j)%4==1:tone='97b2ba'
                     quad(m,*a,tone)
+                    if not axis and side==-1 and i>0:
+                        quad(m,(u-1.17,-v-.19,z-.06),(u+1.17,-v-.19,z-.06),
+                             (u+1.17,-v,z-.008),(u-1.17,-v,z-.008),'d7d9d6')
+                        if index%2:
+                            quad(m,(u-.038,-v-.041,z),(u+.038,-v-.041,z),
+                                 (u+.038,-v-.041,z+1.62),(u-.038,-v-.041,z+1.62),'e0dacc')
                     if not axis and (small or not i):
                         # Thin details facing the street only. No collision behind the glazing.
                         def sash(left,right,low,high,off,tone):
@@ -361,7 +397,9 @@ def house(x,y,w,d,kind,index,openhouse):
                         sash(u-1.18,u+1.18,z-.14,z,.08,'e4dcca')
                         sash(u-.04,u+.04,z,z+1.62,.04,'dedbd2')
                         sash(u-1.06,u+1.06,z+1,z+1.09,.05,'dedbd2')
-                    if not axis and i and j%3==index%3 and side==-1:
+                    if (not axis and i and j%3==index%3 and side==-1 and
+                            not (H>10 and kind in ('urban','office') and index%4 in (0,2) and
+                                 abs(u-(w*.5-2.35)*(-1 if index%4==0 else 1))<3.35)):
                         bottom=3+i*h
                         cube(m,u,-v-.48,bottom,2.84,1.03,.16,'878789',False)
                         # Contrasting recessed balcony panels.
@@ -374,7 +412,7 @@ def house(x,y,w,d,kind,index,openhouse):
                             quad(m,(u-1.36,-v-1,bottom+z0),(u+1.36,-v-1,bottom+z0),
                                  (u+1.36,-v-1,bottom+z1),(u-1.36,-v-1,bottom+z1),shade)
     z=3+H
-    cube(m,0,0,z,w+.54,d+.54,.23,'636b75')
+    cube(m,0,0,z,w+.54,d+.54,.23,'474844' if index%2 else '636b75')
     z+=.23
     if kind=='villa':
         villa_roof(cube,quad,face,m,w,d,z,counts['villa'])
@@ -575,7 +613,6 @@ for line,w in centers:
             m=meshes['land',*tile(p.x,p.y)]
             cube(m,p.x,p.y,-7,3.2,3.2,9.8,'8d8e8c')
             counts['piers']+=1
-placements=defaultdict(list)
 from landscape import grow
 grow(globals())
 
@@ -594,11 +631,12 @@ def build():
         name='lx2_'+kind+str(n)
         origin=interior_origins.get(key,((i+.5)*T,(j+.5)*T,3))
         if key in placements:origin=placements[key][0]
-        dff,col,tri,ncol=export(m,name,n,(0,0,3) if kind in ('int','wood') else origin)
-        assert len(dff)<1024*1024 and col
+        dff,col,tri,ncol=export(m,name,n,(0,0,3) if kind in ('int','wood') else origin,room_light.get(key))
+        assert len(dff)<1024*1024 and col,(key,len(dff),len(col))
         dffs[name+'.dff']=dff
+        if kind=='int':room_light.pop(key)
         group='lv2%02d%02d.col'%((i+16)//4,(j+16)//4)
-        if kind=='int':group='lv2i%d%d.col'%(i//3,j//3)
+        if kind=='int':group='lv2i%d%d.col'%(i//2,j//2)
         if kind=='wood':group='lv2woods.col'
         cols[group]+=col
         dist={'land':299,'street':160,'arena':295,'wood':170,'garden':185,'block':295,'int':88}[kind]
@@ -637,7 +675,7 @@ def build():
     for e in entrances:
         e['model']=lookup[e.pop('key')]
         e['exterior']=lookup[e['exterior']]
-    report=dict(counts=counts,models=len(names),archives=len(cols),**totals,peak_dff=max(map(len,dffs.values())),peak_col=max(map(len,cols.values())),spawn=[0,1100,4.1],scale=S)
+    report=dict(interior_models=len(room_types),counts=counts,models=len(names),archives=len(cols),**totals,peak_dff=max(map(len,dffs.values())),peak_col=max(map(len,cols.values())),spawn=[0,1100,4.1],scale=S)
     for file,data in [('world',report),('doors',entrances)]:
         (ROOT/(file+'.json')).write_text(json.dumps(data,indent=2)+'\n',encoding='utf8')
     with (ROOT/'models.csv').open('w',newline='') as f:

@@ -1,4 +1,5 @@
 {
+  "interior_models": 32,
   "counts": {
     "lamps": 948,
     "urban": 216,
@@ -34,14 +35,14 @@
     "grove_trees": 54659,
     "groves": 4969
   },
-  "models": 1420,
-  "archives": 60,
+  "models": 1350,
+  "archives": 66,
   "instances": 6365,
-  "placed_triangles": 3783568,
+  "placed_triangles": 4537154,
   "placed_collision": 584385,
-  "triangles": 1389188,
-  "collision_faces": 205185,
-  "peak_dff": 570337,
+  "triangles": 1666650,
+  "collision_faces": 180961,
+  "peak_dff": 974055,
   "peak_col": 223556,
   "spawn": [
     0,

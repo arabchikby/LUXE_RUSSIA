@@ -13,7 +13,7 @@ def nums(*args):
 def floats(*args):
     return pack('<'+'f'*len(args), *args)
 
-def export(mesh, name, model_id, origin):
+def export(mesh, name, model_id, origin, prelight=None):
     vertices, faces, cv, cf = {}, [], {}, []
     materials={}
     for tri, rgb, surface in mesh:
@@ -30,10 +30,8 @@ def export(mesh, name, model_id, origin):
             indices=[]
             for p,uv in zip(local,uvs):
                 value=color
-                if name.startswith('lx2_int'):
-                    z=p[2]/128
-                    f=.80+.2*min(1,max(0,z/1.15))
-                    value=tuple(round(ch*f) for ch in color)
+                if prelight:
+                    value=prelight(p,color,getattr(rgb,'key',''))
                 elif name.startswith('lx2_block') and p[2]<110:
                     value=tuple(round(ch*.78) for ch in color)
                 indices.append(vertices.setdefault((p,value,uv),len(vertices)))

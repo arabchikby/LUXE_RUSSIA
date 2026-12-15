@@ -1,4 +1,10 @@
 {
+  "CJ_WOOD1": {
+    "height": "64",
+    "img": "a55093fd",
+    "mipmode": "0",
+    "width": "64"
+  },
   "FLOOR1": {
     "height": "1024",
     "img": "6fde15c9",
@@ -14,6 +20,11 @@
     "img": "fe1229b",
     "width": "512"
   },
+  "GB_Ramirez_floor01": {
+    "height": "256",
+    "img": "c5c9166a",
+    "width": "256"
+  },
   "Grass_128HV": {
     "height": "1024",
     "img": "f71294fb",
@@ -25,6 +36,11 @@
     "mipmode": "0",
     "width": "256"
   },
+  "MetalRollup": {
+    "height": "512",
+    "img": "1419580b",
+    "width": "512"
+  },
   "Plasterblu": {
     "height": "512",
     "img": "71c80849",
@@ -35,11 +51,26 @@
     "img": "571ba21b",
     "width": "1024"
   },
+  "RoofingInside": {
+    "height": "1024",
+    "img": "9f682760",
+    "width": "1024"
+  },
   "TREEC": {
     "alphamode": "1",
     "height": "1024",
     "img": "5bd7c0cb",
     "width": "512"
+  },
+  "TilesPlain": {
+    "height": "512",
+    "img": "6fd9830c",
+    "width": "512"
+  },
+  "WoodPlank": {
+    "height": "1024",
+    "img": "83123907",
+    "width": "1024"
   },
   "am_ap_concreteslabs": {
     "height": "512",
@@ -67,11 +98,26 @@
     "img": "8bd453aa",
     "width": "512"
   },
+  "bricks": {
+    "height": "512",
+    "img": "15a868f7",
+    "width": "512"
+  },
+  "carpetdfs": {
+    "height": "512",
+    "img": "e0335d2c",
+    "width": "512"
+  },
   "concrete_3": {
     "height": "128",
     "img": "b7ce7dec",
     "mipmode": "0",
     "width": "128"
+  },
+  "door_main": {
+    "height": "2048",
+    "img": "2b6558fd",
+    "width": "1024"
   },
   "door_wood_room": {
     "height": "256",
@@ -83,6 +129,11 @@
     "alphamode": "1",
     "height": "512",
     "img": "778969b4",
+    "width": "512"
+  },
+  "fabric_4": {
+    "height": "512",
+    "img": "2a1acd55",
     "width": "512"
   },
   "fabric_6": {
@@ -103,9 +154,25 @@
     "mipmode": "0",
     "width": "128"
   },
+  "glassdoor": {
+    "height": "512",
+    "img": "896a2184",
+    "width": "512"
+  },
+  "granite": {
+    "alphamode": "1",
+    "height": "128",
+    "img": "67c688f5",
+    "width": "256"
+  },
   "grass_tile": {
     "height": "512",
     "img": "32014821",
+    "width": "512"
+  },
+  "gz_dlc_aph2_floor_wood": {
+    "height": "512",
+    "img": "1d27b64e",
     "width": "512"
   },
   "htswood_d": {
@@ -118,10 +185,27 @@
     "img": "46a63b37",
     "width": "512"
   },
+  "kitchen": {
+    "alphamode": "1",
+    "height": "256",
+    "img": "36448c68",
+    "width": "256"
+  },
   "leather_white": {
     "height": "256",
     "img": "907589ce",
     "width": "256"
+  },
+  "mc_tf_panelwall2": {
+    "height": "512",
+    "img": "514f4617",
+    "width": "512"
+  },
+  "mp_furn_floor": {
+    "height": "64",
+    "img": "c9b3c7f1",
+    "mipmode": "0",
+    "width": "64"
   },
   "newtreeleaves128": {
     "alphamode": "1",
@@ -133,6 +217,16 @@
     "height": "128",
     "img": "2e9b1b64",
     "mipmode": "0",
+    "width": "256"
+  },
+  "okno_2": {
+    "height": "512",
+    "img": "e95faa8f",
+    "width": "512"
+  },
+  "parket2": {
+    "height": "256",
+    "img": "ed26d97",
     "width": "256"
   },
   "roof_schiffer_01": {
@@ -178,6 +272,12 @@
     "mipmode": "0",
     "width": "128"
   },
+  "trees_wall_02": {
+    "alphamode": "1",
+    "height": "256",
+    "img": "1d395095",
+    "width": "512"
+  },
   "wall_02": {
     "height": "256",
     "img": "85d0aa0",
@@ -200,9 +300,31 @@
     "img": "5b844bc9",
     "width": "256"
   },
+  "wall_white": {
+    "height": "1024",
+    "img": "b4910319",
+    "width": "1024"
+  },
   "wood_house_bl": {
     "height": "128",
     "img": "a30b9a8b",
+    "mipmode": "0",
+    "width": "128"
+  },
+  "woodfk": {
+    "height": "512",
+    "img": "320634d",
+    "width": "512"
+  },
+  "ws_rooftarmac1": {
+    "height": "256",
+    "img": "d7d9cf82",
+    "mipmode": "0",
+    "width": "256"
+  },
+  "ws_stationfloor": {
+    "height": "128",
+    "img": "67305d89",
     "mipmode": "0",
     "width": "128"
   },

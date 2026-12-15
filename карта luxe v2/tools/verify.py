@@ -32,13 +32,14 @@ for f in base.rglob('*.IPL'):
             locations[row[1]].append(position)
             if row[1].startswith('lx2_wood'):
                 assert position[2]==3 and abs(position[0])<3000 and abs(position[1])<3000
+            elif row[1].startswith('lx2_int'):assert position[2]==820 and f.name=='V2.IPL'
             else:assert position==tuple(float(x[k]) for k in 'xyz')
             assert row[6:]==['0','0','0','1','-1']
             instances.append(row[1])
 assert len(instances)==world['instances'] and set(instances)==set(records)
 for name,coords in locations.items():
     assert len(set(coords))==len(coords)
-    assert len(coords)==1 or name.startswith('lx2_wood')
+    assert len(coords)==1 or name.startswith(('lx2_wood','lx2_int'))
     assert tuple(float(records[name][k]) for k in 'xyz') in coords
 assert sum(len(p) for n,p in locations.items() if n.startswith('lx2_wood'))==world['counts']['groves']
 assert len({int(r['id']) for r in records.values()})==len(records)
@@ -147,7 +148,9 @@ for l,w in centers:
 print('Lane samples',both)
 inside_ft=STRtree(insidefloor)
 inside_wt=STRtree(insidewalls)
-assert len(set(d['model'] for d in doors))==len(doors)
+assert len(set(d['model'] for d in doors))==world['interior_models']
+assert len({tuple(d['center']) for d in doors})==len(doors)
+assert sum(len(p) for n,p in locations.items() if n.startswith('lx2_int'))==len(doors)
 for door in doors:
     a,b=door['door'][:2],door['inside'][:2]
     test(Point(a),.55)
@@ -157,6 +160,17 @@ for door in doors:
     assert len(inside_ft.query(Point(b),predicate='intersects'))
     assert len(inside_ft.query(Point(door['center'][:2]),predicate='intersects'))
     assert not len(inside_wt.query(LineString([b,door['center'][:2]]),predicate='dwithin',distance=.55)),door
+    # Follow the hall through the four doorways with a 90 cm clear walking width.
+    if door['rooms']==4:
+        x,y=door['center'][:2]
+        depth=(y-b[1]+2)*2
+        for side in [-1,1]:
+            for sign in [-1,1]:
+                target=y+side*depth*.26
+                passage=LineString([(x,y),(x,target),(x+sign*2.63,target)])
+                assert not len(inside_wt.query(passage,predicate='dwithin',distance=.45)),(door,side,sign)
+                assert len(inside_ft.query(Point(x+sign*2.63,target),predicate='intersects'))
+print('Hallway and side room access',sum(4 for door in doors if door['rooms']==4))
 catalog=json.loads((ROOT/'textures.json').read_text())
 assert textures<=set(catalog),textures-set(catalog)
 print('Textures',len(textures),sorted(textures))
@@ -172,7 +186,8 @@ for row,door in zip(rows,doors):
     assert math.dist(door['outside_center'],door['door'])>2.5
     point=Point(door['inside'][:2])
     assert all(math.dist(door['inside'],d['inside'])>10 for d in doors if d is not door)
-    assert math.dist(point.coords[0],(float(records[door['model']]['x']),float(records[door['model']]['y'])))<25
+    assert (*door['center'][:2],820) in locations[door['model']]
+    assert math.dist(point.coords[0],door['center'][:2])<25
 print('All portal destinations matched')
 
 test(Point(world['spawn'][:2]),.55)

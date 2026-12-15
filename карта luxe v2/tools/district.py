@@ -95,8 +95,7 @@ def decor(cube,m,w,d,h,kind,n):
             p(s*w*.265,side*.12,1.23,1.95,.045,1.22,'473a35')
             p(s*w*.265,side*.154,1.3,1.78,.025,1.08,['b9915e','698c96','b4a38c'][(s+side+n)%3])
             p(s*w*.265,side*.17,1.33,1.74,.015,.32,'48595d')
-            p(s*w*.255,side*d*.27,h-.4,.09,.09,.35,'463d39')
-            p(s*w*.255,side*d*.27,h-.52,.78,.78,.16,'ffdb98')
+
         # Kitchen backsplash, articulated handles and splash of warm task lighting.
         if (n%2+(s>0))%2:
             for j in range(5):
@@ -262,8 +261,8 @@ def finish_room(cube,m,w,d,h,kind,n):
                 if side<0 and (n%2+(sign>0))%2==0:
                     for arm in (-1,1):
                         for i in [-1,0,1]:
-                            p(cx+arm*2,y+i,.55,.91,.94,.15,'95827a')
-                            p(cx+arm*2.31,y+i,.7,.23,.83,.56,'f4eade' if i else 'ad713c')
+                            p(cx+arm*2,y+i,.55,.91,.94,.105,'95827a')
+                            p(cx+arm*2.31,y+i,.69,.19,.79,.42,'f4eade' if i else 'ad713c')
                         for i in [-1,1]:
                             p(cx+arm*2,y+i*1.43,.52,1.1,.17,.42,'95827a')
                     p(cx,y,.53,1.43,2.55,.095,'f5ede1')
@@ -272,11 +271,12 @@ def finish_room(cube,m,w,d,h,kind,n):
                     p(cx,y-.65,.63,.21,.21,.46,'78958b')
                 elif side>0 and (n%2+(sign>0))%2:
                     # Extractor hood, island surface, hob and pendant trio.
-                    p(cx,y,1.1,1,1.44,.05,'1d2629')
+                    p(cx,y,1.113,1,1.44,.037,'1d2629')
                     for j in (-1,0,1):
                         p(cx,y+j,2.46,.045,.045,1.05,'443b36')
-                        p(cx,y+j,2.24,.32,.32,.26,'bf865a')
-                        p(cx,y+j,2.19,.28,.28,.06,'ffe2a0')
+                        from architecture import lathe
+                        lathe(m,cx,y+j,5.19,[(.25,0),(.25,.054),(.06,.249),(.045,.29),(0,.29)],'714f35')
+                        lathe(m,cx,y+j,5.19,[(0,-.034),(.24,0)],'ffe2a0')
                     p(sign*(w/2-1.8),y-.89,1.1,.055,.055,.41,'bcbabe')
                     p(sign*(w/2-1.63),y-.89,1.49,.39,.055,.055,'bcbabe')
                 elif side<0:
