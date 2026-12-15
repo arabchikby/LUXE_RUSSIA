@@ -37,6 +37,7 @@ def streams(key):
     for name,start,n,_ in entries(data):
         yield name.decode(),data[start*2048:(start+n)*2048]
 graphics={}
+textures=set()
 for filename,b in streams('luxe2.img'):
     name=filename[:-4]
     size=struct.unpack_from('<I',b,4)[0]+12
@@ -46,6 +47,11 @@ for filename,b in streams('luxe2.img'):
     cl=rw.clumps[0]
     assert len(cl.atomic_list)==len(cl.geometry_list)==len(cl.frame_list)==1
     g=cl.geometry_list[0]
+    assert len(g.uv_layers)==1 and len(g.uv_layers[0])==len(g.vertices)
+    assert all(math.isfinite(v) for uv in g.uv_layers[0] for v in uv)
+    assert all(0<=t.material<len(g.materials) for t in g.triangles)
+    for mat in g.materials:
+        if mat.textures:textures.add(mat.textures[0].name)
     assert len(g.triangles)==int(records[name]['faces'])
     assert len(g.vertices)==len(g.prelit_colors)
     assert all(0<=min(t.a,t.b,t.c) and max(t.a,t.b,t.c)<len(g.vertices) for t in g.triangles)
@@ -54,6 +60,8 @@ print('DFF readback',len(graphics),flush=True)
 collisions={}
 floor=[]
 walls=[]
+insidefloor=[]
+insidewalls=[]
 for filename,b in streams('luxe2col.img'):
     z=col.coll()
     z.load_memory(b)
@@ -70,6 +78,14 @@ for filename,b in streams('luxe2col.img'):
             a,c,d=v[t.a],v[t.c],v[t.b]
             lo=min(a[2],c[2],d[2])
             hi=max(a[2],c[2],d[2])
+            if name.startswith('lx2_int'):
+                if lo==hi==820:
+                    p=Polygon([a[:2],c[:2],d[:2]])
+                    assert p.exterior.is_ccw
+                    insidefloor.append(p)
+                if lo<822.35 and hi>820.18:
+                    insidewalls.append(LineString([a[:2],c[:2],d[:2],a[:2]]))
+                continue
             if lo==hi==3 and name.startswith('lx2_land'):
                 poly=Polygon([a[:2],c[:2],d[:2]])
                 assert poly.exterior.is_ccw
@@ -84,15 +100,60 @@ def test(p,radius):
     assert len(ft.query(p,predicate='intersects')),('no floor',p)
     assert not len(wt.query(p,predicate='dwithin',distance=radius)),('blocked',p)
 samples=0
+both=0
 for l,w in centers:
     for j in range(math.ceil(l.length/2)+1):
         test(l.interpolate(j*2),1.25)
         samples+=1
+        if w>=9 and j>1 and 2*j<l.length-2:
+            a,b=l.interpolate(j*2-.4),l.interpolate(j*2+.4)
+            dx,dy=b.x-a.x,b.y-a.y
+            q=math.hypot(dx,dy)
+            if q<.1:continue
+            p=l.interpolate(j*2)
+            for direction in (-1,1):
+                offset=min(3,w*.24)*direction
+                test(Point(p.x-offset*dy/q,p.y+offset*dx/q),1.18)
+                both+=1
+print('Lane samples',both)
+inside_ft=STRtree(insidefloor)
+inside_wt=STRtree(insidewalls)
+assert len(set(d['model'] for d in doors))==len(doors)
 for door in doors:
     a,b=door['door'][:2],door['inside'][:2]
     test(Point(a),.55)
-    test(Point(b),.55)
-    assert not len(wt.query(LineString([a,b]),predicate='dwithin',distance=.55)),door
+    assert int(records[door['exterior']]['sector'])!=8
+    assert int(records[door['model']]['sector'])==8
+    assert door['inside'][2]>800 and door['door'][2]<10
+    assert len(inside_ft.query(Point(b),predicate='intersects'))
+    assert len(inside_ft.query(Point(door['center'][:2]),predicate='intersects'))
+    assert not len(inside_wt.query(LineString([b,door['center'][:2]]),predicate='dwithin',distance=.55)),door
+catalog=json.loads((ROOT/'textures.json').read_text())
+assert textures<=set(catalog),textures-set(catalog)
+print('Textures',len(textures),sorted(textures))
+# Compare every scripted transition and every coordinate after Pawn rounding.
+import re
+script=(ROOT/'server/luxe_v2.pwn').read_text(encoding='ascii')
+rows=re.findall(r'^    [{]([-., 0-9]+)[}]',script,re.M)
+assert len(rows)==len(doors)==world['counts']['paths']
+for row,door in zip(rows,doors):
+    values=[float(v) for v in row.split(',')]
+    coords=[*door['door'],*door['inside'],door['angle']]
+    assert len(values)==7 and all(abs(a-b)<.0001 for a,b in zip(values,coords))
+    assert math.dist(door['outside_center'],door['door'])>2.5
+    point=Point(door['inside'][:2])
+    assert all(math.dist(door['inside'],d['inside'])>10 for d in doors if d is not door)
+    assert math.dist(point.coords[0],(float(records[door['model']]['x']),float(records[door['model']]['y'])))<25
+print('All portal destinations matched')
+
 test(Point(world['spawn'][:2]),.55)
+from plan import world as xy
+square=Point(xy(786,497))
+test(square,120)
+for row in base.glob('luxe*.IPL'):
+    for entry in lines(row):
+        if not entry[1].startswith('lx2_'):
+            assert square.distance(Point(float(entry[3]),float(entry[4])))>120
+print('Central plaza clear to 120 m')
 print('Road stations',samples,'doorways',len(doors),'spawn OK')
 print('Triangles',sum(graphics.values()),'collision',sum(collisions.values()))

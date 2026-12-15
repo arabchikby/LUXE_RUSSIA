@@ -12,3 +12,6 @@ base/** -whitespace
 files/** whitespace=cr-at-eol
 *.csv whitespace=cr-at-eol
 files/data/maps/TETRTALA/int/I* -whitespace
+*.amx binary
+*.pwn text eol=lf
+*.cjs text eol=lf

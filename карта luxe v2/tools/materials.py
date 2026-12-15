@@ -1,0 +1,65 @@
+"""Names from the v1.0 Android gta3 texture database. Periods in metres."""
+TABLE={}
+def material(name,period,colors,base='ffffff',gain=.25):
+    for c in colors.split():
+        TABLE[c]=(name,period,bytes.fromhex(base),gain)
+
+material('grass_tile',9,'758658','f6f8db',0)
+material('Grass_128HV',10,'66804c 498451 428653 498969','dcf4da',.14)
+material('asf2',11.5,'494e55 62656a','b9bdc4',.04)
+material('FloorsR77',3,'aca99e ada696 aeaaa3 c5bba3 c7bca6','efeee8',.04)
+material('FLOOR1',3.2,'b6b3a7','f6f5ef',.08)
+material('im_concrete17',6,'939798 8d8e8c 827766 796e5c 8d9299','d3d4d6')
+material('wall_bricks02',5,'a25842 b28f72 a28878 985037')
+material('brick_white',3,'cdaf89 d0c2b4 b8bfb6 e1cead b4c0c7 d9ae73 d9d4c5','fffaf8',.63)
+material('siding_brown',2.6,'ad8051','ffead9',0)
+material('wall_clean',4,'b5b6b7','fffefa',0)
+material('swnjrooftop1',6,'636b75')
+material('roof_schiffer_01',4,'697482 824e43 56656b','ffffff',.53)
+material('Roofing',3.2,'758198')
+material('bark1',2,'72563b','c6b094')
+material('htswood_d',2.5,'a97c52 80553f b49572 876b50 9a6846 905c3a 865437 a76f40 c7aa87','fff6ed',.24)
+material('LOVE_woodfloor',4.5,'e3b389','e8ceae',.15)
+material('am_ap_concreteslabs',4,'808388','e4e5e0')
+material('FloorsR27',2.7,'667d9c')
+material('ws_white_wall1',3,'e0dbcc ece2d1 decfbe d6ddd8','fff8ee',.49)
+material('fabric_6',1.5,'b79070 7a7e76 577179 b5a488','ffe2cb',.3)
+material('okno_1',0,'425765 55707b 677f8b ccb885','bcd2e1',.45)
+material('door_wood_room',0,'b07044','fff4e5',.09)
+material('wall_fabric',1.5,'397880 865353 657694 4d7452 ad713c f4eade 95827a','fff8e6',.88)
+material('wood_house_bl',3.1,'647ba3')
+material('Plasterblu',4,'387575','ecffee')
+material('wall_02',4,'a14428')
+material('concrete_3',4,'c4bca1 b7b8ad')
+material('garplaster',5,'e3d6bf ddab87','fff7e8',.62)
+material('htswood_d',3,'744833')
+material('leather_white',1.2,'e7ded4 fcfaf2','fff9eb',.42)
+material('tree_branches44',0,'cfe9a3 b3d998 9ab993','f0f6da',.52)
+material('birch',0,'e2e6ac','dde9c4',.38)
+class Tint(tuple):
+    pass
+
+def rgb(c,k=1):
+    key=c.lstrip('#').lower() if isinstance(c,str) else getattr(c,'key','')
+    source=bytes.fromhex(key) if isinstance(c,str) else c
+    ret=Tint(min(255,round(v*k)) for v in source)
+    ret.key=key
+    return ret
+
+def uv_material(tri,tint):
+    info=TABLE.get(getattr(tint,'key',''))
+    if not info:return '',tuple(tint),[(0.,0.)]*3
+    name,period,base,gain=info
+    colors=tuple(round(b*(1-gain)+gain*v) for v,b in zip(tint,base))
+    p,q,r=tri
+    u,v=[[t[i]-p[i] for i in range(3)] for t in (q,r)]
+    n=[u[i-2]*v[i-1]-u[i-1]*v[i-2] for i in range(3)]
+    axis=max(range(3),key=lambda i:abs(n[i]))
+    a,b=[(1,2),(0,2),(0,1)][axis]
+    if period:
+        return name,colors,[(p[a]/period,-p[b]/period) for p in tri]
+    if axis==2:return '',tuple(tint),[(0.,0.)]*3
+    x,y=[min(t[j] for t in tri) for j in (a,b)]
+    w,h=[max(t[j] for t in tri)-lo for j,lo in [(a,x),(b,y)]]
+    if min(w,h)<.25:return '',tuple(tint),[(0.,0.)]*3
+    return name,colors,[((p[a]-x)/w,1-(p[b]-y)/h) for p in tri]

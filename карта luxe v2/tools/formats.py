@@ -1,6 +1,7 @@
 """RenderWare 3.6, COL3 and sector aligned VER2 streams, little endian."""
 from struct import pack
 import math
+from materials import uv_material
 from pathlib import Path
 
 def rw(tag, payload=b''):
@@ -14,6 +15,7 @@ def floats(*args):
 
 def export(mesh, name, model_id, origin):
     vertices, faces, cv, cf = {}, [], {}, []
+    materials={}
     for tri, rgb, surface in mesh:
         local = [tuple(round((x-y)*128) for x,y in zip(p,origin)) for p in tri]
         a,b,c = local
@@ -21,25 +23,46 @@ def export(mesh, name, model_id, origin):
         if not any(u[i]*v[i-1] != u[i-1]*v[i] for i in range(3)):
             continue
         if rgb:
-            faces.append(tuple(vertices.setdefault((p,rgb),len(vertices)) for p in local))
+            texture,color,uvs=uv_material(tri,rgb)
+            idx=materials.setdefault(texture,len(materials))
+            # Per-vertex contact shading for prelit mobile geometry. Shared ground
+            # tiles use identical colour on both sides of sector boundaries.
+            indices=[]
+            for p,uv in zip(local,uvs):
+                value=color
+                if name.startswith('lx2_int'):
+                    z=p[2]/128
+                    f=.80+.2*min(1,max(0,z/1.15))
+                    value=tuple(round(ch*f) for ch in color)
+                elif name.startswith('lx2_block') and p[2]<110:
+                    value=tuple(round(ch*.78) for ch in color)
+                indices.append(vertices.setdefault((p,value,uv),len(vertices)))
+            faces.append((*indices,idx))
         if surface is not None:
             i,j,k = [cv.setdefault(p,len(cv)) for p in local]
             cf.append(pack('<HHHBB',i,k,j,surface,0x98))
     assert 0<len(vertices)<65535 and len(cv)<65535 and len(cf)<65535
-    xyz = [tuple(x/128 for x in p) for p,rgb in vertices]
+    xyz = [tuple(x/128 for x in p) for p,rgb,uv in vertices]
     lo,hi = [tuple(f(a) for a in zip(*xyz)) for f in (min,max)]
     center = [(a+b)/2 for a,b in zip(lo,hi)]
     radius = math.dist(lo,hi)/2+.02
     sphere = floats(*center,radius)
     ext = rw(3)
     frame = rw(14,rw(1,nums(1)+floats(1,0,0,0,1,0,0,0,1,0,0,0)+nums(0xffffffff,0))+rw(3,rw(0x253f2fe,name.encode())))
-    mat = rw(7,rw(1,nums(0,0xffffffff,0,0)+floats(1,0,1))+ext)
-    matlist = rw(8,rw(1,nums(1,0xffffffff))+mat)
-    colours = b''.join(bytes((*rgb,255)) for p,rgb in vertices)
-    triangles = b''.join(pack('<4H',b,a,0,c) for a,b,c in faces)
-    geom = nums(0x4a,len(faces),len(vertices),1)+colours+triangles+sphere+nums(1,0)+b''.join(floats(*p) for p in xyz)
-    n = 3*len(faces)
-    binmesh = rw(0x50e,nums(0,1,n,n,0)+b''.join(nums(*f) for f in faces))
+    def string(x):
+        b=x.encode()+bytes(1)
+        return rw(2,b+bytes(-len(b)%4))
+    def material(tex):
+        texture=rw(6,rw(1,nums(0x1106))+string(tex)+string('')+ext) if tex else b''
+        return rw(7,rw(1,nums(0,0xffffffff,0,int(bool(tex)))+floats(1,0,1))+texture+ext)
+    matlist=rw(8,rw(1,nums(len(materials),*([0xffffffff]*len(materials))))+b''.join(material(t) for t in materials))
+    colours=b''.join(bytes((*rgb,255)) for p,rgb,uv in vertices)
+    uvdata=b''.join(floats(*uv) for p,rgb,uv in vertices)
+    triangles=b''.join(pack('<4H',b,a,mid,c) for a,b,c,mid in faces)
+    geom=nums(0x1004e,len(faces),len(vertices),1)+colours+uvdata+triangles+sphere+nums(1,0)+b''.join(floats(*p) for p in xyz)
+    splits=[bytearray() for t in materials]
+    for a,b,c,mid in faces:splits[mid].extend(nums(a,b,c))
+    binmesh=rw(0x50e,nums(0,len(splits),3*len(faces))+b''.join(nums(len(part)//4,i)+part for i,part in enumerate(splits)))
     geolist = rw(26,rw(1,nums(1))+rw(15,rw(1,geom)+matlist+rw(3,binmesh)))
     atomic = rw(20,rw(1,nums(0,0,5,0))+ext)
     dff = rw(16,rw(1,nums(1,0,0))+frame+geolist+atomic+ext)
