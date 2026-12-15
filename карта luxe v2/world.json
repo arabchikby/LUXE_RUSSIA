@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "lamps": 948,
+    "urban": 141,
+    "office": 15,
+    "cottage": 35,
+    "shed": 43,
+    "villa": 8,
+    "warehouse": 40,
+    "showroom": 2,
+    "club": 17,
+    "paths": 102,
+    "benches": 34,
+    "containers": 105,
+    "trees": 5421,
+    "piers": 47
+  },
+  "models": 1389,
+  "archives": 47,
+  "triangles": 413500,
+  "collision_faces": 130317,
+  "peak_dff": 284467,
+  "peak_col": 115620,
+  "spawn": [
+    0,
+    1100,
+    4.1
+  ],
+  "scale": 3.816793893129771
+}

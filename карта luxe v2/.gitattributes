@@ -1,0 +1,14 @@
+files/** -text
+base/** -text
+*.img binary
+*.zip binary
+*.png binary
+*.csv -text
+*.py text eol=lf
+*.svg text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+base/** -whitespace
+files/** whitespace=cr-at-eol
+*.csv whitespace=cr-at-eol
+files/data/maps/TETRTALA/int/I* -whitespace

@@ -1,0 +1,89 @@
+#by tetrtala
+
+objs
+#ДПС
+19780, dp_inter01, dp_inter, 150,0
+19781, dp_inter02, dp_inter, 150,0
+19782, dp_inter03, dp_inter, 150,0
+19783, dp_inter04, dp_inter, 150,0
+19784, dp_inter05, dp_inter, 150,0
+19785, dp_inter06, dp_inter, 150,0
+19792, dp_inter07, dp_inter, 150,0
+19797, dp_inter08, dp_inter, 150,0
+19801, dp_inter09, dp_inter, 150, 2097284
+19803, dp_inter10, dp_inter, 150,0
+19804, dp_inter11, dp_inter, 150,0
+19806, dp_inter12, dp_inter, 150,0
+19807, dp_inter13, dp_inter, 150,0
+19813, dp_inter14, dp_inter, 150,0
+19814, dp_inter15, dp_inter, 150,0
+19818, dps_obj01, dps_int_obj, 150,0
+19819, dps_obj02, dps_int_obj, 150,0
+19836, dps_obj03, dps_int_obj, 150,0
+19837, dps_obj04, dps_int_obj, 150,0
+19838, dps_obj05, dps_int_obj, 150,0
+19839, dps_obj06, dps_int_obj, 150,0
+19840, dps_obj07, dps_int_obj, 150,0
+19841, dps_obj08, dps_int_obj, 150,0
+19842, dps_obj09, dps_int_obj, 150,0
+19882, dps_obj10, dps_int_obj, 150,0
+19883, dps_obj11, dps_int_obj, 150,0
+
+#PPS
+19579, patrul01, patrul_int, 150,0
+19580, patrul02, patrul_int, 150,0
+19581, patrul03, patrul_int, 150,0
+19582, patrul04, patrul_int, 150,0
+19583, patrul05, patrul_int, 150,0
+19584, patrul06, patrul_int, 150,0
+19585, patrul07, patrul_int, 150,0
+19586, patrul08, patrul_int, 150,0
+19590, patrul09, patrul_int, 150,0
+19591, patrul10, patrul_int, 150,0
+19592, patrul11, patrul_int, 150,0
+19605, patrul12, patrul_int, 150,0
+19606, patrul13, patrul_int, 150,0
+19607, patrul14, patrul_int, 150, 2097284
+19610, patrul15, patrul_int, 150,0
+19611, patrul16, patrul_int, 150,0
+19612, patrul17, patrul_int, 150,0
+19613, patrul18, patrul_int, 150,0
+19614, patrul19, patrul_int, 150,0
+19615, patrul20, patrul_int, 150,0
+19616, patrul21, patrul_int, 150,0
+19617, patrul22, patrul_int, 150,0
+19620, patrul23, patrul_int, 150,0
+19621, patrul24, patrul_int, 150,0
+19622, patrul_o01, patrul_obj, 150,0
+19623, patrul_o02, patrul_obj, 150,0
+19624, patrul_o03, patrul_obj, 150,0
+19625, patrul_o04, patrul_obj, 150,0
+19626, patrul_o05, patrul_obj, 150,0
+19627, patrul_o06, patrul_obj, 150,0
+19630, patrul_o07, patrul_obj, 150,0
+19631, patrul_o08, patrul_obj, 150,0
+19773, patrul_o09, patrul_obj, 150,0
+19774, patrul_o10, patrul_obj, 150,0
+19775, patrul_o11, patrul_obj, 150,0
+19776, patrul_o12, patrul_obj, 150,0
+19777, patrul_o13, patrul_obj, 150,2138244
+19778, patrul_o14, patrul_obj, 150,0
+19779, patrul_o15, patrul_obj, 150,0
+
+#VOENKOM
+19300, vkm_int01, vkm_int, 150,0
+19305, vkm_int02, vkm_int, 150,0
+19306, vkm_int03, vkm_int, 150,0
+19307, vkm_int04, vkm_int, 150,0
+19308, vkm_int05, vkm_int, 150,0
+19309, vkm_int06, vkm_int, 150,0
+19310, vkm_int07, vkm_int, 150,0
+19311, vkm_int08, vkm_int, 150,0
+19314, vkm_int09, vkm_int, 150,0
+19317, vkm_int10, vkm_int, 150,0
+19318, vkm_int11, vkm_int, 150,0
+19319, vkm_int12, vkm_int, 150,0
+19326, vkm_int13, vkm_int, 150,0
+19327, vkm_int015, vkm_int, 150,0
+
+end
