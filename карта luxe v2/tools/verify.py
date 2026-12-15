@@ -51,7 +51,8 @@ def streams(key):
         yield name.decode(),data[start*2048:(start+n)*2048]
 graphics={}
 textures=set()
-for filename,b in streams('luxe2.img'):
+from itertools import chain
+for filename,b in chain(streams('luxe2.img'),streams('luxe2veg.img')):
     name=filename[:-4]
     size=struct.unpack_from('<I',b,4)[0]+12
     assert size==int(records[name]['dff_bytes'])
@@ -154,6 +155,22 @@ assert sum(len(p) for n,p in locations.items() if n.startswith('lx2_int'))==len(
 for door in doors:
     a,b=door['door'][:2],door['inside'][:2]
     test(Point(a),.55)
+    if 'organization' in door:
+        # Check the reception counter and both side aisles in the decoded interior COL.
+        x,y=door['center'][:2]
+        offset={'press':-1.0,'bank':1.55}.get(door['kind'],0)
+        for side in (-1,1):
+            aisle=x+(12.02 if door['kind']=='rescue' else 9.53)*side
+            path=LineString([b,(x,y+1.64),(x,y+offset),(aisle,y+offset),(aisle,y+4.34)])
+            hits=inside_wt.query(path,predicate='dwithin',distance=.46)
+            assert not len(hits),(door['kind'],side,[insidewalls[h].bounds for h in hits[:4]])
+            for i in range(48):
+                assert len(inside_ft.query(path.interpolate(i/47,normalized=True),predicate='intersects'))
+        for start,end,radius in [(door['approach'],door['door'],1.02),*((s,t,1.55) for s,t in door['drives'])]:
+            path=LineString([start[:2],end[:2]])
+            assert road.covers(Point(start[:2])),door
+            assert not len(wt.query(path,predicate='dwithin',distance=radius)),(door['kind'],start)
+            for i in range(30):test(path.interpolate(i/29,normalized=True),radius)
     assert int(records[door['exterior']]['sector'])!=8
     assert int(records[door['model']]['sector'])==8
     assert door['inside'][2]>800 and door['door'][2]<10
@@ -170,6 +187,8 @@ for door in doors:
                 passage=LineString([(x,y),(x,target),(x+sign*2.63,target)])
                 assert not len(inside_wt.query(passage,predicate='dwithin',distance=.45)),(door,side,sign)
                 assert len(inside_ft.query(Point(x+sign*2.63,target),predicate='intersects'))
+assert len(set(d['organization'] for d in doors if 'organization' in d))==stats['organizations']==8
+print('Civic facilities with pedestrian routes and twin driveways',stats['organizations'])
 print('Hallway and side room access',sum(4 for door in doors if door['rooms']==4))
 catalog=json.loads((ROOT/'textures.json').read_text())
 assert textures<=set(catalog),textures-set(catalog)

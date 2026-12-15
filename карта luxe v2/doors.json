@@ -24,7 +24,7 @@
     "angle": 270,
     "exterior": "lx2_block5038",
     "rooms": 4,
-    "model": "lx2_int5501"
+    "model": "lx2_int5506"
   },
   {
     "kind": "cottage",
@@ -51,7 +51,7 @@
     "angle": 180,
     "exterior": "lx2_block5038",
     "rooms": 4,
-    "model": "lx2_int5505"
+    "model": "lx2_int5511"
   },
   {
     "kind": "cottage",
@@ -78,7 +78,7 @@
     "angle": 180,
     "exterior": "lx2_block5042",
     "rooms": 4,
-    "model": "lx2_int5508"
+    "model": "lx2_int5515"
   },
   {
     "kind": "cottage",
@@ -105,7 +105,7 @@
     "angle": 90,
     "exterior": "lx2_block5049",
     "rooms": 4,
-    "model": "lx2_int5512"
+    "model": "lx2_int5520"
   },
   {
     "kind": "cottage",
@@ -132,92 +132,92 @@
     "angle": 270,
     "exterior": "lx2_block5061",
     "rooms": 4,
+    "model": "lx2_int5524"
+  },
+  {
+    "kind": "cottage",
+    "door": [
+      -196.5648854961832,
+      -1432.1641221374048,
+      4
+    ],
+    "outside_center": [
+      -196.5648854961832,
+      -1423.6641221374048,
+      4
+    ],
+    "inside": [
+      -1940,
+      -2514.5,
+      821.08
+    ],
+    "center": [
+      -1940,
+      -2510,
+      821.08
+    ],
+    "angle": 180,
+    "exterior": "lx2_block5073",
+    "rooms": 4,
+    "model": "lx2_int5529"
+  },
+  {
+    "kind": "cottage",
+    "door": [
+      -70.61068702290076,
+      -1416.8969465648856,
+      4
+    ],
+    "outside_center": [
+      -70.61068702290076,
+      -1408.3969465648856,
+      4
+    ],
+    "inside": [
+      -1818,
+      -2514.5,
+      821.08
+    ],
+    "center": [
+      -1818,
+      -2510,
+      821.08
+    ],
+    "angle": 180,
+    "exterior": "lx2_block5073",
+    "rooms": 4,
+    "model": "lx2_int5511"
+  },
+  {
+    "kind": "cottage",
+    "door": [
+      55.34351145038168,
+      -1432.1641221374048,
+      4
+    ],
+    "outside_center": [
+      55.34351145038168,
+      -1423.6641221374048,
+      4
+    ],
+    "inside": [
+      -1696,
+      -2514.5,
+      821.08
+    ],
+    "center": [
+      -1696,
+      -2510,
+      821.08
+    ],
+    "angle": 180,
+    "exterior": "lx2_block5084",
+    "rooms": 4,
     "model": "lx2_int5515"
   },
   {
     "kind": "cottage",
     "door": [
-      -196.5648854961832,
-      -1432.1641221374048,
-      4
-    ],
-    "outside_center": [
-      -196.5648854961832,
-      -1423.6641221374048,
-      4
-    ],
-    "inside": [
-      -1940,
-      -2514.5,
-      821.08
-    ],
-    "center": [
-      -1940,
-      -2510,
-      821.08
-    ],
-    "angle": 180,
-    "exterior": "lx2_block5073",
-    "rooms": 4,
-    "model": "lx2_int5519"
-  },
-  {
-    "kind": "cottage",
-    "door": [
-      -70.61068702290076,
-      -1416.8969465648856,
-      4
-    ],
-    "outside_center": [
-      -70.61068702290076,
-      -1408.3969465648856,
-      4
-    ],
-    "inside": [
-      -1818,
-      -2514.5,
-      821.08
-    ],
-    "center": [
-      -1818,
-      -2510,
-      821.08
-    ],
-    "angle": 180,
-    "exterior": "lx2_block5073",
-    "rooms": 4,
-    "model": "lx2_int5505"
-  },
-  {
-    "kind": "cottage",
-    "door": [
-      55.34351145038168,
-      -1432.1641221374048,
-      4
-    ],
-    "outside_center": [
-      55.34351145038168,
-      -1423.6641221374048,
-      4
-    ],
-    "inside": [
-      -1696,
-      -2514.5,
-      821.08
-    ],
-    "center": [
-      -1696,
-      -2510,
-      821.08
-    ],
-    "angle": 180,
-    "exterior": "lx2_block5084",
-    "rooms": 4,
-    "model": "lx2_int5508"
-  },
-  {
-    "kind": "cottage",
-    "door": [
       181.29770992366412,
       -1416.8969465648856,
       4
@@ -240,7 +240,7 @@
     "angle": 180,
     "exterior": "lx2_block5084",
     "rooms": 4,
-    "model": "lx2_int5525"
+    "model": "lx2_int5538"
   },
   {
     "kind": "cottage",
@@ -267,7 +267,7 @@
     "angle": 90,
     "exterior": "lx2_block5095",
     "rooms": 4,
-    "model": "lx2_int5515"
+    "model": "lx2_int5524"
   },
   {
     "kind": "cottage",
@@ -294,7 +294,7 @@
     "angle": 270,
     "exterior": "lx2_block5105",
     "rooms": 4,
-    "model": "lx2_int5501"
+    "model": "lx2_int5506"
   },
   {
     "kind": "cottage",
@@ -321,7 +321,7 @@
     "angle": 180,
     "exterior": "lx2_block5116",
     "rooms": 4,
-    "model": "lx2_int5505"
+    "model": "lx2_int5511"
   },
   {
     "kind": "cottage",
@@ -348,7 +348,7 @@
     "angle": 180,
     "exterior": "lx2_block5128",
     "rooms": 4,
-    "model": "lx2_int5508"
+    "model": "lx2_int5515"
   },
   {
     "kind": "cottage",
@@ -375,7 +375,7 @@
     "angle": 180,
     "exterior": "lx2_block5128",
     "rooms": 4,
-    "model": "lx2_int5525"
+    "model": "lx2_int5538"
   },
   {
     "kind": "cottage",
@@ -402,92 +402,92 @@
     "angle": 90,
     "exterior": "lx2_block5137",
     "rooms": 4,
+    "model": "lx2_int5524"
+  },
+  {
+    "kind": "cottage",
+    "door": [
+      -1009.5419847328245,
+      -1747.2251908396947,
+      4
+    ],
+    "outside_center": [
+      -1009.5419847328245,
+      -1755.7251908396947,
+      4
+    ],
+    "inside": [
+      -2184,
+      -2390.5,
+      821.08
+    ],
+    "center": [
+      -2184,
+      -2386,
+      821.08
+    ],
+    "angle": 0,
+    "exterior": "lx2_block5036",
+    "rooms": 4,
+    "model": "lx2_int5529"
+  },
+  {
+    "kind": "cottage",
+    "door": [
+      -883.5877862595421,
+      -1762.4923664122139,
+      4
+    ],
+    "outside_center": [
+      -883.5877862595421,
+      -1770.9923664122139,
+      4
+    ],
+    "inside": [
+      -2062,
+      -2390.5,
+      821.08
+    ],
+    "center": [
+      -2062,
+      -2386,
+      821.08
+    ],
+    "angle": 0,
+    "exterior": "lx2_block5036",
+    "rooms": 4,
+    "model": "lx2_int5511"
+  },
+  {
+    "kind": "cottage",
+    "door": [
+      -757.6335877862596,
+      -1747.2251908396947,
+      4
+    ],
+    "outside_center": [
+      -757.6335877862596,
+      -1755.7251908396947,
+      4
+    ],
+    "inside": [
+      -1940,
+      -2390.5,
+      821.08
+    ],
+    "center": [
+      -1940,
+      -2386,
+      821.08
+    ],
+    "angle": 0,
+    "exterior": "lx2_block5040",
+    "rooms": 4,
     "model": "lx2_int5515"
   },
   {
     "kind": "cottage",
     "door": [
-      -1009.5419847328245,
-      -1747.2251908396947,
-      4
-    ],
-    "outside_center": [
-      -1009.5419847328245,
-      -1755.7251908396947,
-      4
-    ],
-    "inside": [
-      -2184,
-      -2390.5,
-      821.08
-    ],
-    "center": [
-      -2184,
-      -2386,
-      821.08
-    ],
-    "angle": 0,
-    "exterior": "lx2_block5036",
-    "rooms": 4,
-    "model": "lx2_int5519"
-  },
-  {
-    "kind": "cottage",
-    "door": [
-      -883.5877862595421,
-      -1762.4923664122139,
-      4
-    ],
-    "outside_center": [
-      -883.5877862595421,
-      -1770.9923664122139,
-      4
-    ],
-    "inside": [
-      -2062,
-      -2390.5,
-      821.08
-    ],
-    "center": [
-      -2062,
-      -2386,
-      821.08
-    ],
-    "angle": 0,
-    "exterior": "lx2_block5036",
-    "rooms": 4,
-    "model": "lx2_int5505"
-  },
-  {
-    "kind": "cottage",
-    "door": [
-      -757.6335877862596,
-      -1747.2251908396947,
-      4
-    ],
-    "outside_center": [
-      -757.6335877862596,
-      -1755.7251908396947,
-      4
-    ],
-    "inside": [
-      -1940,
-      -2390.5,
-      821.08
-    ],
-    "center": [
-      -1940,
-      -2386,
-      821.08
-    ],
-    "angle": 0,
-    "exterior": "lx2_block5040",
-    "rooms": 4,
-    "model": "lx2_int5508"
-  },
-  {
-    "kind": "cottage",
-    "door": [
       -631.679389312977,
       -1762.4923664122139,
       4
@@ -510,7 +510,7 @@
     "angle": 0,
     "exterior": "lx2_block5040",
     "rooms": 4,
-    "model": "lx2_int5525"
+    "model": "lx2_int5538"
   },
   {
     "kind": "cottage",
@@ -537,7 +537,7 @@
     "angle": 0,
     "exterior": "lx2_block5059",
     "rooms": 4,
-    "model": "lx2_int5523"
+    "model": "lx2_int5535"
   },
   {
     "kind": "cottage",
@@ -564,7 +564,7 @@
     "angle": 0,
     "exterior": "lx2_block5071",
     "rooms": 4,
-    "model": "lx2_int5519"
+    "model": "lx2_int5529"
   },
   {
     "kind": "cottage",
@@ -591,7 +591,7 @@
     "angle": 270,
     "exterior": "lx2_block5082",
     "rooms": 4,
-    "model": "lx2_int5527"
+    "model": "lx2_int5540"
   },
   {
     "kind": "cottage",
@@ -618,7 +618,7 @@
     "angle": 0,
     "exterior": "lx2_block5093",
     "rooms": 4,
-    "model": "lx2_int5508"
+    "model": "lx2_int5515"
   },
   {
     "kind": "cottage",
@@ -645,7 +645,7 @@
     "angle": 0,
     "exterior": "lx2_block5093",
     "rooms": 4,
-    "model": "lx2_int5525"
+    "model": "lx2_int5538"
   },
   {
     "kind": "cottage",
@@ -672,7 +672,7 @@
     "angle": 0,
     "exterior": "lx2_block5104",
     "rooms": 4,
-    "model": "lx2_int5523"
+    "model": "lx2_int5535"
   },
   {
     "kind": "cottage",
@@ -699,7 +699,7 @@
     "angle": 0,
     "exterior": "lx2_block5114",
     "rooms": 4,
-    "model": "lx2_int5519"
+    "model": "lx2_int5529"
   },
   {
     "kind": "cottage",
@@ -726,7 +726,7 @@
     "angle": 0,
     "exterior": "lx2_block5126",
     "rooms": 4,
-    "model": "lx2_int5505"
+    "model": "lx2_int5511"
   },
   {
     "kind": "cottage",
@@ -753,7 +753,7 @@
     "angle": 0,
     "exterior": "lx2_block5126",
     "rooms": 4,
-    "model": "lx2_int5508"
+    "model": "lx2_int5515"
   },
   {
     "kind": "cottage",
@@ -780,7 +780,7 @@
     "angle": 0,
     "exterior": "lx2_block5135",
     "rooms": 4,
-    "model": "lx2_int5525"
+    "model": "lx2_int5538"
   },
   {
     "kind": "cottage",
@@ -807,7 +807,7 @@
     "angle": 0,
     "exterior": "lx2_block5058",
     "rooms": 4,
-    "model": "lx2_int5523"
+    "model": "lx2_int5535"
   },
   {
     "kind": "cottage",
@@ -834,7 +834,7 @@
     "angle": 0,
     "exterior": "lx2_block5070",
     "rooms": 4,
-    "model": "lx2_int5519"
+    "model": "lx2_int5529"
   },
   {
     "kind": "cottage",
@@ -861,7 +861,7 @@
     "angle": 0,
     "exterior": "lx2_block5070",
     "rooms": 4,
-    "model": "lx2_int5505"
+    "model": "lx2_int5511"
   },
   {
     "kind": "cottage",
@@ -888,7 +888,7 @@
     "angle": 0,
     "exterior": "lx2_block5081",
     "rooms": 4,
-    "model": "lx2_int5508"
+    "model": "lx2_int5515"
   },
   {
     "kind": "cottage",
@@ -915,7 +915,7 @@
     "angle": 0,
     "exterior": "lx2_block5081",
     "rooms": 4,
-    "model": "lx2_int5525"
+    "model": "lx2_int5538"
   },
   {
     "kind": "cottage",
@@ -942,7 +942,7 @@
     "angle": 0,
     "exterior": "lx2_block5092",
     "rooms": 4,
-    "model": "lx2_int5523"
+    "model": "lx2_int5535"
   },
   {
     "kind": "villa",
@@ -969,7 +969,7 @@
     "angle": 180,
     "exterior": "lx2_block5006",
     "rooms": 4,
-    "model": "lx2_int5530"
+    "model": "lx2_int5543"
   },
   {
     "kind": "villa",
@@ -996,7 +996,7 @@
     "angle": 180,
     "exterior": "lx2_block5017",
     "rooms": 4,
-    "model": "lx2_int5502"
+    "model": "lx2_int5507"
   },
   {
     "kind": "villa",
@@ -1023,7 +1023,7 @@
     "angle": 180,
     "exterior": "lx2_block5026",
     "rooms": 4,
-    "model": "lx2_int5506"
+    "model": "lx2_int5512"
   },
   {
     "kind": "villa",
@@ -1050,7 +1050,7 @@
     "angle": 180,
     "exterior": "lx2_block5035",
     "rooms": 4,
-    "model": "lx2_int5509"
+    "model": "lx2_int5516"
   },
   {
     "kind": "villa",
@@ -1077,7 +1077,7 @@
     "angle": 90,
     "exterior": "lx2_block5005",
     "rooms": 4,
-    "model": "lx2_int5513"
+    "model": "lx2_int5521"
   },
   {
     "kind": "villa",
@@ -1104,7 +1104,7 @@
     "angle": 0,
     "exterior": "lx2_block5009",
     "rooms": 4,
-    "model": "lx2_int5516"
+    "model": "lx2_int5525"
   },
   {
     "kind": "villa",
@@ -1131,7 +1131,7 @@
     "angle": 0,
     "exterior": "lx2_block5015",
     "rooms": 4,
-    "model": "lx2_int5520"
+    "model": "lx2_int5530"
   },
   {
     "kind": "villa",
@@ -1158,7 +1158,7 @@
     "angle": 270,
     "exterior": "lx2_block5031",
     "rooms": 4,
-    "model": "lx2_int5522"
+    "model": "lx2_int5533"
   },
   {
     "kind": "warehouse",
@@ -1185,7 +1185,7 @@
     "angle": 180,
     "exterior": "lx2_block5157",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -1212,7 +1212,7 @@
     "angle": 270,
     "exterior": "lx2_block5163",
     "rooms": 1,
-    "model": "lx2_int5526"
+    "model": "lx2_int5539"
   },
   {
     "kind": "warehouse",
@@ -1239,7 +1239,7 @@
     "angle": 270,
     "exterior": "lx2_block5163",
     "rooms": 1,
-    "model": "lx2_int5528"
+    "model": "lx2_int5541"
   },
   {
     "kind": "warehouse",
@@ -1266,7 +1266,7 @@
     "angle": 270,
     "exterior": "lx2_block5163",
     "rooms": 1,
-    "model": "lx2_int5528"
+    "model": "lx2_int5541"
   },
   {
     "kind": "warehouse",
@@ -1293,7 +1293,7 @@
     "angle": 270,
     "exterior": "lx2_block5163",
     "rooms": 1,
-    "model": "lx2_int5526"
+    "model": "lx2_int5539"
   },
   {
     "kind": "warehouse",
@@ -1320,7 +1320,7 @@
     "angle": 270,
     "exterior": "lx2_block5163",
     "rooms": 1,
-    "model": "lx2_int5526"
+    "model": "lx2_int5539"
   },
   {
     "kind": "warehouse",
@@ -1347,7 +1347,7 @@
     "angle": 270,
     "exterior": "lx2_block5163",
     "rooms": 1,
-    "model": "lx2_int5528"
+    "model": "lx2_int5541"
   },
   {
     "kind": "warehouse",
@@ -1374,7 +1374,7 @@
     "angle": 180,
     "exterior": "lx2_block5162",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -1401,39 +1401,39 @@
     "angle": 270,
     "exterior": "lx2_block5162",
     "rooms": 1,
+    "model": "lx2_int5539"
+  },
+  {
+    "kind": "warehouse",
+    "door": [
+      2221.374045801527,
+      -1004.9580152671756,
+      4
+    ],
+    "outside_center": [
+      2221.374045801527,
+      -990.4580152671756,
+      4
+    ],
+    "inside": [
+      -2062,
+      -2024.5,
+      821.08
+    ],
+    "center": [
+      -2062,
+      -2014,
+      821.08
+    ],
+    "angle": 180,
+    "exterior": "lx2_block5162",
+    "rooms": 1,
     "model": "lx2_int5526"
   },
   {
     "kind": "warehouse",
     "door": [
       2221.374045801527,
-      -1004.9580152671756,
-      4
-    ],
-    "outside_center": [
-      2221.374045801527,
-      -990.4580152671756,
-      4
-    ],
-    "inside": [
-      -2062,
-      -2024.5,
-      821.08
-    ],
-    "center": [
-      -2062,
-      -2014,
-      821.08
-    ],
-    "angle": 180,
-    "exterior": "lx2_block5162",
-    "rooms": 1,
-    "model": "lx2_int5517"
-  },
-  {
-    "kind": "warehouse",
-    "door": [
-      2221.374045801527,
       -955.3396946564886,
       4
     ],
@@ -1455,7 +1455,7 @@
     "angle": 180,
     "exterior": "lx2_block5162",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -1482,7 +1482,7 @@
     "angle": 180,
     "exterior": "lx2_block5162",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -1509,7 +1509,7 @@
     "angle": 180,
     "exterior": "lx2_block5162",
     "rooms": 1,
-    "model": "lx2_int5517"
+    "model": "lx2_int5526"
   },
   {
     "kind": "warehouse",
@@ -1536,7 +1536,7 @@
     "angle": 0,
     "exterior": "lx2_block5156",
     "rooms": 1,
-    "model": "lx2_int5517"
+    "model": "lx2_int5526"
   },
   {
     "kind": "warehouse",
@@ -1563,7 +1563,7 @@
     "angle": 0,
     "exterior": "lx2_block5156",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -1590,7 +1590,7 @@
     "angle": 0,
     "exterior": "lx2_block5156",
     "rooms": 1,
-    "model": "lx2_int5517"
+    "model": "lx2_int5526"
   },
   {
     "kind": "warehouse",
@@ -1617,7 +1617,7 @@
     "angle": 0,
     "exterior": "lx2_block5156",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -1644,7 +1644,7 @@
     "angle": 90,
     "exterior": "lx2_block5161",
     "rooms": 1,
-    "model": "lx2_int5526"
+    "model": "lx2_int5539"
   },
   {
     "kind": "warehouse",
@@ -1671,65 +1671,65 @@
     "angle": 270,
     "exterior": "lx2_block5166",
     "rooms": 1,
+    "model": "lx2_int5539"
+  },
+  {
+    "kind": "warehouse",
+    "door": [
+      2419.8473282442746,
+      -1285.118320610687,
+      4
+    ],
+    "outside_center": [
+      2419.8473282442746,
+      -1299.618320610687,
+      4
+    ],
+    "inside": [
+      -2306,
+      -1900.5,
+      821.08
+    ],
+    "center": [
+      -2306,
+      -1890,
+      821.08
+    ],
+    "angle": 0,
+    "exterior": "lx2_block5166",
+    "rooms": 1,
+    "model": "lx2_int5536"
+  },
+  {
+    "kind": "warehouse",
+    "door": [
+      2475.826972010178,
+      -1285.118320610687,
+      4
+    ],
+    "outside_center": [
+      2475.826972010178,
+      -1299.618320610687,
+      4
+    ],
+    "inside": [
+      -2184,
+      -1900.5,
+      821.08
+    ],
+    "center": [
+      -2184,
+      -1890,
+      821.08
+    ],
+    "angle": 0,
+    "exterior": "lx2_block5166",
+    "rooms": 1,
     "model": "lx2_int5526"
   },
   {
     "kind": "warehouse",
     "door": [
-      2419.8473282442746,
-      -1285.118320610687,
-      4
-    ],
-    "outside_center": [
-      2419.8473282442746,
-      -1299.618320610687,
-      4
-    ],
-    "inside": [
-      -2306,
-      -1900.5,
-      821.08
-    ],
-    "center": [
-      -2306,
-      -1890,
-      821.08
-    ],
-    "angle": 0,
-    "exterior": "lx2_block5166",
-    "rooms": 1,
-    "model": "lx2_int5524"
-  },
-  {
-    "kind": "warehouse",
-    "door": [
-      2475.826972010178,
-      -1285.118320610687,
-      4
-    ],
-    "outside_center": [
-      2475.826972010178,
-      -1299.618320610687,
-      4
-    ],
-    "inside": [
-      -2184,
-      -1900.5,
-      821.08
-    ],
-    "center": [
-      -2184,
-      -1890,
-      821.08
-    ],
-    "angle": 0,
-    "exterior": "lx2_block5166",
-    "rooms": 1,
-    "model": "lx2_int5517"
-  },
-  {
-    "kind": "warehouse",
-    "door": [
       2363.8676844783718,
       -1443.8893129770993,
       4
@@ -1752,7 +1752,7 @@
     "angle": 180,
     "exterior": "lx2_block5166",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -1779,7 +1779,7 @@
     "angle": 180,
     "exterior": "lx2_block5166",
     "rooms": 1,
-    "model": "lx2_int5517"
+    "model": "lx2_int5526"
   },
   {
     "kind": "warehouse",
@@ -1806,7 +1806,7 @@
     "angle": 180,
     "exterior": "lx2_block5166",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -1833,7 +1833,7 @@
     "angle": 0,
     "exterior": "lx2_block5155",
     "rooms": 1,
-    "model": "lx2_int5517"
+    "model": "lx2_int5526"
   },
   {
     "kind": "warehouse",
@@ -1860,7 +1860,7 @@
     "angle": 0,
     "exterior": "lx2_block5155",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -1887,7 +1887,7 @@
     "angle": 180,
     "exterior": "lx2_block5155",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -1914,7 +1914,7 @@
     "angle": 0,
     "exterior": "lx2_block5155",
     "rooms": 1,
-    "model": "lx2_int5517"
+    "model": "lx2_int5526"
   },
   {
     "kind": "warehouse",
@@ -1941,7 +1941,7 @@
     "angle": 180,
     "exterior": "lx2_block5155",
     "rooms": 1,
-    "model": "lx2_int5517"
+    "model": "lx2_int5526"
   },
   {
     "kind": "warehouse",
@@ -1968,7 +1968,7 @@
     "angle": 0,
     "exterior": "lx2_block5155",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -1995,7 +1995,7 @@
     "angle": 90,
     "exterior": "lx2_block5160",
     "rooms": 1,
-    "model": "lx2_int5528"
+    "model": "lx2_int5541"
   },
   {
     "kind": "warehouse",
@@ -2022,7 +2022,7 @@
     "angle": 90,
     "exterior": "lx2_block5160",
     "rooms": 1,
-    "model": "lx2_int5526"
+    "model": "lx2_int5539"
   },
   {
     "kind": "warehouse",
@@ -2049,7 +2049,7 @@
     "angle": 270,
     "exterior": "lx2_block5164",
     "rooms": 1,
-    "model": "lx2_int5526"
+    "model": "lx2_int5539"
   },
   {
     "kind": "warehouse",
@@ -2076,7 +2076,7 @@
     "angle": 270,
     "exterior": "lx2_block5165",
     "rooms": 1,
-    "model": "lx2_int5528"
+    "model": "lx2_int5541"
   },
   {
     "kind": "warehouse",
@@ -2103,7 +2103,7 @@
     "angle": 270,
     "exterior": "lx2_block5165",
     "rooms": 1,
-    "model": "lx2_int5526"
+    "model": "lx2_int5539"
   },
   {
     "kind": "warehouse",
@@ -2130,7 +2130,7 @@
     "angle": 180,
     "exterior": "lx2_block5169",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -2157,7 +2157,7 @@
     "angle": 0,
     "exterior": "lx2_block5170",
     "rooms": 1,
-    "model": "lx2_int5517"
+    "model": "lx2_int5526"
   },
   {
     "kind": "warehouse",
@@ -2184,7 +2184,7 @@
     "angle": 0,
     "exterior": "lx2_block5170",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "warehouse",
@@ -2211,7 +2211,7 @@
     "angle": 0,
     "exterior": "lx2_block5154",
     "rooms": 1,
-    "model": "lx2_int5517"
+    "model": "lx2_int5526"
   },
   {
     "kind": "warehouse",
@@ -2238,7 +2238,7 @@
     "angle": 0,
     "exterior": "lx2_block5159",
     "rooms": 1,
-    "model": "lx2_int5524"
+    "model": "lx2_int5536"
   },
   {
     "kind": "showroom",
@@ -2265,7 +2265,7 @@
     "angle": 180,
     "exterior": "lx2_block5014",
     "rooms": 1,
-    "model": "lx2_int5531"
+    "model": "lx2_int5544"
   },
   {
     "kind": "showroom",
@@ -2292,7 +2292,7 @@
     "angle": 90,
     "exterior": "lx2_block5014",
     "rooms": 1,
-    "model": "lx2_int5503"
+    "model": "lx2_int5508"
   },
   {
     "kind": "club",
@@ -2319,7 +2319,7 @@
     "angle": 180,
     "exterior": "lx2_block5004",
     "rooms": 4,
-    "model": "lx2_int5507"
+    "model": "lx2_int5513"
   },
   {
     "kind": "club",
@@ -2346,7 +2346,7 @@
     "angle": 180,
     "exterior": "lx2_block5004",
     "rooms": 4,
-    "model": "lx2_int5510"
+    "model": "lx2_int5517"
   },
   {
     "kind": "club",
@@ -2373,7 +2373,7 @@
     "angle": 90,
     "exterior": "lx2_block5004",
     "rooms": 4,
-    "model": "lx2_int5514"
+    "model": "lx2_int5522"
   },
   {
     "kind": "club",
@@ -2400,7 +2400,7 @@
     "angle": 180,
     "exterior": "lx2_block5008",
     "rooms": 4,
-    "model": "lx2_int5518"
+    "model": "lx2_int5527"
   },
   {
     "kind": "club",
@@ -2427,7 +2427,7 @@
     "angle": 180,
     "exterior": "lx2_block5011",
     "rooms": 4,
-    "model": "lx2_int5521"
+    "model": "lx2_int5531"
   },
   {
     "kind": "club",
@@ -2454,7 +2454,7 @@
     "angle": 180,
     "exterior": "lx2_block5011",
     "rooms": 4,
-    "model": "lx2_int5507"
+    "model": "lx2_int5513"
   },
   {
     "kind": "club",
@@ -2481,7 +2481,7 @@
     "angle": 180,
     "exterior": "lx2_block5020",
     "rooms": 4,
-    "model": "lx2_int5510"
+    "model": "lx2_int5517"
   },
   {
     "kind": "club",
@@ -2508,7 +2508,7 @@
     "angle": 90,
     "exterior": "lx2_block5001",
     "rooms": 4,
-    "model": "lx2_int5514"
+    "model": "lx2_int5522"
   },
   {
     "kind": "club",
@@ -2535,7 +2535,7 @@
     "angle": 180,
     "exterior": "lx2_block5001",
     "rooms": 4,
-    "model": "lx2_int5518"
+    "model": "lx2_int5527"
   },
   {
     "kind": "club",
@@ -2562,7 +2562,7 @@
     "angle": 270,
     "exterior": "lx2_block5003",
     "rooms": 4,
-    "model": "lx2_int5529"
+    "model": "lx2_int5542"
   },
   {
     "kind": "club",
@@ -2589,7 +2589,7 @@
     "angle": 90,
     "exterior": "lx2_block5003",
     "rooms": 4,
-    "model": "lx2_int5532"
+    "model": "lx2_int5545"
   },
   {
     "kind": "club",
@@ -2616,7 +2616,7 @@
     "angle": 90,
     "exterior": "lx2_block5002",
     "rooms": 4,
-    "model": "lx2_int5504"
+    "model": "lx2_int5509"
   },
   {
     "kind": "club",
@@ -2643,7 +2643,7 @@
     "angle": 90,
     "exterior": "lx2_block5002",
     "rooms": 4,
-    "model": "lx2_int5514"
+    "model": "lx2_int5522"
   },
   {
     "kind": "club",
@@ -2670,7 +2670,7 @@
     "angle": 270,
     "exterior": "lx2_block5019",
     "rooms": 4,
-    "model": "lx2_int5511"
+    "model": "lx2_int5518"
   },
   {
     "kind": "club",
@@ -2697,7 +2697,7 @@
     "angle": 0,
     "exterior": "lx2_block5010",
     "rooms": 4,
-    "model": "lx2_int5521"
+    "model": "lx2_int5531"
   },
   {
     "kind": "club",
@@ -2724,7 +2724,7 @@
     "angle": 90,
     "exterior": "lx2_block5018",
     "rooms": 4,
-    "model": "lx2_int5532"
+    "model": "lx2_int5545"
   },
   {
     "kind": "club",
@@ -2751,6 +2751,558 @@
     "angle": 270,
     "exterior": "lx2_block5007",
     "rooms": 4,
-    "model": "lx2_int5504"
+    "model": "lx2_int5509"
+  },
+  {
+    "kind": "city",
+    "organization": "\u041c\u042d\u0420\u0418\u042f",
+    "door": [
+      181.577,
+      658.044,
+      4
+    ],
+    "outside_center": [
+      181.577,
+      670.994,
+      4
+    ],
+    "inside": [
+      -2550,
+      -1153.6,
+      821.08
+    ],
+    "center": [
+      -2550,
+      -1146,
+      821.08
+    ],
+    "angle": 180,
+    "exterior": "lx2_org6060",
+    "rooms": 1,
+    "approach": [
+      181.577,
+      631.994,
+      4
+    ],
+    "drives": [
+      [
+        [
+          166.577,
+          631.994,
+          4
+        ],
+        [
+          166.577,
+          642.994,
+          4
+        ]
+      ],
+      [
+        [
+          196.577,
+          631.994,
+          4
+        ],
+        [
+          196.577,
+          642.994,
+          4
+        ]
+      ]
+    ],
+    "camera": [
+      187.577,
+      624.994,
+      6.4
+    ],
+    "look": [
+      181.577,
+      662.994,
+      8.45
+    ],
+    "model": "lx2_int5510"
+  },
+  {
+    "kind": "police",
+    "organization": "\u041f\u041e\u041b\u0418\u0426\u0418\u042f",
+    "door": [
+      685.4670000000001,
+      1862.592,
+      4
+    ],
+    "outside_center": [
+      672.517,
+      1862.592,
+      4
+    ],
+    "inside": [
+      -2428,
+      -1153.6,
+      821.08
+    ],
+    "center": [
+      -2428,
+      -1146,
+      821.08
+    ],
+    "angle": 90,
+    "exterior": "lx2_org6061",
+    "rooms": 1,
+    "approach": [
+      711.517,
+      1862.592,
+      4
+    ],
+    "drives": [
+      [
+        [
+          711.517,
+          1847.592,
+          4
+        ],
+        [
+          700.517,
+          1847.592,
+          4
+        ]
+      ],
+      [
+        [
+          711.517,
+          1877.592,
+          4
+        ],
+        [
+          700.517,
+          1877.592,
+          4
+        ]
+      ]
+    ],
+    "camera": [
+      718.517,
+      1868.592,
+      6.4
+    ],
+    "look": [
+      680.517,
+      1862.592,
+      10.1
+    ],
+    "model": "lx2_int5514"
+  },
+  {
+    "kind": "traffic",
+    "organization": "\u0413\u0418\u0411\u0414\u0414",
+    "door": [
+      1390.869,
+      101.205,
+      4
+    ],
+    "outside_center": [
+      1403.819,
+      101.205,
+      4
+    ],
+    "inside": [
+      -2306,
+      -1153.6,
+      821.08
+    ],
+    "center": [
+      -2306,
+      -1146,
+      821.08
+    ],
+    "angle": 270,
+    "exterior": "lx2_org6062",
+    "rooms": 1,
+    "approach": [
+      1364.819,
+      101.205,
+      4
+    ],
+    "drives": [
+      [
+        [
+          1364.819,
+          116.205,
+          4
+        ],
+        [
+          1389.819,
+          116.205,
+          4
+        ]
+      ],
+      [
+        [
+          1364.819,
+          86.205,
+          4
+        ],
+        [
+          1389.819,
+          86.205,
+          4
+        ]
+      ]
+    ],
+    "camera": [
+      1357.819,
+      95.205,
+      6.4
+    ],
+    "look": [
+      1395.819,
+      101.205,
+      6.8
+    ],
+    "model": "lx2_int5519"
+  },
+  {
+    "kind": "rescue",
+    "organization": "\u041c\u0427\u0421",
+    "door": [
+      -1138.96,
+      297.768,
+      4
+    ],
+    "outside_center": [
+      -1151.91,
+      297.768,
+      4
+    ],
+    "inside": [
+      -2184,
+      -1153.6,
+      821.08
+    ],
+    "center": [
+      -2184,
+      -1146,
+      821.08
+    ],
+    "angle": 90,
+    "exterior": "lx2_org6063",
+    "rooms": 1,
+    "approach": [
+      -1112.91,
+      297.768,
+      4
+    ],
+    "drives": [
+      [
+        [
+          -1112.91,
+          282.768,
+          4
+        ],
+        [
+          -1137.91,
+          282.768,
+          4
+        ]
+      ],
+      [
+        [
+          -1112.91,
+          312.768,
+          4
+        ],
+        [
+          -1137.91,
+          312.768,
+          4
+        ]
+      ]
+    ],
+    "camera": [
+      -1105.91,
+      303.768,
+      6.4
+    ],
+    "look": [
+      -1143.91,
+      297.768,
+      6.8
+    ],
+    "model": "lx2_int5523"
+  },
+  {
+    "kind": "hospital",
+    "organization": "\u0411\u041e\u041b\u042c\u041d\u0418\u0426\u0410",
+    "door": [
+      950.901,
+      761.098,
+      4
+    ],
+    "outside_center": [
+      950.901,
+      774.048,
+      4
+    ],
+    "inside": [
+      -2062,
+      -1153.6,
+      821.08
+    ],
+    "center": [
+      -2062,
+      -1146,
+      821.08
+    ],
+    "angle": 180,
+    "exterior": "lx2_org6064",
+    "rooms": 1,
+    "approach": [
+      950.901,
+      735.048,
+      4
+    ],
+    "drives": [
+      [
+        [
+          935.901,
+          735.048,
+          4
+        ],
+        [
+          935.901,
+          746.048,
+          4
+        ]
+      ],
+      [
+        [
+          965.901,
+          735.048,
+          4
+        ],
+        [
+          965.901,
+          746.048,
+          4
+        ]
+      ]
+    ],
+    "camera": [
+      956.901,
+      728.048,
+      6.4
+    ],
+    "look": [
+      950.901,
+      766.048,
+      11.75
+    ],
+    "model": "lx2_int5528"
+  },
+  {
+    "kind": "bank",
+    "organization": "\u0411\u0410\u041d\u041a",
+    "door": [
+      292.337,
+      1744.094,
+      4
+    ],
+    "outside_center": [
+      279.387,
+      1744.094,
+      4
+    ],
+    "inside": [
+      -1940,
+      -1153.6,
+      821.08
+    ],
+    "center": [
+      -1940,
+      -1146,
+      821.08
+    ],
+    "angle": 90,
+    "exterior": "lx2_org6065",
+    "rooms": 1,
+    "approach": [
+      318.387,
+      1744.094,
+      4
+    ],
+    "drives": [
+      [
+        [
+          318.387,
+          1729.094,
+          4
+        ],
+        [
+          307.387,
+          1729.094,
+          4
+        ]
+      ],
+      [
+        [
+          318.387,
+          1759.094,
+          4
+        ],
+        [
+          307.387,
+          1759.094,
+          4
+        ]
+      ]
+    ],
+    "camera": [
+      325.387,
+      1750.094,
+      6.4
+    ],
+    "look": [
+      287.387,
+      1744.094,
+      10.1
+    ],
+    "model": "lx2_int5532"
+  },
+  {
+    "kind": "press",
+    "organization": "\u041d\u041e\u0412\u041e\u0421\u0422\u0418",
+    "door": [
+      1727.452,
+      1390.014,
+      4
+    ],
+    "outside_center": [
+      1714.502,
+      1390.014,
+      4
+    ],
+    "inside": [
+      -1818,
+      -1153.6,
+      821.08
+    ],
+    "center": [
+      -1818,
+      -1146,
+      821.08
+    ],
+    "angle": 90,
+    "exterior": "lx2_org6066",
+    "rooms": 1,
+    "approach": [
+      1753.502,
+      1390.014,
+      4
+    ],
+    "drives": [
+      [
+        [
+          1753.502,
+          1375.014,
+          4
+        ],
+        [
+          1742.502,
+          1375.014,
+          4
+        ]
+      ],
+      [
+        [
+          1753.502,
+          1405.014,
+          4
+        ],
+        [
+          1742.502,
+          1405.014,
+          4
+        ]
+      ]
+    ],
+    "camera": [
+      1760.502,
+      1396.014,
+      6.4
+    ],
+    "look": [
+      1722.502,
+      1390.014,
+      8.45
+    ],
+    "model": "lx2_int5534"
+  },
+  {
+    "kind": "taxi",
+    "organization": "\u0422\u0410\u041a\u0421\u0418",
+    "door": [
+      -387.447,
+      2062.6240000000003,
+      4
+    ],
+    "outside_center": [
+      -387.447,
+      2075.574,
+      4
+    ],
+    "inside": [
+      -1696,
+      -1153.6,
+      821.08
+    ],
+    "center": [
+      -1696,
+      -1146,
+      821.08
+    ],
+    "angle": 180,
+    "exterior": "lx2_org6067",
+    "rooms": 1,
+    "approach": [
+      -387.447,
+      2036.574,
+      4
+    ],
+    "drives": [
+      [
+        [
+          -402.447,
+          2036.574,
+          4
+        ],
+        [
+          -402.447,
+          2061.574,
+          4
+        ]
+      ],
+      [
+        [
+          -372.447,
+          2036.574,
+          4
+        ],
+        [
+          -372.447,
+          2061.574,
+          4
+        ]
+      ]
+    ],
+    "camera": [
+      -381.447,
+      2029.574,
+      6.4
+    ],
+    "look": [
+      -387.447,
+      2067.574,
+      6.8
+    ],
+    "model": "lx2_int5537"
   }
 ]

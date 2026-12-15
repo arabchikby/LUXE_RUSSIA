@@ -1,5 +1,5 @@
 const fs=require('fs'), sharp=require('sharp')
-const path=__dirname+'/../',img=fs.readFileSync(path+'files/texdb/luxe2.img')
+const path=__dirname+'/../',archives=['luxe2.img','luxe2veg.img'].map(n=>fs.readFileSync(path+'files/texdb/'+n))
 const rows=Object.fromEntries(fs.readFileSync(path+'models.csv','utf8').trim().split('\n').slice(1).map(line=>{let [name,,,x,y,z]=line.split(',');return [name,[+x,+y,+z]]}))
 const woods={}
 for(const row of fs.readFileSync(path+'files/data/maps/TETRTALA/int/V2.IPL','latin1').split('\n')){
@@ -24,6 +24,7 @@ async function load(){
 }
 function scene(eye){
  let faces=[]
+ for(const img of archives){
  const u=i=>img.readUInt32LE(i),h=i=>img.readUInt16LE(i)
  for(let i=0;i<u(4);i++){
  let d=i*32+8,off=u(d)*2048,n=img.toString('ascii',d+8,img.indexOf(0,d+8)).slice(0,-4)
@@ -53,6 +54,7 @@ function scene(eye){
  }
  }
  }
+ }
  return faces
 }
 const W=+process.env.W||800,H=Math.floor(W*9/16),S=W>1000?3072:1536
@@ -79,7 +81,7 @@ function draw(name,eye,look,fov=74,room=false){
    if(tex[(sy*256+sx)*4+3]<112)continue
  }
  if(!shadow){
- if(room){
+ if(room||a[5]!==b[5]||b[5]!==c[5]||a[6]!==b[6]||b[6]!==c[6]){
    rgb=rgb&0xff000000
    for(let ch=0;ch<3;ch++){
      const i=ch+5
@@ -153,7 +155,12 @@ buf[k]=q
 const [x,y]=JSON.parse(fs.readFileSync(path+'doors.json')).find(d=>d.kind==='villa').center
 const coords=kind=>JSON.parse(fs.readFileSync(path+'doors.json')).find(d=>d.kind===kind).center
 const [a,b]=coords('cottage'),[g,h]=coords('warehouse'),[p,q]=coords('showroom')
+const civic=JSON.parse(fs.readFileSync(path+'doors.json')).filter(d=>d.organization)
 const views=[
+...civic.map(e=>[e.kind,e.camera,e.look,78]),
+...civic.map(e=>[e.kind+'-lobby',[e.inside[0]+.4,e.inside[1],821.73],[e.center[0],e.center[1]+4.75,821.92],86,true]),
+['grass',[-849,-1476,4.28],[-842,-1448,5.48],68],
+['verge',[314,1760,4.05],[278,1865,6.3],71],
 ['loft',[x+6.6,y-2,821.63],[x+10,y-11,821.52],83,true],
 ['suite',[x+11.7,y+3.6,821.6],[x+16,y+7.9,821.45],84,true],
 ['counter',[x-5.12,y+4.75,821.62],[x-13,y+7,821.55],73,true],
@@ -191,10 +198,16 @@ const views=[
 ]
 ;(async()=>{await load();fs.mkdirSync(path+'views',{recursive:true});for(const v of views)if(process.argv.length<3||process.argv.includes(v[0]))await draw(...v)
  if(process.argv.length===2){
-   const layers=await Promise.all(['corner','loft','manor','counter'].map(async(n,i)=>({
+   const layers=await Promise.all(['city','rescue','hospital-lobby','grass'].map(async(n,i)=>({
      input:await sharp(path+'views/'+n+'.png').resize(800,450).toBuffer(),
      left:i%2*808,top:Math.floor(i/2)*458
    })))
+   const cards=await Promise.all(civic.map(async(e,i)=>({
+     input:await sharp(path+'views/'+e.kind+'.png').resize(768,432).toBuffer(),
+     left:i%2*776,top:Math.floor(i/2)*440
+   })))
+   await sharp({create:{width:1544,height:1752,channels:3,background:'#182432'}})
+     .composite(cards).jpeg({quality:94}).toFile(path+'organizations.jpg')
    await sharp({create:{width:1608,height:908,channels:3,background:'#17232e'}})
      .composite(layers).png().toFile(path+'preview.png')
  }

@@ -32,6 +32,16 @@ def export(mesh, name, model_id, origin, prelight=None):
                 value=color
                 if prelight:
                     value=prelight(p,color,getattr(rgb,'key',''))
+                elif texture in ('sw_grass01','grass_tile','Grass_128HV'):
+                    x,y=p[0]/128+origin[0],p[1]/128+origin[1]
+                    wave=.13*math.sin(.075*x+.11*y)+.092*math.sin(.18*y-.043*x)+.08*math.cos(.15*x-.08*y)
+                    dry=.5+.5*math.sin(.061*x+math.cos(y*.124))
+                    value=tuple(max(25,min(255,round(ch*f))) for ch,f in zip(color,
+                        (.76+wave+.116*dry,1.00+wave,.99+wave*.72-.12*dry)))
+                elif getattr(rgb,'key','') in ('699142','8caa50','bfd073','637d40'):
+                    value=tuple(min(255,round(ch*(.51 if p[2]<6 else 1.13))) for ch in color)
+                elif name.startswith('lx2_org') and p[2]<155:
+                    value=tuple(round(ch*(.75+.25*max(p[2],0)/155)) for ch in color)
                 elif name.startswith('lx2_block') and p[2]<110:
                     value=tuple(round(ch*.78) for ch in color)
                 indices.append(vertices.setdefault((p,value,uv),len(vertices)))

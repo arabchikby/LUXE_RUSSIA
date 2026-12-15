@@ -145,7 +145,9 @@ def streetscape(env):
                 env['planting_exclusions'].append(entrance_path)
                 layer(entrance_path,3.062,'c7bca6')
     counts['infill']=len(blocks)-start
-    bi=union_all(blocks).buffer(2)
+    from civic import place
+    sites=place(env)
+    bi=union_all([*blocks,*sites]).buffer(2)
     planting_exclusions=env['planting_exclusions']
     # Side bays on wide, empty verges; reject sites where buildings, footpaths,
     # the waterfront or driveway access leave too little room to manoeuvre.

@@ -4,8 +4,9 @@ def material(name,period,colors,base='ffffff',gain=.25):
     for c in colors.split():
         TABLE[c]=(name,period,bytes.fromhex(base),gain)
 
-material('grass_tile',9,'758658','f6f8db',0)
-material('Grass_128HV',10,'66804c 498451 428653 498969','dcf4da',.14)
+material('sw_grass01',4.3,'758658','dee9d6',0)
+material('grass_tile',6.2,'66804c','ebf1de',.03)
+material('Grass_128HV',10,'498451 428653 498969','dcf4da',.14)
 material('asf2',11.5,'494e55 62656a','b9bdc4',.04)
 material('FloorsR77',3,'aca99e ada696 aeaaa3 c5bba3 c7bca6','efeee8',.04)
 material('FLOOR1',3.2,'b6b3a7','f6f5ef',.08)
@@ -88,6 +89,13 @@ def uv_material(tri,tint):
     n=[u[i-2]*v[i-1]-u[i-1]*v[i-2] for i in range(3)]
     axis=max(range(3),key=lambda i:abs(n[i]))
     a,b=[(1,2),(0,2),(0,1)][axis]
+    if name in ('sw_grass01','grass_tile','Grass_128HV','asf2'):
+        # Continuous, slightly warped UV field, shared across sector edges.
+        from math import sin,cos
+        def sample(x,y,z):
+            return ((.8*x+.6*y+.76*sin(y*.128)+.45*cos(x*.133))/period,
+                    (.6*x-.8*y+.81*sin(x*.12)-.29*cos(y*.163))/period)
+        return name,colors,[sample(*p) for p in tri]
     if period:
         return name,colors,[(p[a]/period,-p[b]/period) for p in tri]
     if axis==2:return '',tuple(tint),[(0.,0.)]*3

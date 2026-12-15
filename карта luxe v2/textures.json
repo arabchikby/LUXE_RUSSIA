@@ -240,6 +240,12 @@
     "mipmode": "0",
     "width": "128"
   },
+  "sw_grass01": {
+    "height": "256",
+    "img": "96595662",
+    "mipmode": "0",
+    "width": "256"
+  },
   "swnjrooftop1": {
     "height": "512",
     "img": "857299a5",

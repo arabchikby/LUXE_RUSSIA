@@ -14,6 +14,7 @@ def run(cache,dest):
     for old,addon in [('samp.img','luxe2.img'),('SAMPCOL.img','luxe2col.img')]:
         a=index(cache/'texdb'/old)
         b=index(ROOT/'files/texdb'/addon)
+        if addon=='luxe2.img':b+=index(ROOT/'files/texdb/luxe2veg.img')
         full=index(dest/'texdb'/old)
         assert a+b==full
         print(old,len(a),'+',len(b),'=',len(full),'payloads OK')

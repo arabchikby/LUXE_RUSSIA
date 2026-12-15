@@ -45,6 +45,7 @@ def make_overlay(cache,dest):
     for name,patch in jobs:
         old=(cache/'texdb'/name).read_bytes()
         add=(src/'texdb'/patch).read_bytes()
+        if patch=='luxe2.img':add=merge(add,(src/'texdb/luxe2veg.img').read_bytes())
         combined=merge(old,add)
         index=list(entries(combined))
         assert len(index)==len(list(entries(old)))+len(list(entries(add)))

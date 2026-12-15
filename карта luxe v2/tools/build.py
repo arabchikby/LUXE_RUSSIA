@@ -51,6 +51,17 @@ def cube(m,x,y,z,w,d,h,c,solid=True):
     if z>BASE+.12 and (solid or w*d>.28):
         quad(m,*reversed(f),rgb(c,.6) if c else None,s)
 
+def turf(m,g,key):
+    # Split only the visible ground. The underlying collision plane remains continuous.
+    from shapely import box as boxes, intersection, get_parts, constrained_delaunay_triangles
+    import numpy as np
+    x,y=np.meshgrid(np.arange(13)*16+key[0]*T,np.arange(13)*16+key[1]*T)
+    cuts=intersection(boxes(x,y,x+16,y+16).ravel(),g,grid_size=1/128)
+    for p in get_parts(constrained_delaunay_triangles(cuts)):
+        a,b,c=p.exterior.coords[:3]
+        if (b[0]-a[0])*(c[1]-a[1])<(c[0]-a[0])*(b[1]-a[1]):b,c=c,b
+        face(m,[(x,y,BASE) for x,y in (a,b,c)],'758658')
+
 def surface(m,g,z,col,mat=None):
     if g.is_empty:return
     for p in triangulate(g).geoms:
@@ -86,10 +97,11 @@ for key,cell in sites(ground):
     asphalt=set_precision(cell.intersection(road),1/128)
     curb=set_precision(cell.intersection(pavement),1/128)
     if curb.area<.001:
-        surface(m,p,BASE,'758658',0)
+        surface(m,p,BASE,None,0)
+        turf(m,p,key)
     else:
         surface(m,p,BASE,None,0)
-        surface(m,p.difference(curb),BASE,'758658')
+        turf(m,p.difference(curb),key)
         surface(m,curb.difference(asphalt),BASE,'aca99e')
         surface(m,asphalt,BASE,'494e55')
     coast=ground.boundary.intersection(cell)
@@ -117,10 +129,12 @@ for line,w in centers:
         a,b=line.interpolate(t-1.65),line.interpolate(t+1.65)
         if a.distance(b)<3 or road.boundary.distance(a)>w*.52:continue
         layer(LineString([a,b]).buffer(.095,cap_style=2),3.032,'f6e9c2')
+    from civic import SITES
     for t in range(24,int(line.length)-24,62):
         a=line.interpolate(t)
         b=line.interpolate(t+1)
         x,y=a.x-(b.y-a.y)*(w/2+1.25),a.y+(b.x-a.x)*(w/2+1.25)
+        if any(hypot(x-a,y-b)<53 for _,_,a,b,*_ in SITES):continue
         if road.distance(Point(x,y))<.85 or not ground.contains(Point(x,y)):continue
         m=meshes['street',*tile(x,y)]
         cube(m,x,y,3,.19,.19,7.2,'4d5559')
@@ -621,6 +635,7 @@ def build():
     names=[]
     groups=defaultdict(list)
     dffs={}
+    foliage={}
     cols=defaultdict(bytes)
     lookup={}
     totals=Counter()
@@ -633,13 +648,14 @@ def build():
         if key in placements:origin=placements[key][0]
         dff,col,tri,ncol=export(m,name,n,(0,0,3) if kind in ('int','wood') else origin,room_light.get(key))
         assert len(dff)<1024*1024 and col,(key,len(dff),len(col))
-        dffs[name+'.dff']=dff
+        target=foliage if kind in ('garden','wood') else dffs
+        target[name+'.dff']=dff
         if kind=='int':room_light.pop(key)
         group='lv2%02d%02d.col'%((i+16)//4,(j+16)//4)
         if kind=='int':group='lv2i%d%d.col'%(i//2,j//2)
         if kind=='wood':group='lv2woods.col'
         cols[group]+=col
-        dist={'land':299,'street':160,'arena':295,'wood':170,'garden':185,'block':295,'int':88}[kind]
+        dist={'land':299,'org':299,'street':160,'arena':295,'wood':170,'garden':185,'block':295,'int':88}[kind]
         flags=8 if kind in ('garden','wood') else 0
         names.append(f'{n}, {name}, TIKIS, {dist}, {flags}')
         sector=8 if kind=='int' else min(7,max(1,1+int((3000-origin[1])*7/6000)))
@@ -671,11 +687,12 @@ def build():
     dat.append(r'IPL DATA\MAPS\TETRTALA\int\V2.IPL')
     for sub in ['data','SAMP']:write(assets/sub/'gta.dat',dat)
     (out/'luxe2.img').write_bytes(archive(dffs))
+    (out/'luxe2veg.img').write_bytes(archive(foliage))
     (out/'luxe2col.img').write_bytes(archive(cols))
     for e in entrances:
         e['model']=lookup[e.pop('key')]
         e['exterior']=lookup[e['exterior']]
-    report=dict(interior_models=len(room_types),counts=counts,models=len(names),archives=len(cols),**totals,peak_dff=max(map(len,dffs.values())),peak_col=max(map(len,cols.values())),spawn=[0,1100,4.1],scale=S)
+    report=dict(interior_models=len(room_types),counts=counts,models=len(names),archives=len(cols),**totals,peak_dff=max(map(len,[*dffs.values(),*foliage.values()])),peak_col=max(map(len,cols.values())),spawn=[0,1100,4.1],scale=S)
     for file,data in [('world',report),('doors',entrances)]:
         (ROOT/(file+'.json')).write_text(json.dumps(data,indent=2)+'\n',encoding='utf8')
     with (ROOT/'models.csv').open('w',newline='') as f:

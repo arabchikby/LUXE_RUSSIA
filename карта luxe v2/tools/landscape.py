@@ -65,11 +65,28 @@ def grow(env):
                     face(m,[ring[j-1],ring[j],(u,v,z+.73*r)],c if j%2 else env['rgb'](c,1.14))
                 face(m,[(u-.014,v,z),(u+.014,v,z),(u,v,base+h*.35)],'436636')
             counts['flowering_shrubs']+=1
+    detail=Random(4812)
+    def blades(m,x,y,height):
+        # Small fans of blades in world space, darker at the roots. No collision.
+        for j in range(4):
+            t=j*2.4+detail.uniform(-.46,.46)
+            dx,dy=cos(t),sin(t)
+            a,b=x+.11*dx,y+.11*dy
+            r=detail.uniform(.022,.056)
+            h=height*detail.uniform(.66,1.16)
+            c=detail.choice(['699142','8caa50','bfd073','637d40'])
+            v=[(a-dy*r,b+dx*r,3.007),(a+dy*r,b-dx*r,3.007),
+               (a+.47*h*dx,b+.47*h*dy,3.02+h)]
+            face(m,v,c)
+            face(m,v[::-1],c)
+        counts['blade_clusters']+=1
     def meadow(m,x,y):
         if prototype is None and not grass.contains(Point(x,y)):return
         for k in range(2):
             sheet(m,x,y,3.02,rand(0,pi),rand(1.9,3.4),rand(.86,1.75),choose(['a9d578','c8d78a']))
         counts['grass_tufts']+=1
+        for i in range(2 if prototype is not None else 4):
+            blades(m,x+detail.uniform(-.91,.91),y+detail.uniform(-.59,.59),detail.uniform(.21,.49))
     def plant(x,y,species,height,spacing=5,formal=False):
         if prototype is None:
             if not formal and not canopy.contains(Point(x,y)):return
@@ -225,6 +242,20 @@ def grow(env):
                 m=meshes[key]
                 shrub(m,u,v,rand(.72,1.25),'86ad6d' if j%3 else '719c62',j%3!=2)
                 meadow(m,u-dy*s,v+dx*s)
+    # Keep verges patchy, and keep the paving and civic forecourts open.
+    for line,width in centers:
+        if width<9:continue
+        for dist in range(11,int(line.length)-8,12):
+            a,b=line.interpolate(dist),line.interpolate(dist+1)
+            side=detail.choice([-1,1])
+            offset=(width*.5+detail.uniform(4.55,6.6))*side
+            x,y=a.x-(b.y-a.y)*offset,a.y+(b.x-a.x)*offset
+            key=('garden',*tile(x,y))
+            if not meshes.get(key) or not grass.contains(Point(x,y)):continue
+            for j in range(4):
+                f=detail.uniform(-1.2,1.2)
+                u,v=x+(b.x-a.x)*f,y+(b.y-a.y)*f
+                if grass.contains(Point(u,v)):blades(meshes[key],u,v,detail.uniform(.18,.4))
     # Shared woodland clumps. All positions are checked against the complete footprint
     # before emitting the reusable model, so collisions and art see the same clearings.
     rng.seed(2896)

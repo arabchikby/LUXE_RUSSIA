@@ -13,6 +13,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def render(directory):
     env={**os.environ,'SWATCHES':str(directory.resolve()),'W':'2464'}
     subprocess.run(['node',str(ROOT/'tools/preview.cjs')],check=True,env=env)
+    subprocess.run(['node',str(ROOT/'tools/guide.cjs')],check=True,env=env)
     for old,new in [('house','houses'),('interior','salon'),('arena','stadium')]:
         shutil.copyfile(ROOT/'views'/f'{new}.png',ROOT/f'{old}.png')
 
