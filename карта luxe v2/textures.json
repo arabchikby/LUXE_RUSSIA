@@ -35,6 +35,12 @@
     "img": "571ba21b",
     "width": "1024"
   },
+  "TREEC": {
+    "alphamode": "1",
+    "height": "1024",
+    "img": "5bd7c0cb",
+    "width": "512"
+  },
   "am_ap_concreteslabs": {
     "height": "512",
     "img": "9632d47a",
@@ -73,10 +79,23 @@
     "mipmode": "0",
     "width": "128"
   },
+  "europeanaspenleaves_rt_2": {
+    "alphamode": "1",
+    "height": "512",
+    "img": "778969b4",
+    "width": "512"
+  },
   "fabric_6": {
     "height": "512",
     "img": "202fc7f5",
     "width": "512"
+  },
+  "fieldgrassobj01": {
+    "alphamode": "1",
+    "height": "128",
+    "img": "922b11f3",
+    "mipmode": "0",
+    "width": "128"
   },
   "garplaster": {
     "height": "128",
@@ -104,6 +123,12 @@
     "img": "907589ce",
     "width": "256"
   },
+  "newtreeleaves128": {
+    "alphamode": "1",
+    "height": "512",
+    "img": "c1398f1c",
+    "width": "512"
+  },
   "okno_1": {
     "height": "128",
     "img": "2e9b1b64",
@@ -125,6 +150,26 @@
     "height": "512",
     "img": "857299a5",
     "width": "512"
+  },
+  "tree_birch_trunk1": {
+    "height": "128",
+    "img": "338ef54e",
+    "mipmode": "0",
+    "width": "256"
+  },
+  "tree_branches29": {
+    "alphamode": "1",
+    "height": "128",
+    "img": "a2d549d",
+    "mipmode": "0",
+    "width": "128"
+  },
+  "tree_branches31": {
+    "alphamode": "1",
+    "height": "128",
+    "img": "5000752a",
+    "mipmode": "0",
+    "width": "128"
   },
   "tree_branches44": {
     "alphamode": "1",

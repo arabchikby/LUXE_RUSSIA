@@ -19,16 +19,28 @@ def lines(f):
         r=[s.strip() for s in l.split(',')]
         if r[0].isdigit():yield r
 defs={int(row[0]):row[1] for f in base.rglob('*.IDE') for row in lines(f)}
+from collections import defaultdict
+locations=defaultdict(list)
 instances=[]
 for f in base.rglob('*.IPL'):
     for row in lines(f):
         assert defs[int(row[0])].lower()==row[1].lower(),row
         if row[1].startswith('lx2_'):
             x=records[row[1]]
-            assert int(row[0])==int(x['id']) and list(map(float,row[3:6]))==[float(x[k]) for k in 'xyz']
+            assert int(row[0])==int(x['id'])
+            position=tuple(map(float,row[3:6]))
+            locations[row[1]].append(position)
+            if row[1].startswith('lx2_wood'):
+                assert position[2]==3 and abs(position[0])<3000 and abs(position[1])<3000
+            else:assert position==tuple(float(x[k]) for k in 'xyz')
             assert row[6:]==['0','0','0','1','-1']
             instances.append(row[1])
-assert len(instances)==len(records)==len(set(instances))
+assert len(instances)==world['instances'] and set(instances)==set(records)
+for name,coords in locations.items():
+    assert len(set(coords))==len(coords)
+    assert len(coords)==1 or name.startswith('lx2_wood')
+    assert tuple(float(records[name][k]) for k in 'xyz') in coords
+assert sum(len(p) for n,p in locations.items() if n.startswith('lx2_wood'))==world['counts']['groves']
 assert len({int(r['id']) for r in records.values()})==len(records)
 assert road.geom_type=='Polygon' and road.is_valid and deck.covers(road)
 
@@ -60,6 +72,7 @@ print('DFF readback',len(graphics),flush=True)
 collisions={}
 floor=[]
 walls=[]
+trunks=[]
 insidefloor=[]
 insidewalls=[]
 for filename,b in streams('luxe2col.img'):
@@ -72,28 +85,44 @@ for filename,b in streams('luxe2col.img'):
         assert int(row['id'])==m.model_id
         assert len(m.mesh_faces)==int(row['col_faces'])
         collisions[name]=len(m.mesh_faces)
-        ox,oy,oz=[float(row[k]) for k in 'xyz']
-        v=[(x+ox,y+oy,z+oz) for x,y,z in m.mesh_verts]
-        for t in m.mesh_faces:
-            a,c,d=v[t.a],v[t.c],v[t.b]
-            lo=min(a[2],c[2],d[2])
-            hi=max(a[2],c[2],d[2])
-            if name.startswith('lx2_int'):
-                if lo==hi==820:
-                    p=Polygon([a[:2],c[:2],d[:2]])
-                    assert p.exterior.is_ccw
-                    insidefloor.append(p)
-                if lo<822.35 and hi>820.18:
-                    insidewalls.append(LineString([a[:2],c[:2],d[:2],a[:2]]))
-                continue
-            if lo==hi==3 and name.startswith('lx2_land'):
-                poly=Polygon([a[:2],c[:2],d[:2]])
-                assert poly.exterior.is_ccw
-                floor.append(poly)
-            elif lo<5.35 and hi>3.18:
-                walls.append(LineString([a[:2],c[:2],d[:2],a[:2]]))
+        for ox,oy,oz in locations[name]:
+            v=[(x+ox,y+oy,z+oz) for x,y,z in m.mesh_verts]
+            for t in m.mesh_faces:
+                a,c,d=v[t.a],v[t.c],v[t.b]
+                lo=min(a[2],c[2],d[2])
+                hi=max(a[2],c[2],d[2])
+                if name.startswith(('lx2_wood','lx2_garden')) and lo==3 and hi>6:
+                    trunks.append((a[0],a[1]))
+                if name.startswith('lx2_int'):
+                    if lo==hi==820:
+                        p=Polygon([a[:2],c[:2],d[:2]])
+                        assert p.exterior.is_ccw
+                        insidefloor.append(p)
+                    if lo<822.35 and hi>820.18:
+                        insidewalls.append(LineString([a[:2],c[:2],d[:2],a[:2]]))
+                    continue
+                if lo==hi==3 and name.startswith('lx2_land'):
+                    poly=Polygon([a[:2],c[:2],d[:2]])
+                    assert poly.exterior.is_ccw
+                    floor.append(poly)
+                elif lo<5.35 and hi>3.18:
+                    walls.append(LineString([a[:2],c[:2],d[:2],a[:2]]))
 assert set(graphics)==set(collisions)==set(records)
+assert sum(len(locations[k])*v for k,v in graphics.items())==world['placed_triangles']
+assert sum(len(locations[k])*v for k,v in collisions.items())==world['placed_collision']
 print('COL readback',len(collisions),flush=True)
+# Each trunk contributes two collision triangles per side, with three or four sides.
+from shapely import contains_xy,prepare,union_all
+from plan import islands,walks
+import numpy as np
+stats=world['counts']
+assert len(trunks)==stats['spruce']*6+(stats['birch']+stats['linden'])*8
+clear=islands.difference(road.buffer(4)).difference(union_all(walks).buffer(1))
+prepare(clear)
+samples_xy=np.asarray(trunks)
+ok=contains_xy(clear,samples_xy[:,0],samples_xy[:,1])
+assert ok.all(),samples_xy[~ok][:5]
+print('Trunks clear of roads and paths',stats['trees'],flush=True)
 ft=STRtree(floor)
 wt=STRtree(walls)
 def test(p,radius):

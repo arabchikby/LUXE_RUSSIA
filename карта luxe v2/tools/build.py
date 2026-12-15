@@ -545,45 +545,11 @@ for u,v in [(1446,1278),(1457,1044),(1250,1150),(1347,1352)]:
                 counts['containers']+=1
 
 
+planting_exclusions=[]
 avenue=streetscape(globals())
 counts['boulevard_trees']=len(avenue)
 
-# Low-poly canopies, trunk-only collision and street furniture.
-def plant(x,y):
-    p=Point(x,y)
-    if driveway.distance(p)<1 or not islands.contains(p) or p.distance(road)<3 or any(b.distance(p)<2 for b in blocks):return
-    m=meshes['garden',*tile(x,y)]
-    h=rng.uniform(4,9)
-    # Tapered trunk, two-sided crowns. Only the trunk is solid.
-    c=rng.choice(['cfe9a3','b3d998','9ab993','b3d998','cfe9a3'])
-    r=h*.027
-    phase=x*.73+y*.27
-    for j in range(4):
-        a,b=phase+pi*j/2,phase+pi*(j+1)/2
-        def ring(t,k,z):
-            return (x+r*k*cos(t),y+r*k*sin(t),3+h*z)
-        quad(m,ring(a,1,0),ring(b,1,0),ring(b,.44,.79),ring(a,.44,.79),'72563b',0)
-    def foliage(cx,cy,base,direction,w,t,color):
-        dx,dy=w*.5*cos(direction),w*.5*sin(direction)
-        v=[(cx-dx,cy-dy,base),(cx+dx,cy+dy,base),
-           (cx+dx,cy+dy,base+t),(cx-dx,cy-dy,base+t)]
-        quad(m,*v,color)
-        quad(m,*v[::-1],color)
-    for j in range(3):
-        foliage(x,y,3+h*.32,phase+j*pi/3,h*.78,h*.72,c)
-    for j in range(3):
-        a=phase+j*2*pi/3
-        foliage(x+h*.13*cos(a),y+h*.13*sin(a),3+h*(.31+.05*j),
-                a+pi*.5,h*.41,h*.43,'e2e6ac')
-    counts['trees']+=1
-for p in trees:plant(p.x,p.y)
-for p,c in lawns:
-    if c not in ('#465e56','#485e58','#505a58','#4c575b'):continue
-    x,y,a,b=p.bounds
-    for i in range(min(45,int(p.area/420))):
-        u,v=rng.uniform(x,a),rng.uniform(y,b)
-        if p.contains(Point(u,v)) and all(l.distance(Point(u,v))>1 for l in walks):
-            plant(u,v)
+# Park furniture.
 for x,y in [(1029,194),(692,731),(251,823),(1164,1176)]:
     x,y=world(x,y)
     m=meshes['garden',*tile(x,y)]
@@ -609,15 +575,9 @@ for line,w in centers:
             m=meshes['land',*tile(p.x,p.y)]
             cube(m,p.x,p.y,-7,3.2,3.2,9.8,'8d8e8c')
             counts['piers']+=1
-# Low frequency tree belts break up the broad grass strips along the coastline.
-reserved=union_all([p for p,c in lawns]+[g for g,k in plots]+walks+[box(sx-86,sy-74,sx+86,sy+74)])
-from shapely import prepare
-forest=islands.buffer(-7).difference(road.buffer(17)).difference(reserved.buffer(5))
-prepare(forest)
-for i in range(8400):
-    x,y=rng.uniform(-2900,2900),rng.uniform(-2750,2540)
-    if forest.contains(Point(x,y)):
-        plant(x,y)
+placements=defaultdict(list)
+from landscape import grow
+grow(globals())
 
 def build():
     master=(ROOT/'base/luxe.IDE').read_bytes().decode('cp1251').splitlines()
@@ -633,17 +593,25 @@ def build():
         kind,i,j=key
         name='lx2_'+kind+str(n)
         origin=interior_origins.get(key,((i+.5)*T,(j+.5)*T,3))
-        dff,col,tri,ncol=export(m,name,n,(0,0,3) if kind=='int' else origin)
+        if key in placements:origin=placements[key][0]
+        dff,col,tri,ncol=export(m,name,n,(0,0,3) if kind in ('int','wood') else origin)
         assert len(dff)<1024*1024 and col
         dffs[name+'.dff']=dff
         group='lv2%02d%02d.col'%((i+16)//4,(j+16)//4)
         if kind=='int':group='lv2i%d%d.col'%(i//3,j//3)
+        if kind=='wood':group='lv2woods.col'
         cols[group]+=col
-        dist={'land':299,'street':160,'arena':295,'garden':185,'block':295,'int':88}[kind]
-        flags=8 if kind=='garden' else 0
+        dist={'land':299,'street':160,'arena':295,'wood':170,'garden':185,'block':295,'int':88}[kind]
+        flags=8 if kind in ('garden','wood') else 0
         names.append(f'{n}, {name}, TIKIS, {dist}, {flags}')
         sector=8 if kind=='int' else min(7,max(1,1+int((3000-origin[1])*7/6000)))
-        groups[sector].append(f'{n}, {name}, 0, {origin[0]}, {origin[1]}, {origin[2]}, 0, 0, 0, 1, -1')
+        locations=placements.get(key,[origin])
+        for x,y,z in locations:
+            target=sector if kind!='wood' else min(7,max(1,1+int((3000-y)*7/6000)))
+            groups[target].append(f'{n}, {name}, 0, {x}, {y}, {z}, 0, 0, 0, 1, -1')
+        totals['instances']+=len(locations)
+        totals['placed_triangles']+=tri*len(locations)
+        totals['placed_collision']+=ncol*len(locations)
         manifest.append([name,n,sector,*origin,tri,ncol,group,len(dff)])
         lookup[key]=name
         totals['triangles']+=tri

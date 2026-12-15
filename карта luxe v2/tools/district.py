@@ -142,9 +142,12 @@ def streetscape(env):
                 house(x,y,width,depth,'office' if t%3 else 'urban',len(blocks),False)
                 layer(footprint.buffer(3.4,join_style=2).difference(footprint),3.055,'ada696')
                 from shapely import LineString
-                layer(LineString([(x,y),a]).buffer(1.4).difference(roads),3.062,'c7bca6')
+                entrance_path=LineString([(x,y),a]).buffer(1.4).difference(roads)
+                env['planting_exclusions'].append(entrance_path)
+                layer(entrance_path,3.062,'c7bca6')
     counts['infill']=len(blocks)-start
     bi=union_all(blocks).buffer(2)
+    planting_exclusions=env['planting_exclusions']
     # Side bays on wide, empty verges; reject sites where buildings, footpaths,
     # the waterfront or driveway access leave too little room to manoeuvre.
     restricted=union_all([bi,drive.buffer(2),*walks,*[p for p,c in lawns]])
@@ -160,6 +163,7 @@ def streetscape(env):
             width,depth=(11,3) if dx else (3,11)
             parcel=box(x-width,y-depth,x+width,y+depth)
             if restricted.intersects(parcel) or not islands.covers(parcel) or roads.distance(parcel)<2.2:continue
+            planting_exclusions.append(parcel)
             layer(parcel,3.044,'62656a')
             for i in range(-3,4):
                 u,v=x+dx*i*2.92,y+dy*i*2.92
@@ -198,12 +202,14 @@ def streetscape(env):
                     for k in range(6):
                         part(2.24,.82,1.48+k*.16,.82-.06*k,.04,.05,'446483',False)
                     part(-3.77,-.7,0,.58,.58,.92,'44565c')
+                    planting_exclusions.append(p.buffer(4.5))
                     counts['bus_stops']+=1
                 elif t%155==40 and side==-1:
                     part(0,0,0,.14,.14,3.12,'929897')
                     part(0,0,2.36,.12,.88,.83,'25466c',False)
                     for sign in (-1,1):
                         part(.069*sign,0,2.53,.04,.58,.47,'eee8c8',False)
+                    planting_exclusions.append(p.buffer(1))
                     counts['signs']+=1
                 else:
                     if rng.random()<.58:green.append((x,y))
@@ -215,6 +221,7 @@ def streetscape(env):
                             m=meshes['garden',*tile(sx,sy)]
                             cube(m,sx,sy,3,abs(dx)*2.4+.75,abs(dy)*2.4+.75,.32,'808388',True)
                             cube(m,sx,sy,3.31,abs(dx)*2.35+.65,abs(dy)*2.35+.65,.59,'486339',False)
+                            planting_exclusions.append(Point(sx,sy).buffer(1.6))
                             counts['hedges']+=1
                     continue
                 meshes['street',*tile(x,y)].extend(rotate(m,x,y,q)[0])

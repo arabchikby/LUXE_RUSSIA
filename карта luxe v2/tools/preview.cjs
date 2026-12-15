@@ -1,6 +1,13 @@
 const fs=require('fs'), sharp=require('sharp')
 const path=__dirname+'/../',img=fs.readFileSync(path+'files/texdb/luxe2.img')
 const rows=Object.fromEntries(fs.readFileSync(path+'models.csv','utf8').trim().split('\n').slice(1).map(line=>{let [name,,,x,y,z]=line.split(',');return [name,[+x,+y,+z]]}))
+const woods={}
+for(let i=1;i<=7;i++){
+ for(const row of fs.readFileSync(path+'files/data/maps/TETRTALA/luxe'+i+'.IPL','latin1').split('\n')){
+   const [,name,,x,y,z]=row.split(', ')
+   if(name?.startsWith('lx2_wood'))(woods[name]??=[]).push([+x,+y,+z])
+ }
+}
 const sub=(a,b)=>a.map((x,i)=>x-b[i]),dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],unit=a=>a.map(x=>x/Math.hypot(...a)),cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x]
 const cache={}
 const sw=process.env.SWATCHES||'swatches'
@@ -15,7 +22,9 @@ function scene(eye){
  let faces=[]
  const u=i=>img.readUInt32LE(i),h=i=>img.readUInt16LE(i)
  for(let i=0;i<u(4);i++){
- let d=i*32+8,off=u(d)*2048,n=img.toString('ascii',d+8,img.indexOf(0,d+8)).slice(0,-4),center=rows[n]
+ let d=i*32+8,off=u(d)*2048,n=img.toString('ascii',d+8,img.indexOf(0,d+8)).slice(0,-4)
+ for(const center of (woods[n]||[rows[n]])){
+ if(woods[n]&&Math.hypot(center[0]-eye[0],center[1]-eye[1])>190)continue
  if(Math.abs(center[2]-eye[2])>250||Math.hypot(center[0]-eye[0],center[1]-eye[1])>640)continue
  let p=off+36
  if(u(p)!==14)throw Error(n)
@@ -38,6 +47,7 @@ function scene(eye){
  faces.push([pts[a],pts[b],pts[e],[a,b,e].map(i=>img.readUInt32LE(c+i*4)),mats[h(t+4)],[coords(a),coords(b),coords(e)]])
  }
  }
+ }
  return faces
 }
 const W=+process.env.W||800,H=Math.floor(W*9/16),S=W>1000?3072:1536
@@ -57,7 +67,13 @@ function draw(name,eye,look,fov=74,room=false){
  for(let i=l;i<=r;i++,u+=dv/D,v-=dy/D){
  if(u<-.0000001||v<-.0000001||u+v>1.0000001)continue
  let q=a[2]+(b[2]-a[2])*u+(c[2]-a[2])*v,k=j*w+i
- if(buf[k]<q){if(!shadow){
+ if(buf[k]<q){
+ if(shadow&&tex){
+   const sx=Math.floor((a[3]*(1-u-v)+b[3]*u+c[3]*v)*256)&255
+   const sy=Math.floor((a[4]*(1-u-v)+b[4]*u+c[4]*v)*256)&255
+   if(tex[(sy*256+sx)*4+3]<112)continue
+ }
+ if(!shadow){
  let color=rgb
  if(tex){
  let X=(a[3]*(1-u-v)+b[3]*u+c[3]*v)/q*256-.5,Y=(a[4]*(1-u-v)+b[4]*u+c[4]*v)/q*256-.5
@@ -79,7 +95,9 @@ buf[k]=q
  function proj(p){return [W/2+lens*p[0]/p[2],H/2-lens*p[1]/p[2],1/p[2],p[3]/p[2],p[4]/p[2]]}
  const sh=p=>[(p[0]-eye[0]-sun[0]*p[2])*scale+S/2,(p[1]-eye[1]-sun[1]*p[2])*scale+S/2,p[2]]
  for(let [a,b,c,color,tex,uv] of faces){
- if(!room&&tex!==cache.birch&&tex!==cache.tree_branches44&&Math.max(a[2],b[2],c[2])>3.2)tri(sh(a),sh(b),sh(c),0,true)
+ if(!room&&Math.max(a[2],b[2],c[2])>3.2&&Math.hypot(a[0]-eye[0],a[1]-eye[1])<175){
+   tri([...sh(a),...uv[0]],[...sh(b),...uv[1]],[...sh(c),...uv[2]],0,true,tex)
+ }
  let poly=[a,b,c].map((t,index)=>{let p=sub(t,eye);return [dot(p,rt),dot(p,up),dot(p,fw),...uv[index]]})
  if(poly.every(p=>p[2]<.08))continue
  if(poly.some(p=>p[2]<.08)){
@@ -122,6 +140,11 @@ buf[k]=q
 }
 const [x,y]=JSON.parse(fs.readFileSync(path+'doors.json')).find(d=>d.kind==='villa').center
 const views=[
+['border',[112,1248,4.8],[93,1263,5.4],72],
+['drive',[-2060,2257,5.1],[-2061,2318,7.5],64],
+['walk',[314,1594,4.7],[273,1668,7.5],66],
+['green',[-2450,2094,5.5],[-2475,2190,9],74],
+['promenade',[115,1221,5.2],[18,1268,6.8],75],
 ['kitchen',[x-3,y+4.35,821.74],[x-10,y+6.45,821.22],78,true],
 ['avenue',[325,1718,5.5],[280,1900,8],71],
 ['houses',[-846,-1478,5.5],[-842,-1448,6.1],57],
@@ -139,15 +162,15 @@ const views=[
 ['center',[-22,1185,5],[23,1370,18]],
 ['bridge',[2007,12,6.7],[2007,-160,1]],
 ['villa',[-2452,2139,6.1],[-2477,2192,7.5],51],
-['manor',[-2086,2267,6.3],[-2061,2318,7.6],54],
+['manor',[-2057,2267,6.3],[-2061,2318,7.6],54],
 ['terrace',[-1715,2270,7],[-1744,2318,7],55],
 ['square',[65,1010,88],[0,1103,3],71],
-['road',[12,2040,5.3],[200,2040,9]],
+['road',[7,2033,5.3],[200,2040,9]],
 ['town',[325,1570,5.2],[326,1800,12]],
 ]
 ;(async()=>{await load();fs.mkdirSync(path+'views',{recursive:true});for(const v of views)if(process.argv.length<3||process.argv.includes(v[0]))await draw(...v)
  if(process.argv.length===2){
-   const layers=await Promise.all(['town','villa','salon','square'].map(async(n,i)=>({
+   const layers=await Promise.all(['avenue','manor','houses','high'].map(async(n,i)=>({
      input:await sharp(path+'views/'+n+'.png').resize(800,450).toBuffer(),
      left:i%2*808,top:Math.floor(i/2)*458
    })))

@@ -36,6 +36,14 @@ material('htswood_d',3,'744833')
 material('leather_white',1.2,'e7ded4 fcfaf2','fff9eb',.42)
 material('tree_branches44',0,'cfe9a3 b3d998 9ab993','f0f6da',.52)
 material('birch',0,'e2e6ac','dde9c4',.38)
+# Leaf clusters use a full alpha-tested bitmap per branch, in metres for bark.
+material('newtreeleaves128',0,'95b66d bbd58c 758e5a c8d99f','ffffed',.81)
+material('tree_branches31',0,'b3cc89 9fbe92','fffcea',.46)
+material('tree_branches29',0,'86ad6d 9bc384','f7ffde',.45)
+material('TREEC',0,'83c18b 6bac97 8fb46b','c2f2c8',.66)
+material('fieldgrassobj01',0,'a9d578 c8d78a','e3ffc1',.66)
+material('tree_birch_trunk1',2.8,'d2d4bc','fffbed',.27)
+material('europeanaspenleaves_rt_2',0,'a1c067 719c62','e2f4d4',.66)
 class Tint(tuple):
     pass
 
