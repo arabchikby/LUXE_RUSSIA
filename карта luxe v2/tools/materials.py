@@ -69,6 +69,8 @@ material('okno_2',0,'97b2ba','cad9e8',.27)
 material('trees_wall_02',0,'b9dbdf','f4f8e4',.02)
 material('kitchen',0,'e9e2d7','eee6da',.16)
 material('ws_stationfloor',3.8,'e0e0db','fffbf2',.15)
+# Alternate tints of the same reflected sky for curtain walls.
+material('okno_1',0,'224965 427188 314957','97c4db',.66)
 class Tint(tuple):
     pass
 

@@ -203,7 +203,26 @@ def streetscape(env):
                     for k in range(6):
                         part(2.24,.82,1.48+k*.16,.82-.06*k,.04,.05,'446483',False)
                     part(-3.77,-.7,0,.58,.58,.92,'44565c')
+                    for s in (-1,1):
+                        part(3.2*s,.04,1.27,.15,2.04,.13,'d5ac67',False)
+                        for k in range(3):
+                            part(s*(.59+k*.94),.85,1.35,.081,.19,1.62,'40505a',False)
+                    part(0,-.56,3.08,5.91,.16,.064,'fff1cd',False)
+                    part(0,.82,.69,4.06,.11,.28,'a97c52',False)
+                    part(-3.77,-.7,.92,.62,.62,.12,'353b40',False)
                     planting_exclusions.append(p.buffer(4.5))
+                    from streetfinish import digits
+                    def panel(left,right,front,height,tone):
+                        env['quad'](m,(left,front,height+3),(right,front,height+3),
+                                    (right,front,height+3.104),(left,front,height+3.104),tone)
+                    def marking(l,r,z,h,y,c):
+                        env['quad'](m,(l,y,z+3),(r,y,z+3),(r,y,z+3+h),(l,y,z+3+h),c)
+                    # Stop index and colour strip; numbering does not imply a bus route.
+                    marking(-3,-1.88,1.91,.72,.867,'203956')
+                    digits(str(counts['bus_stops']+1),-2.44,.842,2.04,.45,marking)
+                    panel(-3,-1.88,.845,1.91,['4ea387','dcaf48','d15848'][li%3])
+                    for x0 in (-1.63,0,1.63):
+                        part(x0,.41,.56,.084,.49,.25,'383f42',False)
                     counts['bus_stops']+=1
                 elif t%155==40 and side==-1:
                     part(0,0,0,.14,.14,3.12,'929897')

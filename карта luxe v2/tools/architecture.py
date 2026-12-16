@@ -192,8 +192,8 @@ def fittings(m,w,d,h,kind,seed,cube,quad):
 
 def bake(m,w,d,h,kind,seed):
     """Subdivide large finishes for vertex lighting, leaving the collision mesh unchanged."""
-    public=kind in ('warehouse','showroom')
-    step=1.95 if public else (.90 if kind=='villa' else .74)
+    public=kind in ('warehouse','showroom','civic')
+    step=1.08 if kind=='civic' else 1.95 if public else (.90 if kind=='villa' else .74)
     output=[]
     bounds=set()
     i=0
@@ -268,7 +268,15 @@ def bake(m,w,d,h,kind,seed):
         if public:
             lamp=.8*exp(-.055*(abs(x)-w*.24)**2)
             sky=.34
-        fill=.93 if public else .88
+        fill=.88 if public else .82
+        if kind=='civic':
+            # Falloff from the facade glazing, counter spotlights and waiting rows.
+            sky=.13+.69*exp(-.18*(dx-.89)**2-.19*(z-1.57)**2)
+            strip=abs(x)-1.74-2.96*round((abs(x)-1.74)/2.96)
+            lamp=.58*exp(-(.19+.61*ceiling)*strip**2)
+            lamp+=.44*exp(-.19*(y-3.11)**2-.004*x*x)
+            if y>7 and abs(x)<6:lamp+=.85*exp(-.33*(z-2.84)**2)
+            fill=.76
         warmth=(.44+.21*ceiling)*lamp
         return tuple(shade*(fill+sky*cool+warmth*hot) for cool,hot in [(.41,1),(.50,.76),(.61,.46)])
     def sample(p,base,key):
@@ -323,8 +331,7 @@ def frontage(m,w,d,H,kind,seed,cube,quad):
         if commercial:
             # A narrow brushed fascia and a backlit shop sign above the front entrance.
             p(0,f-1.64,2.77,3.66,.11,.49,'213d42')
-            for j in range(-3,4):
-                p(j*.389,f-1.703,2.9,.23,.042,.074 if j%2 else .145,'fff3ce')
+
         if H>10:
             # Glazed stairwells on selected blocks, articulated roof lines on the others.
             if seed%4 in (0,2):

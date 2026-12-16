@@ -111,10 +111,24 @@ static const Float:Passages[][7] = {
     {950.9010, 761.0980, 4.0000, -2062.0000, -1153.6000, 821.0800, 180.0000},
     {292.3370, 1744.0940, 4.0000, -1940.0000, -1153.6000, 821.0800, 90.0000},
     {1727.4520, 1390.0140, 4.0000, -1818.0000, -1153.6000, 821.0800, 90.0000},
-    {-387.4470, 2062.6240, 4.0000, -1696.0000, -1153.6000, 821.0800, 180.0000}
+    {-387.4470, 2062.6240, 4.0000, -1696.0000, -1153.6000, 821.0800, 180.0000},
+    {-2020.3620, 2135.8490, 4.0000, -1574.0000, -1153.6000, 821.0800, 0.0000},
+    {2231.5420, 848.8840, 4.0000, -1452.0000, -1153.6000, 821.0800, 180.0000},
+    {2212.1850, -1241.2210, 4.0000, -1330.0000, -1153.6000, 821.0800, 90.0000},
+    {-2199.7640, -2059.5130, 4.0000, -1208.0000, -1153.6000, 821.0800, 180.0000},
+    {-1772.5480, 365.1300, 4.0000, -1086.0000, -1153.6000, 821.0800, 90.0000},
+    {-478.6550, -1718.4120, 4.0000, -964.0000, -1153.6000, 821.0800, 90.0000},
+    {1231.2690, -1770.6720, 4.0000, -842.0000, -1153.6000, 821.0800, 90.0000},
+    {2407.9160, -1109.1310, 4.0000, -720.0000, -1153.6000, 821.0800, 180.0000},
+    {1129.4330, 2058.8080, 4.0000, -598.0000, -1153.6000, 821.0800, 180.0000},
+    {2362.2750, -2108.4260, 4.0000, -476.0000, -1153.6000, 821.0800, 0.0000},
+    {-1726.7460, -2283.1930, 4.0000, -354.0000, -1153.6000, 821.0800, 90.0000}
 };
 
 static Text3D:Labels[sizeof(Passages)][2];
+static Markers[sizeof(Passages)][2];
+static Arrival[MAX_PLAYERS];
+static ReleaseTimer;
 static Pending[MAX_PLAYERS];
 static Timers[MAX_PLAYERS];
 
@@ -132,7 +146,7 @@ public FinishPassage(playerid)
 public OnPlayerDisconnect(playerid, reason)
 {
     if (Timers[playerid]) KillTimer(Timers[playerid]);
-    Pending[playerid] = Timers[playerid] = 0;
+    Arrival[playerid] = Pending[playerid] = Timers[playerid] = 0;
     return 1;
 }
 
@@ -140,7 +154,11 @@ public OnFilterScriptExit()
 {
     for (new i=0; i<sizeof(Passages); i++)
         for (new j=0; j<2; j++)
+        {
+            if (Markers[i][j] != -1) DestroyPickup(Markers[i][j]);
             if (Labels[i][j] != Text3D:INVALID_3DTEXT_ID) Delete3DTextLabel(Labels[i][j]);
+        }
+    if (ReleaseTimer) KillTimer(ReleaseTimer);
     for (new i=0; i<MAX_PLAYERS; i++)
     {
         if (Timers[i]) KillTimer(Timers[i]);
@@ -153,39 +171,72 @@ public OnFilterScriptInit()
 {
     for (new i=0; i<sizeof(Passages); i++)
     {
-        Labels[i][0] = Create3DTextLabel("/enter", 0xFFE2A3FF, Passages[i][0], Passages[i][1], Passages[i][2]+0.6, 12.0, 0, 1);
-        Labels[i][1] = Create3DTextLabel("/exit", 0xFFE2A3FF, Passages[i][3], Passages[i][4], Passages[i][5]+0.6, 7.0, 0, 1);
+        for (new side=0; side<2; side++)
+        {
+            new j=side*3;
+            Markers[i][side]=CreatePickup(1318, 1, Passages[i][j], Passages[i][j+1], Passages[i][j+2], 0);
+            if (Markers[i][side]==-1) printf("Missing LUXE marker %d side %d", i, side);
+        }
+        Labels[i][0] = Create3DTextLabel("ENTER | /enter", 0xFFE2A3FF, Passages[i][0], Passages[i][1], Passages[i][2]+0.6, 12.0, 0, 1);
+        Labels[i][1] = Create3DTextLabel("EXIT | /exit", 0xFFE2A3FF, Passages[i][3], Passages[i][4], Passages[i][5]+0.6, 7.0, 0, 1);
     }
+    ReleaseTimer=SetTimer("ReleaseArrivals", 350, true);
+    if (!ReleaseTimer) print("LUXE automatic markers unavailable");
     print("LUXE V2 | /enter and /exit online");
     return 1;
+}
+
+forward ReleaseArrivals();
+public ReleaseArrivals()
+{
+    for (new id=0; id<MAX_PLAYERS; id++)
+    {
+        if (!Arrival[id] || Pending[id]) continue;
+        new key=Arrival[id]-1, k=key/2, j=(key%2)*3;
+        if (!IsPlayerConnected(id) || !IsPlayerInRangeOfPoint(id, 2.1, Passages[k][j], Passages[k][j+1], Passages[k][j+2]))
+            Arrival[id]=0;
+    }
+    return 1;
+}
+
+static Travel(playerid,k,bool:back,Float:radius)
+{
+    if (GetPlayerState(playerid) != PLAYER_STATE_ONFOOT || GetPlayerInterior(playerid) != 0
+        || GetPlayerVirtualWorld(playerid) != 0) return 0;
+    new i=back ? 3 : 0, j=3-i;
+    if (!IsPlayerInRangeOfPoint(playerid,radius,Passages[k][i],Passages[k][i+1],Passages[k][i+2])) return 0;
+    // Example for the test server. Apply ownership checks here before a live deployment.
+    if (Pending[playerid]) return 1;
+    // Allow client-side streaming before restoring movement.
+    Pending[playerid] = 1;
+    TogglePlayerControllable(playerid, 0);
+    Timers[playerid] = SetTimerEx("FinishPassage", 1400, false, "i", playerid);
+    if (!Timers[playerid])
+    {
+        FinishPassage(playerid);
+        return 1;
+    }
+    Arrival[playerid]=1+2*k+j/3;
+    SetPlayerPos(playerid, Passages[k][j], Passages[k][j+1], Passages[k][j+2]);
+    SetPlayerFacingAngle(playerid, back ? Passages[k][6] : 0.0);
+    SetCameraBehindPlayer(playerid);
+    return 1;
+}
+
+public OnPlayerPickUpPickup(playerid,pickupid)
+{
+    if (pickupid<0 || !ReleaseTimer || Pending[playerid] || Arrival[playerid]) return 0;
+    for (new k=0; k<sizeof(Passages); k++)
+        for (new side=0; side<2; side++)
+            if (Markers[k][side]==pickupid) return Travel(playerid,k,side==1,1.75);
+    return 0;
 }
 
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     new bool:back = !strcmp(cmdtext, "/exit", true);
     if (!back && strcmp(cmdtext, "/enter", true)) return 0;
-    if (GetPlayerState(playerid) != PLAYER_STATE_ONFOOT || GetPlayerInterior(playerid) != 0
-        || GetPlayerVirtualWorld(playerid) != 0) return 0;
-    new i = back ? 3 : 0;
-    new j = 3-i;
-    for (new k = 0; k < sizeof(Passages); k++)
-    {
-        if (!IsPlayerInRangeOfPoint(playerid, 2.5, Passages[k][i], Passages[k][i+1], Passages[k][i+2])) continue;
-        // Example for the test server. Apply ownership checks here before a live deployment.
-        if (Pending[playerid]) return 1;
-        // Allow client-side streaming before restoring movement.
-        Pending[playerid] = 1;
-        TogglePlayerControllable(playerid, 0);
-        Timers[playerid] = SetTimerEx("FinishPassage", 1400, false, "i", playerid);
-        if (!Timers[playerid])
-        {
-            FinishPassage(playerid);
-            return 1;
-        }
-        SetPlayerPos(playerid, Passages[k][j], Passages[k][j+1], Passages[k][j+2]);
-        SetPlayerFacingAngle(playerid, back ? Passages[k][6] : 0.0);
-        SetCameraBehindPlayer(playerid);
-        return 1;
-    }
+    for (new k=0; k<sizeof(Passages); k++)
+        if (Travel(playerid,k,back,2.5)) return 1;
     return 0;
 }

@@ -1,7 +1,8 @@
 """LUXE civic sites. Positive Y points away from the street in each lot."""
 from math import sin,cos,pi,hypot
 from shapely import box,Point
-from architecture import lathe,bake
+from architecture import lathe
+from suites import suite
 
 # Location, rotation in quarter turns, main structure width, storeys, trim, wall.
 SITES=[
@@ -10,49 +11,47 @@ SITES=[
  ('traffic','ГИБДД',1403.819,101.205,3,39,2,'1c5392','d8cdb4'),
  ('rescue','МЧС',-1151.91,297.768,1,44,2,'c63726','bb5b39'),
  ('hospital','БОЛЬНИЦА',950.901,774.048,0,46,5,'177d82','d8cdb4'),
- ('bank','БАНК',279.387,1744.094,1,36,4,'116452','353b40'),
+ ('bank','СБЕР',279.387,1744.094,1,36,4,'137948','353b40'),
  ('press','НОВОСТИ',1714.502,1390.014,1,38,3,'683961','849591'),
- ('taxi','ТАКСИ',-387.447,2075.574,0,34,2,'e7a72b','49535f')
+ ('taxi','ТАКСИ',-387.447,2075.574,0,34,2,'e7a72b','49535f'),
+ ('alfa','АЛЬФА',-2020.362,2122.899,2,32,3,'b92529','d6ddd8'),
+ ('vtb','ВТБ',2231.542,861.834,0,40,5,'144483','849591'),
+ ('tbank','Т-БАНК',2199.235,-1241.221,1,36,2,'e1ad2d','353b40'),
+ ('ozon','ОЗОН БАНК',-2199.764,-2046.563,0,32,2,'1d59bb','d8cdb4'),
+ ('psb','ПСБ',-1785.498,365.13,1,38,3,'27395a','bb5b39'),
+ ('mts','МТС БАНК',-491.605,-1718.412,1,29,2,'bc2e38','d9d4c5'),
+ ('taxiriver','РЕЧНОЕ',1218.319,-1770.672,1,32,2,'237d70','647ba3'),
+ ('taxidock','ПОРТ',2407.916,-1096.181,0,40,3,'bc6333','bb5b39'),
+ ('garage','БОКС',1129.433,2071.758,0,38,2,'804238','bb5b39'),
+ ('pier','ДОК',2362.275,-2121.376,2,41,2,'345166','79868e'),
+ ('clubhouse','КЛУБ',-1739.696,-2283.193,1,32,2,'553a47','a25842')
 ]
-# Polylines in a 4 by 6 grid. Geometry lettering remains legible without a custom TXD.
-LETTERS={
- 'А':'0046 4620 0131','Б':'460600403303','В':'000636453303 33413000',
- 'Г':'000646','Д':'00163640 00014140','И':'06004640','К':'0006 0346 0340',
- 'Л':'0016264640','М':'0006234640','Н':'0006 0343 4046','О':'103041453616050110',
- 'П':'00064640','Р':'000636453303','С':'4536160501103041','Т':'0646 2620',
- 'Ц':'06014146 415150','Ч':'060343 4640','Ь':'06000333413000',
- 'Э':'0516364541301001 2343','Я':'40461605031343 2300'
-}
-LETTERS.update({'А':'002640 1232','Б':'46060030413203','В':'000636453303 33413000',
-                'Л':'00164640','Д':'01163641 00014140','Ь':'060030413303',
-                'Ц':'06014146 415150','Я':'40461605041343 2300'})
-def sign(m,quad,text,x,y,z,unit,color):
-    for i,ch in enumerate(text):
-        left=x+(i-len(text)/2)*6*unit
-        for stroke in LETTERS[ch].split():
-            pts=[(left+int(a)*unit,z+int(b)*unit) for a,b in zip(stroke[::2],stroke[1::2])]
-            for (a,b),(c,d) in zip(pts,pts[1:]):
-                length=hypot(c-a,d-b)
-                if length==0:continue
-                u,v=(c-a)*unit*.42/length,(d-b)*unit*.42/length
-                quad(m,(a-u+v,y,b-v-u),(c+u+v,y,d+v-u),(c+u-v,y,d+v+u),(a-u-v,y,b-v+u),color)
+BANKS=('bank','alfa','vtb','tbank','ozon','psb','mts')
+TAXIS=('taxi','taxiriver','taxidock')
+CLUBS=('garage','pier','clubhouse')
+def category(role):
+    return 'bank' if role in BANKS else 'taxi' if role in TAXIS else 'club' if role in CLUBS else 'service'
+from frontage import sign,elevation,forecourt
 
-GARAGES={'rescue','traffic','taxi'}
+GARAGES={'rescue','traffic','garage','pier',*TAXIS}
 
 def exterior(env,role,title,w,floors,accent,wall):
+    variant=role
+    if role in TAXIS:role='taxi'
     cube,quad=env['cube'],env['quad']
     m=[]
     def p(x,y,z,a,b,h,c,solid=False):cube(m,x,y,3+z,a,b,h,c,solid)
     def plane(x,y,z,a,h,c):
         quad(m,(x-a/2,y,z+3),(x+a/2,y,z+3),(x+a/2,y,z+h+3),(x-a/2,y,z+h+3),c)
     H=4.8+(floors-1)*3.65
-    p(0,0,0,w,20,H,wall,True)
+    finish={'city':'e3d6bf','hospital':'d6ddd8','police':'e1cead','traffic':'849591','taxi':'79868e'}.get(role,wall)
+    p(0,0,0,w,20,H,finish,True)
     p(0,0,H,w+.85,20.85,.39,'474844',True)
     p(0,-10.24,H-.47,w+.66,.57,.38,accent)
     p(0,-10.17,0,w,.34,.52,'353b40')
     # Rear service elevation and side bays.
     for s in (-1,1):
-        p(s*(w/2-.24),-10.19,.06,.58,.5,H,accent)
+        p(s*(w/2-.24),-10.19,.06,.58,.5,H,accent if role not in ('city','bank') else wall)
         p(s*w*.285,2,H+.39,4.4,3.4,1.44,'79868e',True)
         for j in range(floors):
             z=1.26+j*3.65
@@ -68,11 +67,27 @@ def exterior(env,role,title,w,floors,accent,wall):
             for j in range(floors):
                 if j==0 and role in GARAGES:continue
                 z=1.06+j*3.65+(.67 if j else 0)
-                p(x,-10.12,z-.14,span-.23,.23,2.53,'253849')
+                # Set the glass behind a projecting jamb and reveal.
+                b=span*{'city':.61,'police':.68,'rescue':.72,'hospital':.84,'taxi':.81}.get(role,.92)
+                h=2.07 if role in ('rescue','traffic','taxi') else 2.32
+                if role in ('bank','press','vtb','ozon'):z-=.3;h=2.98
+                frame={'city':'eae4d1','hospital':'eaf1ec','police':'f2ede0'}.get(role,'37434a')
+                p(x,-10.12,z-.12,b+.23,.27,h+.24,frame)
+                plane(x,-10.269,z-.044,b+.085,h+.088,'24333f')
+                glass=['425765','677f8b','55707b','425765','97b2ba']
                 for dx in (-1,1):
-                    plane(x+dx*span*.224,-10.255,z,span*.41,2.22,'677f8b' if role!='bank' else '425765')
-                p(x,-10.31,z+1.6,span-.29,.105,.064,'c2c7c5')
-                p(x,-10.3,z-.15,span-.19,.47,.12,'878987')
+                    tone=glass[(3*j+k*7+s+dx)%len(glass)]
+                    if role in ('bank','press','vtb','ozon'):tone=['224965','427188','314957'][(3*k+j+dx+s)%3]
+                    plane(x+dx*b*.25,-10.29,z,b*.48,h,tone)
+                p(x,-10.339,z+h*.72,b,.12,.078,frame)
+                p(x,-10.339,z,.077,.12,h,frame)
+                p(x,-10.331,z-.17,b+.34,.52,.143,'a7afb0')
+                if role in ('city','police'):
+                    p(x,-10.22,z+h+.12,b+.42,.52,.17,'e7e1d0')
+                if (k+j*3+s)%5==0 and role not in ('city','bank','hospital'):
+                    # Facade-mounted condenser with separate louvres.
+                    p(x,-10.34,z-.93,1.16,.62,.67,'c9c8bc')
+                    for r in range(5):p(x-.08,-10.67,z-.81+.093*r,.8,.044,.042,'545e62')
             if role in GARAGES and k%2==0:
                 width=span*2-.42 if k+1<n else span-.42
                 x+=s*(width-span+.42)/2
@@ -86,7 +101,7 @@ def exterior(env,role,title,w,floors,accent,wall):
     p(0,-10.32,.02,10.84,.68,H-.08,'263744')
     for j in range(1,floors):
         for i in range(-2,3):plane(i*2.04,-10.692,5.05+(j-1)*3.65,1.93,3.28,'55707b')
-    p(0,-10.79,.025,4.72,.28,3.36,'425765')
+    p(0,-10.79,.025,4.72,.28,3.36,'7695ab')
     for i in (-1,0,1):p(i*2.29,-10.96,0,.102,.105,3.39,'c2c7c5')
     p(0,-10.96,2.73,4.68,.105,.11,'c2c7c5')
     for s in (-1,1):
@@ -100,12 +115,18 @@ def exterior(env,role,title,w,floors,accent,wall):
         p(s*4.88,-14.4,0,.68,.68,.46,'808388')
     p(0,-12.77,3.6,12.36,5.79,.42,accent,True)
     p(0,-15.72,3.69,12.13,.085,.085,'f9dfae')
-    p(0,-15.32,3.98,12.2,.56,2.01,accent if role!='taxi' else '283038')
-    sign(m,quad,title,0,-15.64,7.31,min(.226,11/(len(title)*6)),'ffcd47' if role=='taxi' else 'fff6d8')
+    plate={'tbank':'242626','city':'263746','bank':'1a3d36','taxi':'283038','rescue':'962b23','hospital':'126368'}.get(role,accent)
+    p(0,-15.31,3.91,12.2,.56,1.34,plate,True)
+    p(0,-15.31,5.25,12.39,.71,.093,'bec4c2')
+    p(0,-15.63,4.02,12.2,.13,.045,'b89968')
+    sign(m,quad,title,0,-15.65,7.195,.137,'ffcd47' if variant in ('tbank','taxi') else 'fff6e7')
     if role=='city':
         for i in (-4,-3,-2,2,3,4):
             x=i*4.28
-            p(x,-12.2,0,1.1,1.1,H-.2,'f1ead7',True)
+            p(x,-12.2,0,.96,.96,H-.2,None,True)
+            lathe(m,x,-12.2,3,[(.79,.53),(.79,.7),(.69,.78),(.67,.94),(.62,1.04),
+                  (.56,H-1.89),(.64,H-1.8),(.64,H-1.67),(.58,H-1.58),(.78,H-1.21),
+                  (.82,H-1.13),(.82,H-.69)],'f2ecda',16)
             for z in (0,H-.69):p(x,-12.2,z,1.56,1.56,.54,'c7c2ba',True)
         p(0,-11.7,H-.34,w+1,4.85,.81,'d9d3c3',True)
         for j,c in enumerate(['c13939','2e57a2','fafafa']):p(1.63,0,H+3.14+j*.61,3.24,.085,.61,c)
@@ -133,8 +154,8 @@ def exterior(env,role,title,w,floors,accent,wall):
             for j in (-1,1):p(a+j*1.11,0,H+11,.47,.5,3.2,'e4e4de')
     if role=='taxi':
         for i in range(36):
-            p((i-17.5)*.89,-10.67,4.34,.89,.18,.43,'343738' if i%2 else accent)
-            p((i-17.5)*.89,-10.67,4.77,.89,.18,.43,accent if i%2 else '343738')
+            p((i-17.5)*w/36,-10.67,4.34,w/36,.18,.43,'343738' if i%2 else accent)
+            p((i-17.5)*w/36,-10.67,4.77,w/36,.18,.43,accent if i%2 else '343738')
     # District-specific rooflines, sun screens and bay trim.
     if role=='city':
         for y,trim in [(-14.07,'bcb6a2'),(-14.17,'ebe2c8')]:
@@ -205,156 +226,16 @@ def exterior(env,role,title,w,floors,accent,wall):
             p(s*23,y,0,.15,.15,5.97,'394452',True)
             p(s*23,y,5.95,.88,.56,.14,'30424e')
             p(s*23,y,5.9,.67,.4,.06,'fff4d7')
-    for j in range(12):flat(0,-32.2+j*1.14,3.68,.54,3.083,'f0efe8')
+    if role in CLUBS:
+        flat(0,-26,3.46,14,3.087,'b7b8ad')
+    else:
+        for j in range(13):flat(0,-32.2+j*1.04,3.31,.438,3.083,'f0efe8')
+    from branches import branch
+    branch(m,p,quad,variant,w,H,accent)
+    elevation(m,quad,p,plane,role,w,H,accent)
+    forecourt(m,quad,p,flat,role,accent,role in GARAGES)
     return m
 
-
-def lobby(env,role,title,accent):
-    cube,quad=env['cube'],env['quad']
-    m=[]
-    def p(x,y,z,b,t,h,c,solid=False):cube(m,x,y,z+3,b,t,h,c,solid)
-    p(0,0,-.3,26.4,20.4,.3,'b7b8ad',True)
-    p(0,0,0,25.8,19.8,.075,'e0e0db' if role!='press' else '624128')
-    p(0,0,4.45,26.2,20.2,.25,'f5f2e7',True)
-    for side in [-1,1]:
-        p(side*12.9,0,0,.2,20,4.45,'ece2d1',True)
-        p(0,side*9.9,0,26,.2,4.45,'e0dbcc',True)
-        p(side*12.72,0,.09,.15,19.6,.23,accent)
-        for j in range(-3,4):
-            p(side*12.76,j*2.66,.9,.105,2.4,2.79,'bcdbed')
-            p(side*12.68,j*2.66,.93,.06,2.38,2.71,'b9dbdf')
-            p(side*12.62,j*2.66,2.81,.07,2.5,.085,'fefae5')
-        p(side*12.58,0,.83,.45,19.52,.11,'d7d7cb')
-        for j in range(4):
-            p(side*(1.74+j*2.96),0,4.29,.24,19.44,.15,'363c43')
-            for i in range(-2,3):p(side*(1.74+j*2.96),i*3.74,4.21,.133,2.88,.09,'fff1cd')
-        # Waiting area faces the central aisle.
-        rows=2 if role in ('city','hospital','traffic') else 1
-        for j in range(rows):
-            x=side*((4.25 if rows==2 else 6.3)+j*3.91)
-            for k in range(4):
-                y=-6.59+k*1.19
-                p(x,y,.09,1.04,1.13,.45,'38444a',True)
-                p(x,y,.54,1.08,1.14,.12,accent)
-                p(x+side*.47,y,.66,.15,1.13,.63,accent,True)
-                p(x-side*.03,y+.54,.63,.86,.09,.24,'444a4a')
-        # Open side passages to the staff area, solid reception and monitors.
-        length={'bank':7.3,'hospital':5.84,'taxi':4.15,'press':3.68,'rescue':4.6}.get(role,6.52)
-        surface={'city':'624128','bank':'344540','hospital':'f2f6f4','press':'20232c','police':'384956'}.get(role,accent)
-        x=side*length/2
-        p(x,3.09,.08,length-.015,1.21,1.09,surface,True)
-        p(x,3.09,1.17,length,1.39,.12,'ddd6cd')
-        p(x,2.443,.24,length-.11,.1,.085,'e9bd76')
-        if role in ('city','press','bank'):
-            for j in range(int(length/.27)):
-                p(side*(j+.5)*.27,2.46,.32,.13,.16,.79,'a17c53' if role!='press' else '5c435c')
-        if role in ('hospital','traffic','police'):
-            p(x,2.42,.71,length-.08,.16,.33,accent)
-        for i in ([length*.25,length*.75] if length>5 else [length*.58]):
-            p(i*side,3.15,1.29,.12,.18,.38,'31363c')
-            p(i*side,3.15,1.57,.96,.14,.58,'1e2932')
-            p(i*side,3.067,1.62,.85,.04,.47,'586c7a')
-        if role in ('bank','police'):
-            for j in range(3):
-                b=side*j*length/2
-                if side<0 and not j:continue
-                p(b,3.06,1.29,.077,1.26,1.69,'ad956c' if role=='bank' else '566576')
-            p(x,2.57,2.85,length,.43,.31,surface)
-            p(x,2.58,2.81,length-.13,.49,.058,'fff4ca')
-        if role=='hospital':
-            for j in range(4):
-                p(side*(.85+1.38*j),2.96,2.86,.97,.24,.59,'1c3844')
-                for k in range(2):
-                    p(side*(.85+1.38*j),2.83,3.01+k*.18,.63,.04,.058,'96e9ca')
-            p(side*3,2.92,3.54,6,.56,.27,'177d82')
-            p(side*2.68,2.92,3.81,.06,.06,.64,'485662')
-            p(side*2.68,-3.23,.084,.12,8.42,.012,'177d82')
-            for j in (-1,1):
-                p(side*6.76,j*2.42,.08,.54,.59,4.37,'eee9dd',True)
-                p(side*6.76,j*2.42,.9,.57,.62,.62,'177d82')
-        elif role=='press':
-            # Twin studio backdrops, monitors and camera stands.
-            p(side*6.06,4.67,.08,3.95,.49,3.87,'20232c',True)
-            for j in (-1,1):
-                for k in (-1,1):
-                    p(side*6.06+j*.94,4.39,1.97+k*.67,1.81,.09,1.27,'55707b' if k*j>0 else '693669')
-            p(side*6.06,4.31,.43,3.8,.12,.06,'edcbfd')
-            lathe(m,side*4.98,.35,3.08,[(.48,0),(.48,.09),(.06,.16),(.06,1.59),(0,1.59)],'31363c')
-            p(side*4.98,.35,1.61,.62,.89,.36,'1e2932',True)
-            p(side*4.98,.35,.08,.13,.13,1.53,'31363c',True)
-            p(side*4.98,.35,1.97,.35,.36,.07,'a03838')
-        elif role=='city':
-            for y in (-1.12,5.48):
-                col=side*7.63
-                p(col,y,.08,.91,.91,4.37,'ded8bf',True)
-                for z in (.08,4.08):p(col,y,z,1.25,1.25,.36,'b0a489',True)
-            for i in (-1,1):
-                col=side*(3.27+i*1.38)
-                lathe(m,col,1.8,6.06,[(.49,0),(.46,.32),(.39,.39),(0,.39)],'e6bd83',12)
-                p(col,1.8,3.45,.041,.041,1,'afa184')
-        elif role in ('taxi','rescue','traffic'):
-            # Dispatch benches or an information panel facing the waiting area.
-            b=side*(length+1.22)
-            p(b,3.65,.08,1.51,.74,2.35,'31363c',True)
-            p(b,3.25,.65,1.29,.09,1.62,'203445')
-            for j in range(7):
-                p(b,3.18,.78+j*.19,1.01,.07,.06,accent if j%3 else 'f2f2e9')
-            if role=='taxi':
-                for i in range(12):
-                    p(side*(i+.5)*.33,2.44,.59,.33,.19,.33,'e7a72b' if i%2 else '343738')
-            if role=='rescue':
-                for i in range(3):
-                    p(side*(6.99+1.04*i),2.1,.08,.99,.85,2.32,'a83b2d',True)
-                    for j in range(4):p(side*(6.99+1.04*i),1.65,1.69+j*.12,.74,.061,.042,'482c2b')
-                    p(side*(6.99+1.04*i),1.64,.46,.96,.095,.11,'efdf9c')
-        for y in (-8.2,1.25):
-            x=side*10.96
-            p(x,y,.08,.82,.82,.85,'b6b3a7',True)
-            for k in range(4):
-                t=k*pi/4
-                u,v=cos(t)*.68,sin(t)*.68
-                pts=[(x-u,y-v,3.89),(x+u,y+v,3.89),(x+u,y+v,5.61),(x-u,y-v,5.61)]
-                for ring in (pts,pts[::-1]):quad(m,*ring,'e2e6ac')
-    p(0,-9.64,.08,4.32,.21,3.08,'7695ab')
-    p(0,8.8,0,15,.66,4.38,accent,True)
-    sign(m,quad,title,0,8.42,5.18,.228,'fff7da' if role!='taxi' else '203245')
-    for j in range(13):p((j-6)*1.15,8.38,.12,.57,.19,1.47,'624128')
-    if role in ('police','traffic','bank','city'):
-        for side in (-1,1):
-            for j in range(2):
-                x=side*(8.92+j*1.77)
-                p(x,7.49,.08,1.57,1.36,2.36,'384956',True)
-                p(x,6.73,1.23,1.13,.22,.87,'1d3136')
-                p(x,6.58,1.31,.92,.09,.71,'6899a4')
-                p(x,6.64,.94,1.25,.52,.17,accent)
-                p(x,6.75,2.24,1.37,.18,.079,'fff1cd')
-        if role=='bank':
-            for side in (-1,1):
-                for j in range(3):
-                    x,y=side*3.61,.69-j*2.4
-                    lathe(m,x,y,3.08,[(.25,0),(.25,.07),(.046,.16),(.046,.95),(.095,1.06),(0,1.1)],'ad956c')
-                    if j<2:p(x,y-1.2,.95,.063,2.41,.092,'116452')
-    elif role=='hospital':
-        for s in (-1,1):
-            for i in range(2):
-                x=s*(8.87+i*2.11)
-                p(x,6.34,.08,1.15,2.66,.61,'758793',True)
-                p(x,6.34,.69,1.23,2.75,.19,'fcfaf2')
-                p(x,7.22,.88,.95,.6,.16,'cbc9b9')
-                p(x,5.92,.89,1.24,1.57,.055,'67a9aa')
-    elif role=='press':
-        for s in [-1,1]:
-            p(s*9.68,7.39,.08,4,.97,2.88,'23313f',True)
-            for i in [-1,1]:p(s*9.68+i*.91,6.86,.89,1.67,.09,1.67,'55707b')
-            for j in range(3):p(s*9.68+(j-1)*1.05,6.99,3.89,.55,.56,.39,'d4c29f')
-    else:
-        for s in [-1,1]:
-            for j in range(5):
-                x=s*(8.58+j*.77)
-                p(x,8.37,.08,.74,1.16,2.52,'79868e',True)
-                p(x,7.741,1.2,.52,.078,.32,accent)
-                p(x,7.73,.95,.26,.12,.06,'302c2c')
-    return m,bake(m,26,20,4.45,'showroom',0)
 
 def place(env):
     blocks,road,land,rotate,counts=[env[k] for k in ('blocks','road','islands','rotate','counts')]
@@ -366,6 +247,7 @@ def place(env):
         assert land.covers(site) and road.distance(site)>2.45,role
         assert all(site.distance(g)>2.5 for g in blocks),role
         assert not site.intersects(env['driveway']),role
+        assert all(site.distance(g)>5 for g in parcels),role
         parcels.append(site)
         env['planting_exclusions'].append(site)
         ext=('org',i,0)
@@ -373,17 +255,19 @@ def place(env):
         env['interior_origins'][ext]=(x,y,3)
         key=('int',i,11)
         ix,iy=-2550+122*i,-1146
-        room,light=lobby(env,role,title,accent)
+        room,light,layout=suite(env,role,title,accent)
         env['meshes'][key]=room
         env['room_light'][key]=light
         env['room_types'][role]=key
         env['interior_origins'][key]=(ix,iy,820)
-        env['entrances'].append(dict(kind=role,organization=title,door=pos(0,-12.95,4),
+        env['entrances'].append(dict(kind=role,organization=title,category=category(role),door=pos(0,-12.95,4),
             outside_center=pos(0,0,4),inside=(ix,iy-7.6,821.08),center=(ix,iy,821.08),
-            angle=(180-q*90)%360,key=key,exterior=ext,rooms=1,
+            angle=(180-q*90)%360,key=key,exterior=ext,rooms=6,layout=layout,
             approach=pos(0,-39,4),drives=[[pos(s*15,-39,4),pos(s*15,-14 if role in GARAGES else -28,4)] for s in [-1,1]],
             camera=pos(6,-46,6.4),look=pos(0,-8,3.5+height*1.65)))
         counts['organizations']+=1
+        counts['banks' if role in BANKS else 'taxi_depots' if role in TAXIS else 'club_bases' if role in CLUBS else 'public_services']+=1
+        counts['courtyard_trees']+=4
         counts['paths']+=1
         counts['parking_spaces']+=4 if role in GARAGES else 8
     return parcels

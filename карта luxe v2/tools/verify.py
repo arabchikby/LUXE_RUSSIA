@@ -52,8 +52,9 @@ def streams(key):
 graphics={}
 textures=set()
 from itertools import chain
-for filename,b in chain(streams('luxe2.img'),streams('luxe2veg.img')):
+for filename,b in chain(streams('luxe2.img'),streams('luxe2city.img'),streams('luxe2veg.img')):
     name=filename[:-4]
+    assert name not in graphics,name
     size=struct.unpack_from('<I',b,4)[0]+12
     assert size==int(records[name]['dff_bytes'])
     rw=dff.dff()
@@ -152,22 +153,39 @@ inside_wt=STRtree(insidewalls)
 assert len(set(d['model'] for d in doors))==world['interior_models']
 assert len({tuple(d['center']) for d in doors})==len(doors)
 assert sum(len(p) for n,p in locations.items() if n.startswith('lx2_int'))==len(doors)
+# A single drivable component must still connect all sites with clearance.
+arteries=road.buffer(-2.4)
+assert arteries.geom_type=='Polygon'
+served=set()
+suite_routes=0
 for door in doors:
     a,b=door['door'][:2],door['inside'][:2]
     test(Point(a),.55)
     if 'organization' in door:
-        # Check the reception counter and both side aisles in the decoded interior COL.
+        lot=Point(door['outside_center'][:2])
+        served.add(next(i for i,p in enumerate(islands.geoms) if p.contains(lot)))
+        # From the arrival marker, walk through each doorway into the room.
         x,y=door['center'][:2]
-        offset={'press':-1.0,'bank':1.55}.get(door['kind'],0)
-        for side in (-1,1):
-            aisle=x+(12.02 if door['kind']=='rescue' else 9.53)*side
-            path=LineString([b,(x,y+1.64),(x,y+offset),(aisle,y+offset),(aisle,y+4.34)])
+        plan=door['layout']
+        assert door['rooms']==6 and [r['no'] for r in plan['rooms']]==list(range(101,106))
+        for r in plan['rooms']:
+            s,t=r['side'],r['door']
+            if s:
+                route=[b,(x,y+min(0,t)),(x+s*3.23,y+min(0,t)),(x+s*3.23,y+t),
+                       (x+s*(plan['halfHall']+2.17),y+t),(x+s*(plan['halfHall']+2.17),y+r['cy'])]
+            else:
+                route=[b,(x,y),(x+3.23,y),(x+3.23,y+2.78),(x+t,y+3.38),(x+t,y+7.64)]
+            path=LineString(route)
             hits=inside_wt.query(path,predicate='dwithin',distance=.46)
-            assert not len(hits),(door['kind'],side,[insidewalls[h].bounds for h in hits[:4]])
-            for i in range(48):
-                assert len(inside_ft.query(path.interpolate(i/47,normalized=True),predicate='intersects'))
+            assert not len(hits),(door['kind'],r['no'],[insidewalls[h].bounds for h in hits[:4]])
+            for i in range(90):
+                assert len(inside_ft.query(path.interpolate(i/89,normalized=True),predicate='intersects'))
+            suite_routes+=1
         for start,end,radius in [(door['approach'],door['door'],1.02),*((s,t,1.55) for s,t in door['drives'])]:
-            path=LineString([start[:2],end[:2]])
+            nearest=min((l for l,w in centers),key=lambda l:l.distance(Point(start[:2])))
+            axis=nearest.interpolate(nearest.project(Point(start[:2])))
+            assert arteries.contains(axis),door['kind']
+            path=LineString([axis.coords[0],start[:2],end[:2]])
             assert road.covers(Point(start[:2])),door
             assert not len(wt.query(path,predicate='dwithin',distance=radius)),(door['kind'],start)
             for i in range(30):test(path.interpolate(i/29,normalized=True),radius)
@@ -187,7 +205,13 @@ for door in doors:
                 passage=LineString([(x,y),(x,target),(x+sign*2.63,target)])
                 assert not len(inside_wt.query(passage,predicate='dwithin',distance=.45)),(door,side,sign)
                 assert len(inside_ft.query(Point(x+sign*2.63,target),predicate='intersects'))
-assert len(set(d['organization'] for d in doors if 'organization' in d))==stats['organizations']==8
+assert len(set(d['organization'] for d in doors if 'organization' in d))==stats['organizations']==19
+assert len(served)==5,served
+org=[d for d in doors if 'organization' in d]
+assert Counter(d['category'] for d in org)==dict(service=6,bank=7,taxi=3,club=3)
+assert suite_routes==95
+print('Walkable civic rooms',suite_routes)
+print('Islands served',len(served),'closest pair',min((round(math.dist(a['door'],b['door'])),a['kind'],b['kind']) for i,a in enumerate(org) for b in org[i+1:]))
 print('Civic facilities with pedestrian routes and twin driveways',stats['organizations'])
 print('Hallway and side room access',sum(4 for door in doors if door['rooms']==4))
 catalog=json.loads((ROOT/'textures.json').read_text())

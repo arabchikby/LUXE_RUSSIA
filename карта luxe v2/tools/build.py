@@ -1,5 +1,6 @@
 """Rebuild the mobile world from the SVG plan. Metres, +Y north, quaternions identity."""
 from plan import *
+from streetfinish import enrich,container
 from formats import archive, export
 from collections import defaultdict,Counter
 from shapely import constrained_delaunay_triangles as triangulate, set_precision, get_parts, STRtree
@@ -143,6 +144,10 @@ for line,w in centers:
         cube(m,x+tx/2,y+ty/2,10.07,abs(tx)+.12,abs(ty)+.12,.1,'495464',False)
         cube(m,x+tx,y+ty,9.93,.82,.58,.15,'313940',False)
         cube(m,x+tx,y+ty,9.89,.72,.46,.045,'ffe2a0',False)
+        # Footing, compression joint and illuminated side reflector.
+        cube(m,x,y,3,.43,.43,.18,'808388',False)
+        cube(m,x,y,3.64,.344,.344,.084,'acac9d',False)
+        cube(m,x,y,9.83,.236,.236,.24,'333a3e',False)
         counts['lamps']+=1
 # Barrier along each deck outside the coastline, open ends at both banks.
 waterroad=road.difference(islands.buffer(-1))
@@ -347,6 +352,7 @@ def house(x,y,w,d,kind,index,openhouse):
     frontage(m,w,d,H,kind,index,cube,quad)
     exterior(cube,m,w,d,H,kind,index,openhouse,trim)
     yard(cube,m,w,d,kind,len(blocks))
+    enrich(m,cube,quad,w,d,H,kind,index,len(blocks)+1)
     if openhouse:
         token=len(entrances)
         # One closed shell per address. The original interiors start at Z=1000.
@@ -394,7 +400,17 @@ def house(x,y,w,d,kind,index,openhouse):
                     if (side>0)!=bool(axis):a.reverse()
                     if not i and side==-1 and not axis and kind in ('office','urban') and w>=14 and index%3!=1:
                         continue
+                    if not axis and side==-1 and (small or (index+j+i)%3==0):
+                        # Shadowed window lintel, drip groove and paired side reveals.
+                        for edge in (-1,1):
+                            px=u+edge*1.06
+                            quad(m,(px-.047,-v-.026,z),(px+.047,-v-.026,z),
+                                 (px+.047,-v-.026,z+1.67),(px-.047,-v-.026,z+1.67),'b7b3a7')
+                        quad(m,(u-1.13,-v-.086,z+1.61),(u+1.13,-v-.086,z+1.61),
+                             (u+1.13,-v-.086,z+1.72),(u-1.13,-v-.086,z+1.72),'5e605c')
                     if i and (index+j)%4==1:tone='97b2ba'
+                    if kind in ('office','urban') and (index+3*i+j+axis*7)%5==0:tone='314957'
+                    if kind in ('villa','club','cottage') and (index+j)%3==2:tone='97b2ba'
                     quad(m,*a,tone)
                     if not axis and side==-1 and i>0:
                         quad(m,(u-1.17,-v-.19,z-.06),(u+1.17,-v-.19,z-.06),
@@ -416,13 +432,17 @@ def house(x,y,w,d,kind,index,openhouse):
                                  abs(u-(w*.5-2.35)*(-1 if index%4==0 else 1))<3.35)):
                         bottom=3+i*h
                         cube(m,u,-v-.48,bottom,2.84,1.03,.16,'878789',False)
+                        for r in range(5):
+                            t=u-1.306+r*.65
+                            quad(m,(t,-v-1.043,bottom+.16),(t+.049,-v-1.043,bottom+.16),
+                                 (t+.049,-v-1.043,bottom+1.06),(t,-v-1.043,bottom+1.06),'d2d1c9')
                         # Contrasting recessed balcony panels.
                         for du in (-1,1):
                             a=u+du*1.36
                             panel=[(a,-v,bottom+.16),(a,-v-1,bottom+.16),
                                    (a,-v-1,bottom+1.04),(a,-v,bottom+1.04)]
                             quad(m,*(panel if du<0 else panel[::-1]),trim)
-                        for z0,z1,shade in [(.16,.91,'648092'),(.91,1.06,trim)]:
+                        for z0,z1,shade in [(.16,.91,['648092','849591','475a60','d1cab7'][(index+i//3)%4]),(.91,1.06,trim)]:
                             quad(m,(u-1.36,-v-1,bottom+z0),(u+1.36,-v-1,bottom+z0),
                                  (u+1.36,-v-1,bottom+z1),(u-1.36,-v-1,bottom+z1),shade)
     z=3+H
@@ -443,6 +463,9 @@ def house(x,y,w,d,kind,index,openhouse):
         cube(m,w*.2,d*.2,z,w*.24,d*.24,.95,rgb(trim,1.22))
     mm,pos=rotate(m,x,y,q)
     key=('block',*tile(x,y))
+    if len(meshes[key])+len(mm)>12300:
+        # Dense lots share a second batch at the same origin.
+        key=('annex',*tile(x,y))
     meshes[key].extend(mm)
     counts[kind]+=1
     if kind in ('urban','office') and w>=14 and index%3!=1:
@@ -592,8 +615,10 @@ for u,v in [(1446,1278),(1457,1044),(1250,1150),(1347,1352)]:
             a,b=x+3.4*i,y+13*j
             g=box(a-1.5,b-6.3,a+1.5,b+6.3)
             if not islands.covers(g) or g.intersects(pavement) or g.intersects(driveway) or any(g.intersects(p) for p in blocks):continue
+            if any(hypot(a-x,b-y)<53 for _,_,x,y,*_ in SITES):continue
             for k in range(1+(i+j)%3):
                 cube(meshes['street',*tile(a,b)],a,b,3+2.6*k,2.5,12,2.6,['7c4841','376180','577065','c68843'][(i+j+k)%4])
+                container(meshes['street',*tile(a,b)],quad,a,b,3+2.6*k)
                 counts['containers']+=1
 
 
@@ -635,6 +660,7 @@ def build():
     names=[]
     groups=defaultdict(list)
     dffs={}
+    city={}
     foliage={}
     cols=defaultdict(bytes)
     lookup={}
@@ -648,14 +674,14 @@ def build():
         if key in placements:origin=placements[key][0]
         dff,col,tri,ncol=export(m,name,n,(0,0,3) if kind in ('int','wood') else origin,room_light.get(key))
         assert len(dff)<1024*1024 and col,(key,len(dff),len(col))
-        target=foliage if kind in ('garden','wood') else dffs
+        target=foliage if kind in ('garden','wood') else city if kind in ('block','annex','org','int') else dffs
         target[name+'.dff']=dff
         if kind=='int':room_light.pop(key)
         group='lv2%02d%02d.col'%((i+16)//4,(j+16)//4)
         if kind=='int':group='lv2i%d%d.col'%(i//2,j//2)
         if kind=='wood':group='lv2woods.col'
         cols[group]+=col
-        dist={'land':299,'org':299,'street':160,'arena':295,'wood':170,'garden':185,'block':295,'int':88}[kind]
+        dist={'land':299,'org':299,'street':160,'arena':295,'wood':170,'garden':185,'block':295,'annex':295,'int':88}[kind]
         flags=8 if kind in ('garden','wood') else 0
         names.append(f'{n}, {name}, TIKIS, {dist}, {flags}')
         sector=8 if kind=='int' else min(7,max(1,1+int((3000-origin[1])*7/6000)))
@@ -687,12 +713,13 @@ def build():
     dat.append(r'IPL DATA\MAPS\TETRTALA\int\V2.IPL')
     for sub in ['data','SAMP']:write(assets/sub/'gta.dat',dat)
     (out/'luxe2.img').write_bytes(archive(dffs))
+    (out/'luxe2city.img').write_bytes(archive(city))
     (out/'luxe2veg.img').write_bytes(archive(foliage))
     (out/'luxe2col.img').write_bytes(archive(cols))
     for e in entrances:
         e['model']=lookup[e.pop('key')]
         e['exterior']=lookup[e['exterior']]
-    report=dict(interior_models=len(room_types),counts=counts,models=len(names),archives=len(cols),**totals,peak_dff=max(map(len,[*dffs.values(),*foliage.values()])),peak_col=max(map(len,cols.values())),spawn=[0,1100,4.1],scale=S)
+    report=dict(interior_models=len(room_types),counts=counts,models=len(names),archives=len(cols),**totals,peak_dff=max(map(len,[*dffs.values(),*city.values(),*foliage.values()])),peak_col=max(map(len,cols.values())),spawn=[0,1100,4.1],scale=S)
     for file,data in [('world',report),('doors',entrances)]:
         (ROOT/(file+'.json')).write_text(json.dumps(data,indent=2)+'\n',encoding='utf8')
     with (ROOT/'models.csv').open('w',newline='') as f:

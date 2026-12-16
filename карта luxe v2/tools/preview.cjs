@@ -1,5 +1,5 @@
 const fs=require('fs'), sharp=require('sharp')
-const path=__dirname+'/../',archives=['luxe2.img','luxe2veg.img'].map(n=>fs.readFileSync(path+'files/texdb/'+n))
+const path=__dirname+'/../',archives=['luxe2.img','luxe2city.img','luxe2veg.img'].map(n=>fs.readFileSync(path+'files/texdb/'+n))
 const rows=Object.fromEntries(fs.readFileSync(path+'models.csv','utf8').trim().split('\n').slice(1).map(line=>{let [name,,,x,y,z]=line.split(',');return [name,[+x,+y,+z]]}))
 const woods={}
 for(const row of fs.readFileSync(path+'files/data/maps/TETRTALA/int/V2.IPL','latin1').split('\n')){
@@ -150,15 +150,26 @@ buf[k]=q
  let fog=Math.min(1,(dist/490)**1.6)
  for(let [p,val] of [[0,R],[1,G],[2,B]])out[3*k+p]=Math.min(255,Math.round(val*(1-fog)+[201,221,235][p]*fog))
  }
- return sharp(out,{raw:{width:W,height:H,channels:3}}).resize(Math.min(1600,W)).png().toFile(path+'views/'+name+'.png')
+ const view=sharp(out,{raw:{width:W,height:H,channels:3}}).resize(Math.min(1600,W))
+ return /-10[1-5]$/.test(name) ? view.webp({quality:93}).toFile(path+'views/'+name+'.webp')
+                             : view.png().toFile(path+'views/'+name+'.png')
 }
 const [x,y]=JSON.parse(fs.readFileSync(path+'doors.json')).find(d=>d.kind==='villa').center
 const coords=kind=>JSON.parse(fs.readFileSync(path+'doors.json')).find(d=>d.kind===kind).center
 const [a,b]=coords('cottage'),[g,h]=coords('warehouse'),[p,q]=coords('showroom')
 const civic=JSON.parse(fs.readFileSync(path+'doors.json')).filter(d=>d.organization)
+function chamber(d,r){
+ const [x,y]=d.center
+ const s=r.side
+ const f=(u,v,h)=>[x+s*(d.layout.halfHall+v),y+r.cy-s*u,820+h]
+ const camera=s?f(-.83,.66,1.77):[x+r.door,y+5.92,821.77]
+ const target=s?f(.28,5.48,1.39):[x-.62,y+8.56,821.38]
+ return [d.kind+'-'+r.no,camera,target,s?83:94,true]
+}
 const views=[
+...civic.flatMap(d=>d.layout.rooms.map(r=>chamber(d,r))),
 ...civic.map(e=>[e.kind,e.camera,e.look,78]),
-...civic.map(e=>[e.kind+'-lobby',[e.inside[0]+.4,e.inside[1],821.73],[e.center[0],e.center[1]+4.75,821.92],86,true]),
+...civic.map(e=>[e.kind+'-lobby',[e.inside[0]-1.26,e.inside[1]+.72,821.72],[e.center[0]+.45,e.center[1]+2.08,821.63],81,true]),
 ['grass',[-849,-1476,4.28],[-842,-1448,5.48],68],
 ['verge',[314,1760,4.05],[278,1865,6.3],71],
 ['loft',[x+6.6,y-2,821.63],[x+10,y-11,821.52],83,true],
@@ -196,18 +207,32 @@ const views=[
 ['road',[7,2033,5.3],[200,2040,9]],
 ['town',[325,1570,5.2],[326,1800,12]],
 ]
-;(async()=>{await load();fs.mkdirSync(path+'views',{recursive:true});for(const v of views)if(process.argv.length<3||process.argv.includes(v[0]))await draw(...v)
- if(process.argv.length===2){
-   const layers=await Promise.all(['city','rescue','hospital-lobby','grass'].map(async(n,i)=>({
+;(async()=>{await load();fs.mkdirSync(path+'views',{recursive:true});for(const v of views)if(process.argv.length<3||process.argv.includes(v[0])||(process.argv.includes('--suites')&&/-(lobby|10[1-5])$/.test(v[0])))await draw(...v)
+ if(process.argv.length===2||process.argv.includes('--montage')){
+   const layers=await Promise.all(['city','avenue','clubhouse-lobby','grass'].map(async(n,i)=>({
      input:await sharp(path+'views/'+n+'.png').resize(800,450).toBuffer(),
      left:i%2*808,top:Math.floor(i/2)*458
    })))
-   const cards=await Promise.all(civic.map(async(e,i)=>({
-     input:await sharp(path+'views/'+e.kind+'.png').resize(768,432).toBuffer(),
-     left:i%2*776,top:Math.floor(i/2)*440
+   async function montage(items,file,cols,w){
+     const h=w*9/16
+     const cards=await Promise.all(items.map(async(e,i)=>({
+     input:await sharp(path+'views/'+e.kind+(/-10[1-5]$/.test(e.kind)?'.webp':'.png')).resize(w,h).toBuffer(),
+     left:i%cols*(w+8),top:Math.floor(i/cols)*(h+8)
    })))
-   await sharp({create:{width:1544,height:1752,channels:3,background:'#182432'}})
-     .composite(cards).jpeg({quality:94}).toFile(path+'organizations.jpg')
+   await sharp({create:{width:cols*(w+8)-8,height:Math.ceil(items.length/cols)*(h+8)-8,channels:3,background:'#182432'}})
+     .composite(cards).jpeg({quality:94}).toFile(path+file+'.jpg')
+   }
+   await montage(['city-lobby','city-104','hospital-103','press-102','bank-101','alfa-102','taxi-101','rescue-101','clubhouse-102'].map(kind=>({kind})),'rooms',3,608)
+   await montage([...civic,{kind:'avenue'}],'organizations',4,560)
+   await montage([...typeForInteriors(),{kind:'salon'}],'interiors',4,544)
+   function typeForInteriors(){
+     return ['bank','taxi','club','service'].flatMap(k=>civic.filter(d=>d.category===k).map(d=>({kind:d.kind+'-lobby'})))
+   }
+   const type=(k)=>civic.filter(d=>d.category===k)
+   const withLobby=d=>[d,{kind:d.kind+'-lobby'}]
+   await montage(type('bank').flatMap(withLobby),'banks',2,608)
+   await montage([...type('taxi'),...type('club')].flatMap(withLobby),'depots-clubs',2,608)
+   await montage(['avenue','village','villa','grass','bank','vtb','alfa','tbank','taxidock','pier','garage-lobby','clubhouse-lobby'].map(kind=>({kind})),'districts',3,592)
    await sharp({create:{width:1608,height:908,channels:3,background:'#17232e'}})
      .composite(layers).png().toFile(path+'preview.png')
  }

@@ -42,8 +42,18 @@ def export(mesh, name, model_id, origin, prelight=None):
                     value=tuple(min(255,round(ch*(.51 if p[2]<6 else 1.13))) for ch in color)
                 elif name.startswith('lx2_org') and p[2]<155:
                     value=tuple(round(ch*(.75+.25*max(p[2],0)/155)) for ch in color)
-                elif name.startswith('lx2_block') and p[2]<110:
-                    value=tuple(round(ch*.78) for ch in color)
+                elif name.startswith(('lx2_block','lx2_annex')):
+                    # A shared grade across streamed shells. Recessed glazing has
+                    # deeper shading at the head, siding is darker at the plinth.
+                    h=max(0,p[2]/128)
+                    light=.64+.36*min(h/1.57,1)
+                    if texture in ('okno_1','okno_2'):
+                        light*=.83+.23*uv[1]
+                    elif texture in ('brick_white','bricks','wall_bricks02','garplaster','wall_white','mc_tf_panelwall2'):
+                        light*=.95+.042*math.sin((p[0]+p[1])*.0016)
+                    value=tuple(min(255,round(ch*light)) for ch in color)
+                elif name.startswith('lx2_street') and p[2]<130:
+                    value=tuple(round(ch*(.71+.29*max(0,p[2])/130)) for ch in color)
                 indices.append(vertices.setdefault((p,value,uv),len(vertices)))
             faces.append((*indices,idx))
         if surface is not None:
