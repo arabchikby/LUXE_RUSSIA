@@ -1,6 +1,8 @@
 """Rebuild the mobile world from the SVG plan. Metres, +Y north, quaternions identity."""
 from plan import *
 from streetfinish import enrich,container
+from details import household,streetside
+from properties import joinery,residential,commercial,connected,recreation
 from formats import archive, export
 from collections import defaultdict,Counter
 from shapely import constrained_delaunay_triangles as triangulate, set_precision, get_parts, STRtree
@@ -18,6 +20,7 @@ for d in (maps/'int',out,assets/'SAMP'):
 meshes=defaultdict(list)
 places=[]
 blocks=[]
+trim_batches=defaultdict(list)
 entrances=[]
 counts=Counter()
 
@@ -29,6 +32,7 @@ from district import exterior,decor,streetscape,finish_room,yard,villa_roof,plaz
 from architecture import fittings,frontage,bake
 interior_origins={}
 room_types={}
+property_info={}
 room_light={}
 placements=defaultdict(list)
 
@@ -204,7 +208,7 @@ def rotate(mesh,x,y,q):
         return (x+co*u-si*v,y+si*u+co*v,z)
     return [([pos(*p) for p in tri],c,s) for tri,c,s in mesh],pos
 
-def room(m,w,d,h,seed,role):
+def room(m,w,d,h,seed,role,cube):
     # A clear 3m central hall and offset doors lead into each side room.
     trim_color='493b32'
     oak=['624128','be8965','976635','7f5436'][seed%4]
@@ -237,9 +241,7 @@ def room(m,w,d,h,seed,role):
         # Vestibule, two openings per side, full-height partition.
         edge=w/2
         if role not in ('showroom','warehouse'):
-            for u,v in [(-d/2,-d*.26-1),(-d*.26+1,d*.26-1),(d*.26+1,d/2)]:
-                piece(sign*1.75,(u+v)/2,0,.16,v-u,h,'ece2d1')
-            piece(sign*(edge+1.75)/2,0,0,edge-1.75,.18,h,'decfbe')
+            joinery(piece,sign,w,d,h,role,seed,oak)
         for side in [-1,1]:
             x=sign*(edge-1.3)
             y=side*d*.27
@@ -283,9 +285,6 @@ def room(m,w,d,h,seed,role):
                 piece(sign*(edge-.26),y,1.15,.035,2.24,1.46,'7396a5',False)
                 piece(sign*(edge-.31),y,1.09,.16,2.5,.09,'f1e4ce',False)
                 piece(sign*(edge-.3),y,1.15,.05,.06,1.46,'eee9df',False)
-                piece(sign*1.85,y+.94,.15,.06,.1,2.75,oak,False)
-                piece(sign*1.85,y-.94,.15,.06,.1,2.75,oak,False)
-                piece(sign*1.85,y,2.8,.2,2,.73,'decfbe')
                 # Built-in storage along the rear wall of each room.
                 if edge>6:
                     furniture(sign*3.55,side*(d/2-.77),2.6,.82,2.12,oak)
@@ -313,7 +312,7 @@ def room(m,w,d,h,seed,role):
                         if side>0:
                             piece(cx,y,.83,.25,1.1,.6,'29363a',False)
                     # En-suite with dogleg entry and washbasin.
-                    if side>0 and w>=26:
+                    if side>0 and w>=26 and mode==0:
                         piece(sign*4.65,1.85,0,.16,3.7,h,'d6ddd8')
                         piece(sign*4.13,3.7,0,1.15,.15,h,'d6ddd8')
                         furniture(sign*3.12,.72,1.55,.72,.78,'dde3e6')
@@ -370,11 +369,42 @@ def house(x,y,w,d,kind,index,openhouse):
                 cube(interior,0,sign*(d/2-.1),3,w,.2,h,'e0dbcc')
                 cube(interior,sign*(w/2-.1),0,3,.2,d-.4,h,'ece2d1')
             cube(interior,0,0,3+h,w+.2,d+.2,.24,'f5f2e7')
-            room(interior,w,d,h,index,kind)
-            decor(cube,interior,w,d,h,kind,index)
-            finish_room(cube,interior,w,d,h,kind,index)
-            fittings(interior,w,d,h,kind,index,cube,quad)
+            exterior_index=index
+            if kind in ('villa','club','cottage'):index=style
+            envelopes=[]
+            def inside_box(m,x,y,z,b,t,k,c,solid=True):
+                # The packing office replaces one warehouse rack bay and its load.
+                if kind=='warehouse' and (1 if index%2 else -1)*x>2.6 and y>1.03 and z<6.71 and abs(x)<w/2-.34:
+                    return
+                if kind not in ('warehouse','showroom'):
+                    # Clear the art and base trim from the new dining room arch.
+                    if abs(y)<.265 and x and connected(kind,index,1 if x>0 else -1) and 3.01<z<5.57 and abs(x)>1.88 and abs(x)<w*.4 and t<.19:
+                        return
+                cube(m,x,y,z,b,t,k,c,solid)
+                if c and b*t*k>.031:envelopes.append((x-b/2,y-t/2,z,x+b/2,y+t/2,z+k))
+            room(interior,w,d,h,index,kind,inside_box)
+            decor(inside_box,interior,w,d,h,kind,index)
+            finish_room(inside_box,interior,w,d,h,kind,index)
+            fittings(interior,w,d,h,kind,index,inside_box,quad)
+            household(inside_box,quad,interior,w,d,h,kind,index)
+            if kind in ('warehouse','showroom'):commercial(cube,quad,interior,w,d,h,kind,index)
+            else:residential(cube,quad,interior,w,d,h,kind,index)
+            if kind=='villa':recreation(cube,quad,interior,w,d,h,index)
+            from floorplans import cull_hidden
+            cull_hidden(interior,envelopes)
             room_light[keyint]=bake(interior,w,d,h,kind,index)
+            info=property_info[keyint]=dict(width=w,depth=d,variant=style)
+            if kind=='warehouse':
+                info['office']=[(1 if index%2 else -1)*(8.176 if w>28 else 7.128),round(d*.126,4)]
+            elif kind=='showroom':
+                info['cars']=[[side*w*.23,-d*.27] for side in (-1,1)]
+            else:
+                info['kitchen']=1 if index%2==0 else -1
+                if connected(kind,index,info['kitchen']):
+                    info['passage']=info['kitchen']*(4.024 if kind=='villa' else 3.551)
+                if kind=='villa':info['feature']=('Бильярдная','Пианино','Библиотека','Домашний бар')[(index//2)%4]
+            index=exterior_index
+
     if kind not in ('shed','villa','cottage','club'):
         cube(m,0,-d/2-.78,5.92,3.75,1.65,.19,trim,False)
     if openhouse:
@@ -467,12 +497,16 @@ def house(x,y,w,d,kind,index,openhouse):
         # Dense lots share a second batch at the same origin.
         key=('annex',*tile(x,y))
     meshes[key].extend(mm)
+    # Keep the original district batch assignments, model IDs and portal references stable.
+    detail=[]
+    streetside(cube,quad,detail,w,d,H,kind,len(blocks))
+    trim_batches[key].extend(rotate(detail,x,y,q)[0])
     counts[kind]+=1
     if kind in ('urban','office') and w>=14 and index%3!=1:
         counts['shopfronts']+=1
     if openhouse:
         entrance=pos(0,-d/2-2,BASE+1)
-        entrances.append(dict(kind=kind,door=entrance,outside_center=pos(0,0,BASE+1),inside=(ix,iy-d/2+2,iz+1.08),center=(ix,iy,iz+1.08),angle=(180-q*90)%360,key=keyint,exterior=key,rooms=4 if kind not in ('showroom','warehouse') else 1))
+        entrances.append(dict(kind=kind,door=entrance,outside_center=pos(0,0,BASE+1),inside=(ix,iy-d/2+2,iz+1.08),center=(ix,iy,iz+1.08),angle=(180-q*90)%360,key=keyint,exterior=key,property=property_info[keyint],rooms=4 if kind not in ('showroom','warehouse') else 1))
     blocks.append(box(x-(d if q%2 else w)/2,y-(w if q%2 else d)/2,x+(d if q%2 else w)/2,y+(w if q%2 else d)/2))
 
 # Individual parcels rather than filling oversized schematic blocks with one building.
@@ -624,6 +658,12 @@ for u,v in [(1446,1278),(1457,1044),(1250,1150),(1347,1352)]:
 
 planting_exclusions=[]
 avenue=streetscape(globals())
+# streetscape also places the infill on established streets.
+assert len(trim_batches)==sum(key[0] in ('block','annex') for key in meshes)
+for key,trim in trim_batches.items():
+    assert trim
+    meshes[key].extend(trim)
+trim_batches.clear()
 counts['boulevard_trees']=len(avenue)
 
 # Park furniture.

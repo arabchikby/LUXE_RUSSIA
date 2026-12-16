@@ -58,7 +58,8 @@ function scene(eye){
  return faces
 }
 const W=+process.env.W||800,H=Math.floor(W*9/16),S=W>1000?3072:1536
-function draw(name,eye,look,fov=74,room=false){
+function draw(name,eye,look,fov=74,room=false,cut=null){
+ const H=cut?W:Math.floor(W*9/16)
  const fw=unit(sub(look,eye)),rt=unit(cross(fw,[0,0,1])),up=cross(rt,fw),lens=.5*W/Math.tan(fov*Math.PI/360)
  const z=new Float32Array(W*H),col=new Uint32Array(W*H),depth=new Float32Array(S*S).fill(-1e4)
  const faces=scene(eye),sun=[-.73,-.65,1],light=unit(sun),scale=S/(room?54:200)
@@ -106,9 +107,19 @@ buf[k]=q
  }
  }
  }
- function proj(p){return [W/2+lens*p[0]/p[2],H/2-lens*p[1]/p[2],1/p[2],p[3]/p[2],p[4]/p[2],p[5]/p[2],p[6]/p[2],p[7]/p[2]]}
+ function proj(p){
+ if(cut){
+   const inv=1/p[2]
+   return [W/2+cut.scale*p[0],H/2-cut.scale*p[1],inv,...p.slice(3).map(n=>n*inv)]
+ }
+ return [W/2+lens*p[0]/p[2],H/2-lens*p[1]/p[2],1/p[2],p[3]/p[2],p[4]/p[2],p[5]/p[2],p[6]/p[2],p[7]/p[2]]}
  const sh=p=>[(p[0]-eye[0]-sun[0]*p[2])*scale+S/2,(p[1]-eye[1]-sun[1]*p[2])*scale+S/2,p[2]]
  for(let [a,b,c,color,tex,uv] of faces){
+ if(cut){
+   if(Math.min(a[2],b[2],c[2])>822.17)continue
+   const low=v=>[v[0],v[1],Math.min(821.76,v[2])]
+   a=low(a);b=low(b);c=low(c)
+ }
  if(!room&&Math.max(a[2],b[2],c[2])>3.2&&Math.hypot(a[0]-eye[0],a[1]-eye[1])<175){
    tri([...sh(a),...uv[0]],[...sh(b),...uv[1]],[...sh(c),...uv[2]],0,true,tex)
  }
@@ -134,6 +145,7 @@ buf[k]=q
  let k=W*j+i,dx=(i-W/2)/lens,dy=(H/2-j)/lens,
  rx=fw[0]+dx*rt[0]+dy*up[0],ry=fw[1]+dx*rt[1]+dy*up[1],rz=fw[2]+dy*up[2],dist=1/z[k]
  let R,G,B
+ if(cut&&dist>490){out[3*k]=13;out[3*k+1]=24;out[3*k+2]=39;continue}
  if(dist>490){
  let p=Math.pow(Math.min(1,Math.max(0,rz*1.75)),.68)
  R=201-135*p;G=221-81*p;B=235-30*p
@@ -147,11 +159,12 @@ buf[k]=q
  }
  R=(color&255)*shading*(1-.38*occlusion);G=((color>>8)&255)*shading*(1-.31*occlusion);B=((color>>16)&255)*shading*(1-.19*occlusion)
  }
- let fog=Math.min(1,(dist/490)**1.6)
+ let fog=cut?0:Math.min(1,(dist/490)**1.6)
  for(let [p,val] of [[0,R],[1,G],[2,B]])out[3*k+p]=Math.min(255,Math.round(val*(1-fog)+[201,221,235][p]*fog))
  }
+ if(cut)return cut.paint(out,H,W)
  const view=sharp(out,{raw:{width:W,height:H,channels:3}}).resize(Math.min(1600,W))
- return /-10[1-5]$/.test(name) ? view.webp({quality:93}).toFile(path+'views/'+name+'.webp')
+ return /-(10[1-6]|hall[1-9]|home)$/.test(name) ? view.webp({quality:93}).toFile(path+'views/'+name+'.webp')
                              : view.png().toFile(path+'views/'+name+'.png')
 }
 const [x,y]=JSON.parse(fs.readFileSync(path+'doors.json')).find(d=>d.kind==='villa').center
@@ -160,16 +173,80 @@ const [a,b]=coords('cottage'),[g,h]=coords('warehouse'),[p,q]=coords('showroom')
 const civic=JSON.parse(fs.readFileSync(path+'doors.json')).filter(d=>d.organization)
 function chamber(d,r){
  const [x,y]=d.center
- const s=r.side
- const f=(u,v,h)=>[x+s*(d.layout.halfHall+v),y+r.cy-s*u,820+h]
- const camera=s?f(-.83,.66,1.77):[x+r.door,y+5.92,821.77]
- const target=s?f(.28,5.48,1.39):[x-.62,y+8.56,821.38]
- return [d.kind+'-'+r.no,camera,target,s?83:94,true]
+ const [u,v]=r.normal
+ const [dx,dy]=r.door
+ const f=(a,b,h)=>[x+dx+v*a+u*b,y+dy-u*a+v*b,820+h]
+ const custom=r.no===106
+ return [d.kind+'-'+r.no,f(custom?0:-.83,custom ? .29 : .66,custom?1.88:1.77),
+         f(custom?0:.28,5.48,custom?1.55:1.39),custom?94:83,true]
+}
+function hallView(d,h,i){
+ const x=d.center[0]+h.center[0],y=d.center[1]+h.center[1]
+ return [d.kind+'-hall'+i,[x-.54,y-3.91,821.72],[x+.26,y+1.81,821.43],96,true]
+}
+function overhead(d){
+ const areas=[...d.layout.halls,...d.layout.rooms],delta=d.layout.step
+ const xx=areas.map(r=>r.center[0]),yy=areas.map(r=>r.center[1])
+ const x=(Math.min(...xx)+Math.max(...xx))/2,y=(Math.min(...yy)+Math.max(...yy))/2
+ const scale=W/Math.max(4+Math.max(...xx)-Math.min(...xx)+delta,6+.91*(Math.max(...yy)-Math.min(...yy)+delta))
+ const tilt=.42,cs=Math.cos(tilt),sn=Math.sin(tilt)
+ const target=[d.center[0]+x,d.center[1]+y,820.8]
+ const eye=[target[0],target[1]-75*sn,target[2]+75*cs]
+ function paint(out,H,W){
+   // Use the same walls, openings and camera basis as the exported floor.
+   const pos=(a,b,h=1.76)=>[W/2+(a-x)*scale,H/2-((b-y)*cs+(h-.8)*sn)*scale]
+   const seen=new Set()
+   let lines='',labels=''
+   for(const r of areas){
+    const [u,v]=r.center
+    for(const [i,j] of [[0,1],[0,-1],[-1,0],[1,0]]){
+      const a=u+delta/2*i,b=v+delta/2*j
+      const key=a.toFixed(1)+'/'+b.toFixed(1)
+      if(seen.has(key))continue
+      seen.add(key)
+      const near=areas.find(t=>t.grid[0]===r.grid[0]+i&&t.grid[1]===r.grid[1]+j)
+      const entry=d.layout.rooms.some(t=>Math.abs(t.door[0]-a)+Math.abs(t.door[1]-b)<.05)
+      const gap=entry?1.126:near&&!near.no&&!r.no?('SLPM'.includes(r.use)||near.use==='M'?2.86:1.626):0
+      for(const [lo,hi] of gap?[[-delta/2,-gap],[gap,delta/2]]:[[-delta/2,delta/2]]){
+       lines+='<path d="M'+pos(a+lo*j,b-lo*i)+'L'+pos(a+hi*j,b-hi*i)+'"/>'
+      }
+    }
+    if(r.no){
+     const [px,py]=pos(r.door[0]+1.394*r.normal[0],r.door[1]+1.394*r.normal[1],.2)
+     labels+='<g transform="translate('+px+','+py+')"><rect x="-47" y="-26" width="94" height="52" rx="11" fill="'+(r.no===106?'#ffd183':'#0a2534')+'"/><text y="13" fill="'+(r.no===106?'#0a2534':'white')+'">'+r.no+'</text></g>'
+    }
+   }
+   const [px,py]=pos(0,-10.4,.15)
+   const overlay='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'"><g fill="none" stroke="#eadbc6" stroke-linecap="square" stroke-width="'+scale*.221+'">'+lines+'</g><g font-family="Arial" font-weight="bold" font-size="36" text-anchor="middle">'+labels+'<path fill="#60edbe" d="M'+px+','+py+'l-54,64h108z"/></g></svg>'
+   return sharp(out,{raw:{width:W,height:H,channels:3}}).composite([{input:Buffer.from(overlay)}]).webp({quality:94}).toFile(path+'views/'+d.kind+'-plan.webp')
+ }
+ return [d.kind+'-plan',eye,target,56,true,{scale,paint}]
+}
+const properties=[...new Map(JSON.parse(fs.readFileSync(path+'doors.json')).filter(t=>t.property).map(r=>[r.model,r])).values()]
+function houseViews(d){
+ const l=d.property,[x,y]=d.center,w=l.width,t=l.depth,s=l.kitchen||1
+ const angle=.43,scale=W/(Math.max(w,t)+2.55)
+ const paint=(out,H,W)=>sharp(out,{raw:{width:W,height:H,channels:3}}).resize(1408).webp({quality:93}).toFile(path+'views/'+d.model+'-cut.webp')
+ const cut=[d.model+'-cut',[x,y-75*Math.sin(angle),820.8+75*Math.cos(angle)],[x,y,820.8],54,true,{scale,paint}]
+ let eye=[x-s*2.072,y-1.307,821.61],target=[x-s*(w/2-1.3),y-t*.247,821.37]
+ if(d.kind==='villa'){
+   eye=[x-s*(w*.314-3.41),y-4.721,821.812];target=[x-s*w*.314,y-2.178,821.119]
+ }
+ if(l.office){
+   eye=[x+.1,y-1.21,821.735];target=[x+l.office[0],y+l.office[1]+1.67,821.64]
+ }
+ if(l.cars){
+   eye=[x+.334,y-t*.5+1.07,821.52];target=[x+w*.232,y-t*.27,821.108]
+ }
+ return [cut,[d.model+'-home',eye,target,75,true]]
 }
 const views=[
+...properties.flatMap(houseViews),
+...civic.map(overhead),
+...civic.flatMap(d=>d.layout.halls.slice(1).map((h,i)=>hallView(d,h,i+1))),
 ...civic.flatMap(d=>d.layout.rooms.map(r=>chamber(d,r))),
 ...civic.map(e=>[e.kind,e.camera,e.look,78]),
-...civic.map(e=>[e.kind+'-lobby',[e.inside[0]-1.26,e.inside[1]+.72,821.72],[e.center[0]+.45,e.center[1]+2.08,821.63],81,true]),
+...civic.map(e=>[e.kind+'-lobby',[e.center[0],e.center[1]-9.39,821.69],[e.center[0],e.center[1]-3.07,821.51],93,true]),
 ['grass',[-849,-1476,4.28],[-842,-1448,5.48],68],
 ['verge',[314,1760,4.05],[278,1865,6.3],71],
 ['loft',[x+6.6,y-2,821.63],[x+10,y-11,821.52],83,true],
@@ -207,7 +284,7 @@ const views=[
 ['road',[7,2033,5.3],[200,2040,9]],
 ['town',[325,1570,5.2],[326,1800,12]],
 ]
-;(async()=>{await load();fs.mkdirSync(path+'views',{recursive:true});for(const v of views)if(process.argv.length<3||process.argv.includes(v[0])||(process.argv.includes('--suites')&&/-(lobby|10[1-5])$/.test(v[0])))await draw(...v)
+;(async()=>{await load();fs.mkdirSync(path+'views',{recursive:true});for(const v of views)if(process.argv.length<3||process.argv.includes(v[0])||(process.argv.includes('--properties')&&v[0].startsWith('lx2_int'))||(process.argv.includes('--suites')&&/-(lobby|plan|10[1-6]|hall[1-9])$/.test(v[0])))await draw(...v)
  if(process.argv.length===2||process.argv.includes('--montage')){
    const layers=await Promise.all(['city','avenue','clubhouse-lobby','grass'].map(async(n,i)=>({
      input:await sharp(path+'views/'+n+'.png').resize(800,450).toBuffer(),
@@ -216,13 +293,25 @@ const views=[
    async function montage(items,file,cols,w){
      const h=w*9/16
      const cards=await Promise.all(items.map(async(e,i)=>({
-     input:await sharp(path+'views/'+e.kind+(/-10[1-5]$/.test(e.kind)?'.webp':'.png')).resize(w,h).toBuffer(),
+     input:await sharp(path+'views/'+e.kind+(/-(10[1-6]|hall[1-9])$/.test(e.kind)?'.webp':'.png')).resize(w,h).toBuffer(),
      left:i%cols*(w+8),top:Math.floor(i/cols)*(h+8)
    })))
    await sharp({create:{width:cols*(w+8)-8,height:Math.ceil(items.length/cols)*(h+8)-8,channels:3,background:'#182432'}})
      .composite(cards).jpeg({quality:94}).toFile(path+file+'.jpg')
    }
+   const picks=['city','police','traffic','garage','pier','clubhouse']
+   const labels=['Мэрия','Полиция','ГИБДД','Бокс','Док','Клуб']
+   const plans=[]
+   for(const [i,key] of picks.entries()){
+    const left=(i%3)*816+28,top=Math.floor(i/3)*894+32
+    const input=await sharp(path+'views/'+key+'-plan.webp').resize(800,800).toBuffer()
+    const caption=Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="64"><text x="22" y="43" font-family="Arial" font-weight="bold" font-size="34" fill="#f4ede3">'+labels[i]+'</text><text x="776" y="43" text-anchor="end" font-family="Arial" font-size="26" fill="#ffd183">106  /  '+['Зал суда','КПЗ','КПЗ','Изолятор','Изолятор','Изолятор'][i]+'</text></svg>')
+    plans.push({input,left,top:top+64},{input:caption,left,top})
+   }
+   await sharp({create:{width:2488,height:1820,channels:3,background:'#0d1827'}}).composite(plans).jpeg({quality:94}).toFile(path+'layouts.jpg')
+   await montage(['city-106','police-106','traffic-106','garage-106','pier-106','clubhouse-106'].map(kind=>({kind})),'special',2,864)
    await montage(['city-lobby','city-104','hospital-103','press-102','bank-101','alfa-102','taxi-101','rescue-101','clubhouse-102'].map(kind=>({kind})),'rooms',3,608)
+   await montage(['flat','garage-101','hospital-102','clubhouse-102','city-104','alfa-102','village','taxidock','avenue'].map(kind=>({kind})),'details',3,672)
    await montage([...civic,{kind:'avenue'}],'organizations',4,560)
    await montage([...typeForInteriors(),{kind:'salon'}],'interiors',4,544)
    function typeForInteriors(){

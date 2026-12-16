@@ -158,6 +158,9 @@ arteries=road.buffer(-2.4)
 assert arteries.geom_type=='Polygon'
 served=set()
 suite_routes=0
+cell_routes=0
+patterns=set()
+property_routes=Counter()
 for door in doors:
     a,b=door['door'][:2],door['inside'][:2]
     test(Point(a),.55)
@@ -167,19 +170,35 @@ for door in doors:
         # From the arrival marker, walk through each doorway into the room.
         x,y=door['center'][:2]
         plan=door['layout']
-        assert door['rooms']==6 and [r['no'] for r in plan['rooms']]==list(range(101,106))
-        for r in plan['rooms']:
-            s,t=r['side'],r['door']
-            if s:
-                route=[b,(x,y+min(0,t)),(x+s*3.23,y+min(0,t)),(x+s*3.23,y+t),
-                       (x+s*(plan['halfHall']+2.17),y+t),(x+s*(plan['halfHall']+2.17),y+r['cy'])]
-            else:
-                route=[b,(x,y),(x+3.23,y),(x+3.23,y+2.78),(x+t,y+3.38),(x+t,y+7.64)]
-            path=LineString(route)
+        items=plan['rooms']
+        assert door['rooms']==len(items)+len(plan['halls'])
+        assert [r['no'] for r in items]==list(range(101,101+len(items)))
+        expected={'city':'court','traffic':'cells','police':'cells','garage':'isolation','pier':'isolation','clubhouse':'isolation'}
+        assert len(items)==5+(door['kind'] in expected)
+        if door['kind'] in expected:assert items[-1]['use']==expected[door['kind']]
+        pattern=tuple(sorted(h['grid'] for h in plan['halls'])),tuple(sorted(r['grid'] for r in items))
+        patterns.add(str(pattern))
+        def check_route(name,points):
+            path=LineString([b]+[(x+i,y+j) for i,j in points])
             hits=inside_wt.query(path,predicate='dwithin',distance=.46)
-            assert not len(hits),(door['kind'],r['no'],[insidewalls[h].bounds for h in hits[:4]])
-            for i in range(90):
-                assert len(inside_ft.query(path.interpolate(i/89,normalized=True),predicate='intersects'))
+            assert not len(hits),(door['kind'],name,[insidewalls[h].bounds for h in hits[:4]])
+            for i in range(1+math.ceil(path.length*8)):
+                assert len(inside_ft.query(path.interpolate(i/8),predicate='intersects'))
+        for h in plan['halls']:check_route(h['name'],h['route'])
+        for r in items:
+            check_route(r['no'],r['route'])
+            dx,dy=r['door']
+            u,v=r['normal']
+            def local(a,z):return (dx+v*a+u*z,dy-u*a+v*z)
+            for part in r.get('zones',[]):
+                a,z=part['local']
+                cross=part['front']-1.01
+                check_route(r['no'],r['route']+[local(0,cross),local(a,cross),local(a,z)])
+                cell_routes+=1
+            if r['use']=='court':
+                check_route('aisle',r['route']+[local(0,4.51)])
+                for side in (-1,1):
+                    check_route('bench',r['route']+[local(0,4.48),local(1.04*side,4.48),local(1.04*side,5.679)])
             suite_routes+=1
         for start,end,radius in [(door['approach'],door['door'],1.02),*((s,t,1.55) for s,t in door['drives'])]:
             nearest=min((l for l,w in centers),key=lambda l:l.distance(Point(start[:2])))
@@ -196,6 +215,27 @@ for door in doors:
     assert len(inside_ft.query(Point(door['center'][:2]),predicate='intersects'))
     assert not len(inside_wt.query(LineString([b,door['center'][:2]]),predicate='dwithin',distance=.55)),door
     # Follow the hall through the four doorways with a 90 cm clear walking width.
+    if 'property' in door:
+        meta=door['property']
+        x,y=door['center'][:2]
+        def interior_path(category,points):
+            line=LineString([(x+a,y+b) for a,b in points])
+            hits=inside_wt.query(line,predicate='dwithin',distance=.449)
+            assert not len(hits),(category,door['model'],[insidewalls[k].bounds for k in hits[:4]])
+            for i in range(1+math.ceil(line.length*8)):
+                assert len(inside_ft.query(line.interpolate(i/8),predicate='intersects'))
+            property_routes[category]+=1
+        if 'passage' in meta:
+            xx=meta['passage']
+            a=meta['kitchen']*2.639
+            interior_path('arches',[(a,-meta['depth']*.26),(a,-1.37),(xx,-1.37),(xx,1.37),(a,1.37),(a,meta['depth']*.26)])
+        if 'office' in meta:
+            u,v=meta['office']
+            interior_path('packing',[(0,0),(u,0),(u,v+2.563)])
+        for u,v in meta.get('cars',[]):
+            interior_path('display',[(0,0),(u,0),(u,v+3.43)])
+            blocked=inside_wt.query(LineString([(x+u-1.4,y+v),(x+u+1.4,y+v)]),predicate='intersects')
+            assert len(blocked),door['model']
     if door['rooms']==4:
         x,y=door['center'][:2]
         depth=(y-b[1]+2)*2
@@ -209,8 +249,11 @@ assert len(set(d['organization'] for d in doors if 'organization' in d))==stats[
 assert len(served)==5,served
 org=[d for d in doors if 'organization' in d]
 assert Counter(d['category'] for d in org)==dict(service=6,bank=7,taxi=3,club=3)
-assert suite_routes==95
+assert suite_routes==101 and cell_routes==9 and len(patterns)==19,(suite_routes,cell_routes,len(patterns))
+print('Distinct plans',len(patterns),'Walkable compartments',cell_routes)
 print('Walkable civic rooms',suite_routes)
+assert property_routes['packing']==40 and property_routes['display']==4 and property_routes['arches']>8
+print('Property routes',property_routes)
 print('Islands served',len(served),'closest pair',min((round(math.dist(a['door'],b['door'])),a['kind'],b['kind']) for i,a in enumerate(org) for b in org[i+1:]))
 print('Civic facilities with pedestrian routes and twin driveways',stats['organizations'])
 print('Hallway and side room access',sum(4 for door in doors if door['rooms']==4))

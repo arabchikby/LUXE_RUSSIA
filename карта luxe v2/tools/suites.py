@@ -4,15 +4,17 @@ Local axes in a room: X along the partition, +Y from door towards windows.
 from math import sin,cos,pi,exp
 from functools import lru_cache
 from architecture import lathe,bake
+from details import chamber
+from floorplans import plan_for,build_halls,court,cells,STEP
 from frontage import sign
 from materials import rgb
 from streetfinish import digits
 
-# Two street-side rooms, two far-side rooms, and the room behind reception.
+# The room suffixes remain stable when the floor plan changes.
 PROGRAM={
- 'city':'registry archive mayor council lounge',
- 'police':'intake briefing dispatch archive chief',
- 'traffic':'registry theory dispatch intake lounge',
+ 'city':'registry archive mayor council lounge court',
+ 'police':'intake briefing dispatch archive chief cells',
+ 'traffic':'registry theory dispatch intake lounge cells',
  'rescue':'lockers dispatch briefing equipment chief',
  'hospital':'exam lab ward consult staff',
  'press':'editing studio newsroom meeting staff',
@@ -26,11 +28,12 @@ PROGRAM={
  'taxi':'dispatch training lockers director staff',
  'taxiriver':'staff dispatch consult lockers archive',
  'taxidock':'equipment lockers dispatch briefing chief',
- 'garage':'workshop lockers lounge stores meeting',
- 'pier':'stores meeting dispatch archive lounge',
- 'clubhouse':'lounge billiards meeting private staff'
+ 'garage':'workshop lockers lounge stores meeting isolation',
+ 'pier':'stores meeting dispatch archive lounge isolation',
+ 'clubhouse':'lounge billiards meeting private staff isolation'
 }
 NAMES={
+ 'court':'Зал суда','cells':'КПЗ','isolation':'Изолятор',
  'registry':'Окна приёма','archive':'Архив','mayor':'Кабинет мэра','council':'Зал совета',
  'lounge':'Гостиная','intake':'Приём заявлений','briefing':'Зал совещаний','dispatch':'Диспетчерская',
  'chief':'Кабинет начальника','theory':'Класс теории','lockers':'Раздевалка','equipment':'Инвентарная',
@@ -41,7 +44,7 @@ NAMES={
  'support':'Служба поддержки','workshop':'Мастерская','stores':'Склад','billiards':'Бильярдная'
 }
 # Short door legends are triangulated into the mesh just like the exterior letters.
-LEGEND=dict(registry='ПРИЕМ',archive='АРХИВ',mayor='МЭР',council='СОВЕТ',
+LEGEND=dict(court='СУД',cells='КПЗ',isolation='ИЗОЛЯТОР',registry='ПРИЕМ',archive='АРХИВ',mayor='МЭР',council='СОВЕТ',
     lounge='ОТДЫХ',intake='ПРИЕМ',briefing='ЗАЛ',dispatch='СВЯЗЬ',
     chief='КАБИНЕТ',theory='ТЕОРИЯ',lockers='ФОРМА',equipment='ИНВЕНТАРЬ',
     exam='ОСМОТР',lab='АНАЛИЗЫ',ward='ПАЛАТА',consult='ПРИЕМ',staff='ПЕРСОНАЛ',
@@ -58,27 +61,26 @@ GLASS='324957'
 
 def suite(env,role,title,accent):
     m=[]
+    envelopes=[]
     seed=list(PROGRAM).index(role)
-    industrial=role in ('garage','pier','taxidock','rescue')
     warm=role in ('city','clubhouse','taxiriver','psb','ozon','press')
     clinic=role=='hospital'
     dark=role in ('tbank','clubhouse','press','garage','pier')
     wood='624128' if warm or dark else 'a97c52'
-    wall='bb5b39' if industrial else 'd6ddd8' if clinic else 'ece2d1'
     fascia='284039' if role=='bank' else INK if role in ('tbank','taxi','city','clubhouse') else accent
-    hall=4.74+seed%3*.21
-    depth=8.48
-    half=hall+depth
-    programs=PROGRAM[role].split()
-    layout=[]
+    layout_info=plan_for(role,PROGRAM[role].split(),NAMES)
     lamps=[]
     # Local orthonormal frames keep triangle winding identical on both sides.
     def frame(cx,cy,s):
+        u,v=s or (0,1)
         def pt(x,y,z):
-            return (cx+s*y,cy-s*x,3+z) if s else (cx+x,cy+y,3+z)
+            return (cx+v*x+u*y,cy-u*x+v*y,3+z)
         def box(x,y,z,w,d,h,c,solid=False):
-            u,v,t=pt(x,y,z)
-            env['cube'](m,u,v,t,d if s else w,w if s else d,h,c,solid)
+            a,f,t=pt(x,y,z)
+            width,depth=(d,w) if u else (w,d)
+            env['cube'](m,a,f,t,width,depth,h,c,solid)
+            if c and width*depth*h>.044:
+                envelopes.append((a-width/2,f-depth/2,t,a+width/2,f+depth/2,t+h))
         def panel(x,y,z,w,h,c):
             env['quad'](m,pt(x-w/2,y,z),pt(x+w/2,y,z),pt(x+w/2,y,z+h),pt(x-w/2,y,z+h),c)
         def spin(x,y,z,profile,c,n=10):
@@ -132,10 +134,16 @@ def suite(env,role,title,accent):
             box(x,y,z+.036,.09,.09,.25,METAL)
             box(x,y,z+.22,w,.086,w*.57,INK)
             panel(x,y-.06,z+.26,w-.08,w*.57-.08,c)
+            # Status bar, text on the active pane, display stand and keyboard rows.
+            panel(x,y-.074,z+.27,w-.126,.027,'a6c6c6')
             panel(x-w*.24,y-.074,z+.31,w*.27,w*.57-.19,'263d50')
             for j in range(3):
                 panel(x+w*.13,y-.08,z+.33+j*w*.091,w*(.31+.056*(j%2)),.024,'bbd8db')
             box(x,y-.29,z,.53,.175,.03,'393d43')
+            for k in range(3):
+                q=y-.342+k*.049
+                env['quad'](m,pt(x-.234,q,z+.041),pt(x+.23,q,z+.041),
+                            pt(x+.23,q+.022,z+.041),pt(x-.234,q+.022,z+.041),'868986')
         def lamp(x,y,wide=1.6):
             lamps.append(pt(x,y,H-.13))
             box(x,y,H-.105,wide+.13,.42,.1,'4c555c')
@@ -147,148 +155,26 @@ def suite(env,role,title,accent):
             spin(x,y,z,[(0,-.045),(.34,0)],'fff2c6',12)
         return pt,box,panel,spin,label,num,plant,seat,table,screen,lamp,pendant,pad
 
-    pt,b,panel,spin,label,num,plant,seat,table,screen,lamp,pendant,pad=frame(0,0,0)
-    b(0,0,-.27,half*2+.48,20.48,.27,'b7b8ad',True)
-    b(0,0,H,half*2+.48,20.48,.23,'f5f2e7',True)
-    for s in (-1,1):
-        b(s*(half+.106),0,0,.212,20.4,H,'ece2d1',True)
-        b(0,s*10.1,0,2*half,.2,H,'e0dbcc',True)
-    b(0,0,0,2*hall,20,.069,'7f5436' if warm else 'c4bca1' if industrial else 'e0e0db')
-    b(0,-8.56,.073,3.53,2.44,.019,'34353a')
-    b(0,-9.91,.08,3,.13,2.61,'7695ab')
-    for s in (-1,1):
-        b(1.52*s,-9.86,.06,.1,.16,2.71,INK)
-        b(s*.17,-9.79,.89,.047,.09,.59,'cca567')
-    b(0,-9.86,2.69,3.13,.19,.14,INK)
-    # Continuous side partitions with real portal openings, 1.92 m between jambs.
-    split=-.42+(.35 if seed%2 else -.35)
-    rear=5.22
-    for side in (-1,1):
-        x=side*hall
-        b(side*(hall+depth*.5),split,0,depth,.18,H,'d6ddd8',True)
-        for row,(lo,hi) in enumerate([(-10,split),(split,10)]):
-            cy=(lo+hi)*.5
-            door=(-4.8 if not row else 3.22)+.21*side*(seed%3-1)
-            for a,d in [(lo,door-1.04),(door+1.04,hi)]:
-                b(x,(a+d)*.5,0,.2,d-a,H,wall,True)
-                b(x,(a+d)*.5,.068,.26,d-a,.146,INK)
-                b(x,(a+d)*.5,H-.27,.29,d-a,.26,'d1cdc1')
-            b(x,door,2.68,.2,2.08,H-2.68,wall,True)
-            b(x,door,2.58,.28,2.21,.125,wood,True)
-            for k in (-1,1):
-                b(x,door+k,.072,.28,.106,2.53,wood,True)
-            b(x,door,.072,.29,1.91,.023,'b8a78d')
-            index=2*row+(side>0)
-            axis=frame(0,door,side)
-            axis[1](0,hall-.135,2.82,2.07,.082,.42,fascia)
-            axis[5](101+index,-.72,hall-.195,2.92,.211)
-            txt=LEGEND[programs[index]]
-            axis[4](txt,.26,hall-.195,2.945,min(.028,1.37/(6.6*len(txt))),LIGHT)
-            # Open leaf parked against the partition on the office side.
-            b(x+side*.207,door-1.58,.09,.074,1.01,2.46,wood)
-            b(x+side*.278,door-1.95,1.12,.084,.19,.05,'b8985b')
-            layout.append(dict(no=101+int(index),use=programs[index],name=NAMES[programs[index]],
-                               side=side,door=round(door,3),cy=round(cy,3),span=round(hi-lo,3)))
-    passage=hall-1.38
-    for a,d in [(-hall,passage-1.06),(passage+1.06,hall)]:
-        b((a+d)*.5,rear,0,d-a,.22,H,'d6ddd8',True)
-    b(passage,rear,2.65,2.12,.22,H-2.65,'d6ddd8',True)
-    b(passage,rear,2.55,2.27,.31,.12,wood,True)
-    for s in (-1,1):b(passage+s*1.015,rear,.07,.103,.31,2.51,wood,True)
-    b(passage,rear-.14,2.79,2.08,.08,.44,fascia)
-    num(105,passage-.72,rear-.199,2.91,.211)
-    label(LEGEND[programs[4]],passage+.27,rear-.199,2.932,.026,LIGHT)
-    layout.append(dict(no=105,use=programs[4],name=NAMES[programs[4]],side=0,door=round(passage,3),cy=7.61,span=4.78))
-    # Lobby joinery, lit niche and small-scale directional lettering.
-    b(-1.18,5.016,.08,6.29,.172,3.36,wood if warm else INK)
-    for j in range(19):
-        b(-4.22+.159*j,4.89,.09,.075,.114,3.32,WOOD if not industrial else METAL)
-    b(-.21,4.835,.34,4.55,.22,2.71,fascia)
-    b(-.21,4.692,2.995,4.59,.115,.052,LIGHT)
-    label(title,-.21,4.674,2.094,min(.082,4.08/(6.46*len(title))),'fff1cd')
-    b(-.21,4.68,1.91,1.32,.056,.031,'e7b873')
-    plant(-2.86,4.36,1.02)
-    counter=2.14 if role in ('bank','city','hospital','police') else 1.78
-    shift=-.34 if seed%3 else -.12
-    b(shift,1.49,.08,counter*2,1.08,.95,'353b40' if dark else wood,True)
-    b(shift,1.49,1.03,counter*2+.18,1.19,.088,'ddd6cd',True)
-    b(shift,.928,.19,counter*2-.082,.09,.71,'e0dbcc' if clinic else fascia)
-    b(shift,.868,.89,counter*2,.052,.034,LIGHT)
-    if warm or seed%3==1:
-        for j in range(24):b(shift+counter*(j-11.5)/12,.85,.2,.052,.073,.66,WOOD)
-    for s in (-1,1):
-        screen(shift+s*counter*.56,1.63,1.118,.76)
-        seat(shift+s*counter*.56,2.71)
-        b(shift+s*(counter-.14),1.29,1.12,.245,.27,.048,'f4ebda')
-        b(s*2.69,-2.39,.073,.059,14.63,.011,'b39763' if warm else accent)
-        b(s*(hall-.29),-2.47,H-.29,.63,14.95,.27,'e1dfd4')
-        b(s*(hall-.62),-2.47,H-.248,.08,14.94,.061,LIGHT)
-        for j in range(3):
-            xx=s*(hall-.57)
-            b(xx,-2.28+j*.85,.11,.77,.82,.37,INK,True)
-            b(xx,-2.28+j*.85,.48,.79,.816,.129,'657694' if not warm else 'b5a488')
-            b(xx+s*.327,-2.28+j*.85,.61,.123,.819,.65,'577179',True)
-        plant(s*(hall-.54),-7.28,1.12)
-        for y in [-7.78,-4.41,-1.05,2.31]:
-            lamp(s*2.23,y,1.43)
-    for j in (-1,0,1):
-        if warm or dark:pendant(j*1.35,1.27,2.52,'b78449' if warm else accent)
-        else:lamp(0,3*j-2.09,1.56)
-    if industrial or dark:
-        for y in (-8.9,-6.1,-3.4,-.5,2.87):
-            b(0,y,H-.166,2*hall-.14,.165,.156,INK)
-    else:
-        for x in (-1.36,1.36):b(x,-2.43,H-.11,.057,15.06,.105,'a49b81')
-    # Floor directory next to the waiting seats.
-    for s in (-1,1):
-        wframe=frame(0,-1.4,s)
-        wframe[1](0,hall-.143,1.62,2.31,.088,1.11,INK)
-        for j in range(2):
-            wframe[5](101+int(s>0)+2*j,-.674,hall-.212,2.244-.43*j,.206)
-            txt=LEGEND[programs[int(s>0)+2*j]]
-            wframe[4](txt,.294,hall-.218,2.265-.43*j,min(.026,1.45/(6.6*len(txt))),LIGHT)
-    # Equipment at the front desk reflects what the visitor came to do.
-    if clinic:
-        panel(-.21,4.652,1.28,.44,.123,LIGHT)
-        panel(-.21,4.641,1.12,.123,.44,LIGHT)
-        for s in (-1,1):b(s*2.55,-3.39,.082,.099,12.9,.014,'397880')
-    if role in ('bank','alfa','mts','vtb','ozon','tbank','psb'):
-        for side in (-1,1):
-            # Self service consoles stand outside the fan of paths to the service rooms.
-            x=side*(hall-.72)
-            b(x,-8.66,.08,1.06,.72,2.03,INK,True)
-            b(x,-8.66,2.11,1.08,.73,.21,accent)
-            b(x,-8.273,1.22,.84,.06,.64,'496575')
-            b(x,-8.18,1.035,.86,.32,.11,'a3acb3')
-            b(x,-8.263,.78,.47,.09,.1,'121d24')
-        if role in ('vtb','psb','bank'):
-            for j in range(3):
-                b(shift+(j-1)*1.69,1.59,1.12,.061,.98,1.03,'b7a67d')
-                b(shift+(j-1)*1.69,1.59,2.15,.094,.99,.075,LIGHT)
-    if role in ('taxi','taxidock','taxiriver','traffic','rescue'):
-        b(0,1.71,2.46,3.27,.164,.64,INK)
-        for x in (-1.18,1.18):b(x,1.71,3.1,.058,.074,.42,METAL)
-        for j in range(3):
-            num(17+j*6,(j-1)*1.04,1.604,2.635,.29)
-            panel((j-1)*1.04,1.609,2.53,.78,.044,accent)
-    if role in ('garage','pier','clubhouse'):
-        for s in (-1,1):
-            for j in range(4):
-                b(s*3.39,-6.69+1.38*j,H-.244,.132,.86,.067,'ae7648')
-            b(s*3.39,-3.91,H-.18,.29,11.6,.11,'624128')
-    layout.sort(key=lambda item:item['no'])
-
-    for item in layout:
-        side=item['side']
+    build_halls(layout_info,frame,role,title,accent,seed,LEGEND)
+    for item in layout_info['rooms']:
         use=item['use']
-        if not side:continue
-        cy=item['cy']
-        pt,b,panel,spin,label,num,plant,seat,table,screen,lamp,pendant,pad=frame(side*hall,cy,side)
-        a=item['span']*.5
+        local=frame(*item['door'],item['normal'])
+        pt,b,panel,spin,label,num,plant,seat,table,screen,lamp,pendant,pad=local
+        a=STEP/2
         finish='34353a' if use in ('studio','editing','training','private','briefing') else (
                 'e0e0db' if clinic else 'c4bca1' if use in ('stores','equipment','workshop','lockers') else
                 '7f5436' if warm or use in ('meeting','director','mayor','billiards') else 'deb98c')
-        b(0,4.24,0,a*2,8.48,.069,finish)
+        if use in ('cells','isolation'):
+            finish='e0e0db' if role=='police' else '353b40' if role=='clubhouse' else 'c4bca1'
+        b(0,a,0,STEP,STEP,.069,finish)
+        if use in ('cells','isolation','court'):
+            for s in (-1,1):
+                for y in (2.31,6.961):lamp(s*2.054,y)
+            if use=='court':court(local)
+            else:cells(local,item,role)
+            continue
+        # Shallow back wall holds the windows, cable chase and built-in shelves.
+        b(0,8.765,.068,STEP-.18,.672,H-.068,'ece2d1',True)
         # Window reveals, blinds, radiators and ceiling coves.
         b(0,8.34,.08,a*2,.104,.194,INK)
         for s in (-1,1):
@@ -296,22 +182,27 @@ def suite(env,role,title,accent):
             b(s*(a-.29),4.24,H-.214,.48,8.29,.203,'e5e0d4')
             b(s*(a-.57),4.24,H-.19,.067,8.19,.046,LIGHT)
             for y in (2.15,5.9):lamp(s*1.9,y,2.02)
-        if use not in ('studio','archive','stores','equipment','editing'):
+        room_seed=seed*7+item['no']
+        if use not in ('studio','archive','stores','equipment','editing','dispatch','workshop','lockers','meeting','council','theory','training','briefing'):
             b(0,8.344,.79,5.96,.18,2.26,'263a47')
             for j in range(-2,3):
-                panel(j*1.149,8.23,.894,1.094,2.05,'b9dbdf')
+                view='b9dbdf' if role in ('clubhouse','taxiriver','garage','ozon','alfa') else ('97b2ba','427188','677f8b')[room_seed%3]
+                panel(j*1.149,8.23,.894,1.094,2.05,view)
                 b(j*1.149,8.195,2.41,1.16,.066,.056,MILK)
             b(0,8.149,.788,6.27,.53,.095,'ddd6cd')
-            for j in range(4+seed%4):b(0,8.11,2.936-j*.075,5.92,.103,.047,'c5c3b5')
+            for j in range(2+room_seed%6):b(0,8.11,2.936-j*.075,5.92,.103,.047,'c5c3b5')
             b(0,8.118,.21,3.37,.18,.45,'d2d1c8',True)
             for j in range(15):panel((j-7)*.219,8.006,.24,.048,.37,'838987')
             plant(-2.59,7.44,1.07)
         else:
             b(0,8.32,.08,a*2-.22,.18,H-.13,INK if use in ('studio','editing') else '849591')
-            for j in range(-9,10):b(j*.421,8.18,.12,.13,.15,H-.26,'4b4643' if dark else METAL)
+            if use in ('studio','archive','stores','equipment','editing'):
+                for j in range(-9,10):b(j*.421,8.18,.12,.13,.15,H-.26,'4b4643' if dark else METAL)
+        chamber(local,
+                lambda *v:env['quad'](m,*v),a,use,accent,room_seed,role)
         # The approach from each doorway stays clear to a depth of 2.65 m.
-        if use in ('director','consult','intake','business','mayor','private'):
-            executive=use in ('director','mayor','private')
+        if use in ('director','consult','intake','business','mayor','private','chief'):
+            executive=use in ('director','mayor','private','chief')
             b(0,4.97,.074,5.22,4.42,.022,'577179' if executive else 'b5a488')
             table(0,5.26,3.37 if executive else 2.61,1.21,.88,wood)
             b(0,4.82,.23,2.22,.118,.52,wood)
@@ -477,7 +368,7 @@ def suite(env,role,title,accent):
             for i in (-1,0,1):
                 for j in (-1,1):spin(i*1.82,5.26+j*.91,1.041,[(.116,0),(0,.016)],INK)
                 pendant(i*1.22,5.26,2.28,'315646')
-            for j in range(7):spin((j-3)*.39,5.27+sin(j*4)*.53,1.05,[(.054,0),(.08,.071),(0,.142)],('efedda','aa4639','bd951d')[j%3])
+            for j in range(7):spin((j-3)*.39,5.27+sin(j*4)*.53,1.041,[(.019,0),(.059,.024),(.081,.064),(.081,.096),(.059,.136),(0,.16)],('efedda','aa4639','bd951d')[j%3],10)
         else:
             table(0,4.91,2.39,1.13,.58,WOOD)
             b(0,6.54,.08,3.32,.99,.44,'394348',True)
@@ -489,45 +380,17 @@ def suite(env,role,title,accent):
             pendant(0,4.91,2.28,'a1764b')
             b(3.57,5.14,.075,.64,3.92,.96,wood,True)
             b(3.57,5.14,1.035,.69,4.03,.076,'ddd6cd')
-    pt,b,panel,spin,label,num,plant,seat,table,screen,lamp,pendant,pad=frame(0,0,0)
-    b(0,7.69,.073,hall*2-.16,4.56,.014,'7f5436' if warm else '34353a')
-    for s in (-1,1):
-        lamp(s*1.93,7.52)
-        b(s*2.78,9.838,.88,2.63,.12,2.06,'b9dbdf')
-        b(s*2.78,9.76,2.34,2.66,.095,.095,INK)
-        b(s*2.78,9.76,.84,.093,.095,2.14,INK)
-    plant(-hall+.61,9.23,1.15)
-    if programs[-1]=='archive':
-        for i in range(4):
-            x=-3.2+i*1.26
-            b(x,8.44,.08,1.2,.91,2.57,wood,True)
-            for j in range(5):
-                panel(x,7.963,.185+j*.47,1.12,.428,'52606a')
-                panel(x,7.943,.44+j*.47,.29,.058,MILK)
-    elif programs[-1] in ('staff','lounge'):
-        b(-.9,9.44,.08,5.14,.84,.94,WOOD,True)
-        b(-.9,9.44,1.02,5.34,.96,.106,'ddd6cd')
-        b(-2.76,9.43,1.13,.64,.57,.79,INK)
-        panel(-2.76,9.115,1.44,.52,.25,'7b9c9d')
-        table(-1.18,7.09,2.24,1.06,.89)
-        for s in (-1,1):seat(-1.18+s*1.55,7.12)
-    else:
-        table(-.47,7.65,3.4,1.22,.88)
-        for i in (-1,1):
-            seat(-.47+i,8.91)
-            seat(-.47+i,6.37,-1)
-        if programs[-1]=='chief':screen(0,7.78,.88)
-    layout_info=dict(halfHall=round(hall,3),depth=depth,split=round(split,3),rear=rear,rooms=layout)
-    base=bake(m,half*2+.32,20.32,H,'civic',0)
+    # Wall falloff follows each wing rather than an enclosing rectangular shell.
+    from floorplans import cull_hidden
+    cull_hidden(m,envelopes)
+    base=bake(m,92,92,H,'civic',0)
     @lru_cache(None)
     def gain(p):
         x,y,z=[a/128 for a in p]
-        outer=abs(x)>hall
-        border=abs(abs(x)-hall)
-        if outer:border=min(border,abs(y-split))
-        elif abs(x-passage)>1.05:border=min(border,abs(y-rear))
+        from floorplans import ORIGIN
+        border=min(abs(x%STEP-STEP/2),abs((y-ORIGIN)%STEP-STEP/2))
         light=max((exp(-.49*((a-x)**2+(b-y)**2)) for a,b,h in lamps if abs(a-x)<3.2 and abs(b-y)<3.2),default=0)
-        return (.86+.36*light+.08*outer)*(1-.23*exp(-border*3.8))
+        return (.92+.35*light)*(1-.23*exp(-border*3.8))
     def sample(p,c,key):
         if key in (LIGHT,'fff2c6','b9dbdf'):return c
         return tuple(min(255,round(a*gain(p))) for a in base(p,c,key))

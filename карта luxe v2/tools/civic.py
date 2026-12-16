@@ -234,6 +234,8 @@ def exterior(env,role,title,w,floors,accent,wall):
     branch(m,p,quad,variant,w,H,accent)
     elevation(m,quad,p,plane,role,w,H,accent)
     forecourt(m,quad,p,flat,role,accent,role in GARAGES)
+    from details import civic_trim
+    civic_trim(p,plane,w,H,variant,accent,floors,role in GARAGES)
     return m
 
 
@@ -262,7 +264,7 @@ def place(env):
         env['interior_origins'][key]=(ix,iy,820)
         env['entrances'].append(dict(kind=role,organization=title,category=category(role),door=pos(0,-12.95,4),
             outside_center=pos(0,0,4),inside=(ix,iy-7.6,821.08),center=(ix,iy,821.08),
-            angle=(180-q*90)%360,key=key,exterior=ext,rooms=6,layout=layout,
+            angle=(180-q*90)%360,key=key,exterior=ext,rooms=len(layout['halls'])+len(layout['rooms']),layout=layout,
             approach=pos(0,-39,4),drives=[[pos(s*15,-39,4),pos(s*15,-14 if role in GARAGES else -28,4)] for s in [-1,1]],
             camera=pos(6,-46,6.4),look=pos(0,-8,3.5+height*1.65)))
         counts['organizations']+=1

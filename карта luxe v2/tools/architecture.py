@@ -86,9 +86,11 @@ def fittings(m,w,d,h,kind,seed,cube,quad):
             a=s*(w/2-.32)
             cx=s*(w*.23+.89)
             for side in (-1,1):
-                part(s*1.64,y+side*1.045,.1,.26,.11,2.76,oak)
-                part(s*1.53,y+side*1.045,.1,.04,.038,2.73,'d3b482')
-            part(s*1.64,y,2.82,.26,2.2,.13,oak)
+                from properties import opening
+                offset=side*opening(kind,seed,s,t,d)+t*d*.26
+                part(s*1.64,offset,.1,.26,.11,2.76,oak)
+                part(s*1.53,offset,.1,.04,.038,2.73,'d3b482')
+            part(s*1.64,t*d*.26,2.82,.26,2*opening(kind,seed,s,t,d),.13,oak)
             # Deep window, glazing bars and a shaded treeline behind the glass.
             part(a,y,1.15,.026,2.24,1.46,'bcdbed')
             part(a-s*.025,y,1.15,.02,2.23,1.37,'b9dbdf')
@@ -193,7 +195,7 @@ def fittings(m,w,d,h,kind,seed,cube,quad):
 def bake(m,w,d,h,kind,seed):
     """Subdivide large finishes for vertex lighting, leaving the collision mesh unchanged."""
     public=kind in ('warehouse','showroom','civic')
-    step=1.08 if kind=='civic' else 1.95 if public else (.90 if kind=='villa' else .74)
+    step=1.54 if kind=='civic' else 1.95 if public else (1.07 if kind=='villa' else .79)
     output=[]
     bounds=set()
     i=0
@@ -226,7 +228,9 @@ def bake(m,w,d,h,kind,seed):
         if col is not None:
             output.extend([(tri,None,col),(m[i][0],None,col)])
         i+=1
-        nu,nt=ceil(u/step),ceil(t/step)
+        # A ceiling tile has no furniture contacts, so it needs fewer light samples.
+        spacing=2.31 if kind=='civic' and c.key=='f5f2e7' else step
+        nu,nt=ceil(u/spacing),ceil(t/spacing)
         def point(x,y):
             return tuple(a[k]+(b[k]-a[k])*x/nu+(v[k]-a[k])*y/nt for k in range(3))
         for x in range(nu):
