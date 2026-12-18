@@ -249,7 +249,19 @@ function operator(a,b,z){
  const [u,v]=dispatch.normal
  return [station.center[0]+dispatch.door[0]+v*a+u*b,station.center[1]+dispatch.door[1]-u*a+v*b,820+z]
 }
+function furnishing(name,kind,use,eye,target,angle){
+ const d=civic.find(t=>t.kind===kind), r=d.layout.rooms.find(t=>t.use===use)
+ const [u,v]=r.normal
+ const at=([a,b,h])=>[d.center[0]+r.door[0]+v*a+u*b,d.center[1]+r.door[1]-u*a+v*b,820+h]
+ return [name,at(eye),at(target),angle,true]
+}
+const dinnerX=desk.center[0]+desk.property.kitchen*(desk.property.width/2-1.3)
+const dinnerY=desk.center[1]-desk.property.depth*.27
 const views=[
+['dinner',[dinnerX+2.06,dinnerY-1.41,821.83],[dinnerX,dinnerY,820.989],68,true],
+furnishing('mayor-desk','city','mayor',[-2.52,3.16,1.64],[.06,5.45,1.04],72),
+furnishing('ward-bed','hospital','ward',[-.18,2.71,1.73],[-1.77,5.21,1.04],65),
+furnishing('classroom','traffic','theory',[.15,2.15,1.63],[1.52,4.73,1.07],73),
 ['dispatch',operator(1.96,6.37,1.84),operator(1.83,4.63,1.29),92,true],
 ['workstation',[dx+.56,dy-1.58,821.76],[dx,dy-.076,821.13],57,true],
 ...properties.flatMap(houseViews),
@@ -310,6 +322,7 @@ const views=[
    await sharp({create:{width:cols*(w+8)-8,height:Math.ceil(items.length/cols)*(h+8)-8,channels:3,background:'#182432'}})
      .composite(cards).jpeg({quality:94}).toFile(path+file+'.jpg')
    }
+   await montage(['dinner','mayor-desk','ward-bed','classroom'].map(kind=>({kind})),'furniture',2,848)
    const picks=['city','police','traffic','garage','pier','clubhouse']
    const labels=['Мэрия','Полиция','ГИБДД','Бокс','Док','Клуб']
    const plans=[]

@@ -222,6 +222,17 @@ def commercial(cube,quad,m,w,d,h,kind,seed):
             for i in range(6):
                 b(s*(w/2-1.302),-d*.27-1.01+i*.38,1.231,.781,.312,.048,
                   ('294967','853529','cee2dc','47474a','b89a68','719583')[i])
+            # Sales counter, three recessed fronts and a pair of upholstery swatches.
+            u=s*(w/2-1.3)
+            for j in (-1,0,1):
+                cy=-d*.27+j*.93
+                b(u-s*.665,cy,.205,.054,.878,.821,'485662')
+                b(u-s*.712,cy,.898,.051,.328,.032,STEEL)
+                b(u-s*.704,cy,.281,.027,.78,.021,'a7afa9')
+            for j in (-1,1):
+                for i in range(4):
+                    b(u-s*.512,-d*.27+.714*j+i*.062,1.239+i*.019,.181,.273,.022,
+                      (INK,'a77852','d1c7bc','785350')[i])
         for k in range(-4,5):
             b(k*.873,d/2-.45,.107,.584,.36,3.839,'353b40')
             p(k*.873,d/2-.667,.681,.072,2.852,LIGHT)
@@ -252,6 +263,12 @@ def commercial(cube,quad,m,w,d,h,kind,seed):
             b(u,y,.975,1.382,4.068,.084,STEEL)
             for j in range(4):
                 b(u,y-1.477+j*.97,1.061,.816,.768,.591,'ad8352')
+                cy=y-1.477+j*.97
+                b(u,cy,1.655,.089,.769,.019,'c8ab79')
+                b(u,cy-.391,1.543,.089,.019,.115,'c8ab79')
+                for n in range(9):
+                    p(u-.137+.029*n,cy-.417,1.299,.019 if n%3 else .011,.081,INK)
+                p(u+.112,cy-.416,1.401,.118,.017,'925a31')
                 p(u,y-1.876+j*.97,1.268,.395,.171,CREAM)
         else:
             b(u,y,.109,1.212,2.719,.806,OAK,True)

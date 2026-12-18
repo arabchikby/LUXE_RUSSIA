@@ -114,7 +114,7 @@ def suite(env,role,title,accent):
                          (a-k,t-r),(-a+k,t-r),(-a+r,t-k),(-a+r,-t+k)]]
             low,mid,top=ring(0,0),ring(0,h-k),ring(k*.8,h)
             for j in range(8):
-                env['quad'](m,low[j-1],low[j],mid[j],mid[j-1],rgb(c,.7+.1*cos(j)))
+                env['quad'](m,low[j-1],low[j],mid[j],mid[j-1],rgb(c,.74))
                 env['quad'](m,mid[j-1],mid[j],top[j],top[j-1],rgb(c,.91))
                 m.append(((top[j-1],top[j],pt(x,y,z+h+.017)),rgb(c),None))
         def seat(x,y,back=1,c='577179',width=.62):
@@ -122,11 +122,33 @@ def suite(env,role,title,accent):
             box(x,y,.08,width*.82,.48,.46,None,True)
             for t in (-1,1):box(x+t*width*.38,y,.075,.049,.47,.39,INK)
             pad(x,y,.44,width,.57,.14,c)
-            box(x,y+.26*back,.56,width,.124,.54,c,True)
-            box(x,y+.328*back,.58,width*.89,.03,.47,INK)
+            # A curved, tapered shell replaces the overlapping back panels.
+            box(x,y+.26*back,.56,width,.124,.54,None,True)
+            def ring(z,r):
+                return [pt(x+back*i*width*r,y+back*(.26+j+.058*(z-.88)),z)
+                        for i,j in ((-.49,-.096),(-.26,-.045),(.26,-.045),(.49,-.096),
+                                    (.49,-.012),(.26,.052),(-.26,.052),(-.49,-.012))]
+            lo,hi=ring(.565,.86),ring(1.108,1)
+            for j in range(8):
+                env['quad'](m,lo[j-1],lo[j],hi[j],hi[j-1],c if j in (1,2,3) else INK)
+            for i in range(3):
+                env['quad'](m,hi[i],hi[i+1],hi[6-i],hi[7-i],METAL)
+            # The reverse has a contrasting stitched inset and an inset grip.
+            for z0,z1,k,tone in ((.663,1.041,.21,c),(.963,.994,.135,INK)):
+                env['quad'](m,*[pt(x-back*i*width,y+back*((.067 if tone==c else .082)+.26+.058*(z-.88)),z)
+                                for i,z in [(-k,z0),(k,z0),(k,z1),(-k,z1)]],tone)
+            for j in (-1,1):
+                u=x+j*.238*width
+                env['quad'](m,pt(u-.009,y+back*.177,.629),pt(u+.009,y+back*.177,.629),
+                            pt(u+.009,y+back*.203,1.081),pt(u-.009,y+back*.203,1.081),'ac947b')
         def table(x,y,w,d,z=.87,c=WOOD):
             box(x,y,z-.09,w,d,.09,c,True)
-            box(x,y,z-.15,w-.12,d-.12,.06,INK)
+            # Floating edge band under the work surface.
+            for j in (-1,1):
+                a=y+j*(d*.5-.044)
+                env['quad'](m,pt(x-j*(w/2-.044),a,z-.09),pt(x+j*(w/2-.044),a,z-.09),
+                            pt(x+j*(w/2-.044),a,z-.147),pt(x-j*(w/2-.044),a,z-.147),INK)
+            panel(x,y-d/2-.012,z-.075,w-.044,.014,'b9996d')
             for i in (-1,1):
                 box(x+i*(w*.5-.14),y,.079,.106,d-.18,z-.205,INK,True)
         def screen(x,y,z,w=1,keys=0):
@@ -208,6 +230,15 @@ def suite(env,role,title,accent):
                 b(s*3.42,5.9,.9,.64,2.63,.083,'ddd6cd')
                 for j in range(5):
                     b(s*3.42,5.31+j*.165,.985,.34,.131,.48+j%3*.057,('4d7452','865353','657694')[j%3])
+            # A pen tray, inset drawer faces and horizontal pull handles.
+            b(-.534,4.846,.886,.499,.103,.018,INK)
+            b(-.549,4.843,.908,.338,.024,.024,'b9996d')
+            for side in (-1,1):
+                for j in range(3):
+                    cy=5.08+j*.816
+                    env['quad'](m,*[pt(side*3.107,cy-side*t,z) for t,z in
+                                      ((-.392,.193),(.392,.193),(.392,.845),(-.392,.845))],wood)
+                    b(side*3.088,cy,.73,.044,.279,.036,METAL)
             if executive:pendant(0,5.18,2.58,'c89b60')
         elif use in ('meeting','council','briefing','training','theory'):
             # Two rows face the display in classrooms. The council table runs lengthwise.
@@ -281,6 +312,12 @@ def suite(env,role,title,accent):
                     pad(x,6.46,.878,1.12,.68,.185,'e7ded4')
                     b(x,3.912,.57,1.48,.09,.51,'d6ddd8',True)
                     panel(x,3.853,.74,1.27,.19,accent)
+                    for edge in (-1,1):
+                        for y in (4.29,5.69):
+                            b(x+edge*.738,y,.73,.038,.045,.453,METAL)
+                        b(x+edge*.738,4.99,1.163,.055,1.46,.047,MILK)
+                    for y in (4.125,4.191):
+                        b(x,y,.978,1.295,.021,.012,'a8c6ce')
                     for u in (-1,1):
                         for v in (-1,1):
                             xx,yy=x+u*.55,5.4+v*1.19

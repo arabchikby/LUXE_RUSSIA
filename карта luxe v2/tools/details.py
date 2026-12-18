@@ -283,9 +283,24 @@ def household(cube,quad,m,w,d,h,kind,seed):
         if (seed%2+(s>0))%2:
             for i in (-1,1):
                 top(x,y+i*.648,.921,.75,.606,color)
-                top(x,y+i*.648,.934,.46,.435,MILK)
-                top(x+s*.34,y+i*.648,.946,.026,.36,STEEL)
-                b(x,y+i*.648,.947,.248,.228,.032,PALE)
+                # Turned porcelain with a raised lip, cup and coffee surface.
+                from architecture import lathe
+                yy=y+i*.648
+                lathe(m,x,yy,3.928,[(.121,0),(.175,.042),(.158,.045),(.116,.019),(0,.019)],'859597',12)
+                px=x+s*.267
+                lathe(m,px,yy+.174,3.929,[(.055,0),(.066,.135),(.054,.135),(.052,.109)],'55757c',9)
+                lathe(m,px,yy+.174,4.039,[(.051,0),(0,0)],'502f21',9)
+                top(x,yy-.227,.936,.296,.026,STEEL)
+                top(x,yy+.231,.936,.254,.022,STEEL)
+                for k in (-1,0,1):top(x-s*.155,yy+.232+k*.019,.936,.072,.012,STEEL)
+                top(x+s*.096,yy-.227,.947,.137,.037,INK)
+                b(x-s*1.336,yy,.577,.041,.415,.364,color)
+                b(x-s*1.126,yy,.525,.451,.477,.049,color)
+            if kind!='villa':
+                lathe(m,x,y,3.923,[(.107,0),(.124,.137),(.06,.253),(.061,.306),(.042,.306)],color,12)
+                for j in (-1,0,1):
+                    b(x+j*.029,y,1.22,.015,.017,.18+.046*j,'54734d')
+                    lathe(m,x+j*.043,y,4.379+.046*j,[(.022,0),(.056,.06),(.043,.094),(0,.084)],'d69259' if j else MILK,7)
         else:
             for j in range(3):
                 b(x-s*1.577,y+.246,.552+j*.046,.411-j*.032,.302,.042,(color,MILK,'7e563e')[j])
@@ -294,6 +309,13 @@ def household(cube,quad,m,w,d,h,kind,seed):
         for t in (-1,1):
             for i in range(3 if w>12 else 0):
                 u=s*(2.69+i*.85)
+                # Recessed panel mouldings sit flush with the door face.
+                if kind!='villa':
+                    depth=t*(d/2-1.236)
+                    for z in (.323,1.911):
+                        quad(m,*[(u+t*a,depth,3+z+j) for a,j in ((-.32,0),(.32,0),(.32,.041),(-.32,.041))],'906141')
+                    for k in (-1,1):
+                        quad(m,*[(u+k*.309+t*a,depth,3+z) for a,z in ((-.014,.36),(.014,.36),(.014,1.91),(-.014,1.91))],'906141')
                 b(u+s*.274,t*(d/2-1.251),.976,.044,.064,.267,BRASS)
             # Folded curtains and short ceiling-mounted rail on the bedroom side.
             if t>0 and (seed%2+(s>0))%2:continue
