@@ -124,12 +124,7 @@ def residential(cube,quad,m,w,d,h,kind,index):
         else:
             b(u,cy,.81,1.788,.81,.085,OAK,True)
             for i in (-1,1):b(u+i*.745,cy,.075,.114,.654,.736,INK,True)
-            b(u,cy,.901,.351,.222,.038,INK)
-            b(u,cy,.935,.067,.047,.352,STEEL)
-            b(u,cy,1.162,1.062,.088,.617,INK)
-            b(u,cy-.057,1.21,.991,.032,.514,'416677')
-            for i in range(4):b(u-.122,cy-.089,1.298+i*.092,.437+.112*(i%2),.033,.038,'bfdedd')
-            b(u,cy-.262,.901,.621,.164,.038,INK)
+            computer(b,quad,m,u,cy+.046,.898,.767,index)
         # Fluted divider at the back of the day room.
         if index%2:
             for k in range(7):b(u+(k-3)*.214,-.267,1.253,.093,.096,1.848,OAK)
@@ -261,10 +256,7 @@ def commercial(cube,quad,m,w,d,h,kind,seed):
         else:
             b(u,y,.109,1.212,2.719,.806,OAK,True)
             b(u,y,.921,1.289,2.816,.082,'ddd6cd')
-            b(u,y,1.011,.189,.109,.333,STEEL)
-            b(u,y,1.238,1.106,.071,.596,INK)
-            p(u,y-.051,1.269,1.014,.514,'3a6c7c')
-            b(u,y-.449,1.013,.594,.226,.047,INK)
+            computer(b,quad,m,u,y,1.004,.804,seed+1)
     for j in range(5):p(x,front-.112,2.939+j*.091,1.643-j*.079,.046,'d8b78c')
 
 
@@ -340,3 +332,51 @@ def recreation(cube,quad,m,w,d,h,seed):
             turn(i*1.196,-.978,.711,[(.338,0),(.376,.061),(.339,.147),(0,.147)],'865353',10)
             box(i*1.196,-.978,.111,.538,.546,.749,None,True)
             turn(i*1.286,.489,1.266,[(.101,0),(.098,.349),(.043,.415),(.041,.533),(0,.536)],('365b4f','8f664b','57848c')[i],8)
+
+def upholstery(m,quad,x,y,s,accent):
+    # Bevelled upholstered pads, with an inset seam and a gently reclining back.
+    def pad(cx,cy,z,a,b,h,color,tilt):
+        prev=None
+        for dz,r in [(0,.038),(.034,0),(h-.036,0),(h,.036)]:
+            u,v=a/2-r,b/2-r
+            ring=[(cx+i+s*tilt*dz,cy+j,3+z+dz) for i,j in
+                  [(-u+.041,-v),(u-.041,-v),(u,-v+.041),(u,v-.041),
+                   (u-.041,v),(-u+.041,v),(-u,v-.041),(-u,-v+.041)]]
+            if prev:
+                for i in range(8):
+                    quad(m,prev[i-1],prev[i],ring[i],ring[i-1],color)
+            prev=ring
+        for i in (1,3,5):quad(m,ring[0],ring[i],ring[i+1],ring[i+2],color)
+    for j in (-1,0,1):
+        pad(x-s*.106,y+j*.756,.522,.812,.742,.139,'c5ac92',0)
+        pad(x+s*.172,y+j*.756,.646,.248,.74,.492,accent,.194)
+    for j in (-1,1):
+        pad(x-s*.068,y+j*.973,.647,.276,.338,.343,'95664b',.173)
+
+def salon_wall(cube,quad,m,w,d,h,s,seed):
+    # Framed layered mountain print on the closed lounge partition.
+    if seed%2:return  # Slatted office backdrop occupies this wall.
+    x=s*(w/2-1.64)
+    def panel(u,y,z,a,t,k,c):cube(m,x+u,y,3+z,a,t,k,c,False)
+    def paint(points,c,y):
+        quad(m,*[(x+u,y,3+z) for u,z in points],c)
+    panel(0,-.151,1.627,2.34,.081,1.327,DARK)
+    panel(0,-.197,1.686,2.22,.015,1.209,CREAM)
+    sky,far,near=[('a6c6ce','6a888c','344d54'),('e4b58f','a16954','593d40'),
+                  ('d5c9b2','778879','344f43')][seed%3]
+    paint([(-1,1.79),(1,1.79),(1,2.79),(-1,2.79)],sky,-.211)
+    for layer,col in enumerate((far,near)):
+        peaks=[2.124+.209*sin(i*2.42+seed+layer)-.116*layer for i in range(9)]
+        for i in range(8):
+            u=-1+i*.25
+            paint([(u,1.79),(u+.25,1.79),(u+.25,peaks[i+1]),(u,peaks[i])],col,-.218-layer*.007)
+    panel(0,-.244,3.046,.867,.094,.047,'be9153')
+    panel(0,-.244,3.034,.79,.075,.013,LIGHT)
+    for j in (-1,1):panel(j*.318,-.17,3.039,.029,.16,.032,DARK)
+
+
+def computer(box,quad,m,x,y,z,w,mode):
+    from workstation import workstation
+    def surface(points,color):
+        quad(m,*[(i,j,k+3) for i,j,k in points],color)
+    workstation(box,surface,x,y,z,w,mode)

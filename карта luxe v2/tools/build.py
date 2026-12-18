@@ -2,7 +2,7 @@
 from plan import *
 from streetfinish import enrich,container
 from details import household,streetside
-from properties import joinery,residential,commercial,connected,recreation
+from properties import joinery,residential,commercial,connected,recreation,upholstery,salon_wall
 from formats import archive, export
 from collections import defaultdict,Counter
 from shapely import constrained_delaunay_triangles as triangulate, set_precision, get_parts, STRtree
@@ -272,6 +272,8 @@ def room(m,w,d,h,seed,role,cube):
                 piece(x+sign*.43,y,.52,.2,2.68,.55,fabric)
                 for k in (-1.24,1.24):
                     piece(x,y+k,.52,1,.18,.31,fabric)
+                upholstery(m,quad,x,y,sign,fabric)
+                if role!="villa":salon_wall(cube,quad,m,w,d,h,sign,seed)
                 furniture(x-sign*1.58,y,.78,1.4,.41,oak)
                 piece(x-sign*1.58,y,.49,.85,1.5,.06,'caa887')
             else:

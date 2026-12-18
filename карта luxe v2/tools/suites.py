@@ -129,21 +129,13 @@ def suite(env,role,title,accent):
             box(x,y,z-.15,w-.12,d-.12,.06,INK)
             for i in (-1,1):
                 box(x+i*(w*.5-.14),y,.079,.106,d-.18,z-.205,INK,True)
-        def screen(x,y,z,w=1,c='42788d'):
-            box(x,y,z,w*.45,.26,.04,INK)
-            box(x,y,z+.036,.09,.09,.25,METAL)
-            box(x,y,z+.22,w,.086,w*.57,INK)
-            panel(x,y-.06,z+.26,w-.08,w*.57-.08,c)
-            # Status bar, text on the active pane, display stand and keyboard rows.
-            panel(x,y-.074,z+.27,w-.126,.027,'a6c6c6')
-            panel(x-w*.24,y-.074,z+.31,w*.27,w*.57-.19,'263d50')
-            for j in range(3):
-                panel(x+w*.13,y-.08,z+.33+j*w*.091,w*(.31+.056*(j%2)),.024,'bbd8db')
-            box(x,y-.29,z,.53,.175,.03,'393d43')
-            for k in range(3):
-                q=y-.342+k*.049
-                env['quad'](m,pt(x-.234,q,z+.041),pt(x+.23,q,z+.041),
-                            pt(x+.23,q+.022,z+.041),pt(x-.234,q+.022,z+.041),'868986')
+        def screen(x,y,z,w=1,keys=0):
+            from workstation import workstation
+            # Operator chairs are behind the counter (+Y). Rotate the whole set.
+            def surface(points,color):
+                env['quad'](m,*(pt(x-i,y-j,k) for i,j,k in points),color)
+            def rect(i,j,k,*args):box(x-i,y-j,k,*args)
+            workstation(rect,surface,0,0,z,w,seed+round(3*x+y),True,keys)
         def lamp(x,y,wide=1.6):
             lamps.append(pt(x,y,H-.13))
             box(x,y,H-.105,wide+.13,.42,.1,'4c555c')
@@ -250,7 +242,7 @@ def suite(env,role,title,accent):
             panel(0,4.359,.21,5.68,.69,fascia)
             for j in (-1,0,1):
                 x=j*1.96
-                screen(x,4.99,1.19,.74)
+                screen(x,4.92,1.19,.74)
                 seat(x,6.14)
                 b(x,4.48,2.63,1.96,.23,.46,fascia)
                 num(j+2,x,4.336,2.729,.25)
@@ -261,7 +253,7 @@ def suite(env,role,title,accent):
             for s in (-1,1):
                 table(s*1.83,4.59,3.29,1.11,.86,'353b40' if dark else WOOD)
                 seat(s*1.83,5.62)
-                for j in (-1,1):screen(s*1.83+j*.684,4.62,.86,1.22,'3f7089' if j==1 else '4b836d')
+                for j in (-1,1):screen(s*1.83+j*.684,4.62,.86,1.22,.684 if j==1 else None)
             if use in ('dispatch','editing'):
                 for j in range(-2,3):
                     b(j*1.29,7.23,1.72,1.27,.12,.87,INK,True)
@@ -300,7 +292,7 @@ def suite(env,role,title,accent):
                         b(x+k*.72,5.24,1.137,.057,1.94,.061,METAL)
                         b(x+k*.72,5.24,.973,.04,1.94,.045,METAL)
                     table(x+s*1.22,6.37,.73,.71,.97,'ddd6cd')
-                    screen(x+s*1.22,6.39,.97,.64,'264049')
+                    screen(x+s*1.22,6.39,.97,.64)
                 if use=='exam':
                     table(1.81,4.62,2.28,1.11,.92,'ddd6cd')
                     screen(2.19,4.68,.92)

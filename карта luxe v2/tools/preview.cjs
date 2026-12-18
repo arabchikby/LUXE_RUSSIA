@@ -228,7 +228,7 @@ function houseViews(d){
  const angle=.43,scale=W/(Math.max(w,t)+2.55)
  const paint=(out,H,W)=>sharp(out,{raw:{width:W,height:H,channels:3}}).resize(1408).webp({quality:93}).toFile(path+'views/'+d.model+'-cut.webp')
  const cut=[d.model+'-cut',[x,y-75*Math.sin(angle),820.8+75*Math.cos(angle)],[x,y,820.8],54,true,{scale,paint}]
- let eye=[x-s*2.072,y-1.307,821.61],target=[x-s*(w/2-1.3),y-t*.247,821.37]
+ let eye=[x-s*2.274,y-t*.374,821.71],target=[x-s*(w/2-1.3),y-t*.186,821.38]
  if(d.kind==='villa'){
    eye=[x-s*(w*.314-3.41),y-4.721,821.812];target=[x-s*w*.314,y-2.178,821.119]
  }
@@ -240,7 +240,18 @@ function houseViews(d){
  }
  return [cut,[d.model+'-home',eye,target,75,true]]
 }
+const desk=properties.find(d=>d.kind==='cottage'&&d.property.variant%3===1)
+const dx=desk.center[0]-desk.property.kitchen*(desk.property.width/2-1.35)
+const dy=desk.center[1]-.695
+const station=civic.find(d=>d.kind==='police')
+const dispatch=station.layout.rooms.find(r=>r.use==='dispatch')
+function operator(a,b,z){
+ const [u,v]=dispatch.normal
+ return [station.center[0]+dispatch.door[0]+v*a+u*b,station.center[1]+dispatch.door[1]-u*a+v*b,820+z]
+}
 const views=[
+['dispatch',operator(1.96,6.37,1.84),operator(1.83,4.63,1.29),92,true],
+['workstation',[dx+.56,dy-1.58,821.76],[dx,dy-.076,821.13],57,true],
 ...properties.flatMap(houseViews),
 ...civic.map(overhead),
 ...civic.flatMap(d=>d.layout.halls.slice(1).map((h,i)=>hallView(d,h,i+1))),
