@@ -23,6 +23,13 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5041",
+    "property": {
+      "width": 13,
+      "depth": 15,
+      "variant": 1,
+      "kitchen": -1,
+      "passage": -3.551
+    },
     "rooms": 4,
     "model": "lx2_int5509"
   },
@@ -50,6 +57,12 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5041",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 3,
+      "kitchen": -1
+    },
     "rooms": 4,
     "model": "lx2_int5514"
   },
@@ -77,6 +90,12 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5045",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 0,
+      "kitchen": 1
+    },
     "rooms": 4,
     "model": "lx2_int5518"
   },
@@ -104,6 +123,13 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5052",
+    "property": {
+      "width": 13,
+      "depth": 15,
+      "variant": 2,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5523"
   },
@@ -131,6 +157,13 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5064",
+    "property": {
+      "width": 13,
+      "depth": 15,
+      "variant": 4,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5527"
   },
@@ -158,6 +191,13 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5076",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 1,
+      "kitchen": -1,
+      "passage": -3.551
+    },
     "rooms": 4,
     "model": "lx2_int5532"
   },
@@ -185,6 +225,12 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5076",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 3,
+      "kitchen": -1
+    },
     "rooms": 4,
     "model": "lx2_int5514"
   },
@@ -212,6 +258,12 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5087",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 0,
+      "kitchen": 1
+    },
     "rooms": 4,
     "model": "lx2_int5518"
   },
@@ -239,6 +291,13 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5087",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 2,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5541"
   },
@@ -266,6 +325,13 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5098",
+    "property": {
+      "width": 13,
+      "depth": 15,
+      "variant": 4,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5527"
   },
@@ -293,6 +359,13 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5108",
+    "property": {
+      "width": 13,
+      "depth": 15,
+      "variant": 1,
+      "kitchen": -1,
+      "passage": -3.551
+    },
     "rooms": 4,
     "model": "lx2_int5509"
   },
@@ -320,6 +393,12 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5119",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 3,
+      "kitchen": -1
+    },
     "rooms": 4,
     "model": "lx2_int5514"
   },
@@ -347,6 +426,12 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5131",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 0,
+      "kitchen": 1
+    },
     "rooms": 4,
     "model": "lx2_int5518"
   },
@@ -374,6 +459,13 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5131",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 2,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5541"
   },
@@ -401,6 +493,13 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5140",
+    "property": {
+      "width": 13,
+      "depth": 15,
+      "variant": 4,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5527"
   },
@@ -428,6 +527,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5039",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 1,
+      "kitchen": -1,
+      "passage": -3.551
+    },
     "rooms": 4,
     "model": "lx2_int5532"
   },
@@ -455,6 +561,12 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5039",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 3,
+      "kitchen": -1
+    },
     "rooms": 4,
     "model": "lx2_int5514"
   },
@@ -482,6 +594,12 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5043",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 0,
+      "kitchen": 1
+    },
     "rooms": 4,
     "model": "lx2_int5518"
   },
@@ -509,6 +627,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5043",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 2,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5541"
   },
@@ -536,6 +661,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5062",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 4,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5538"
   },
@@ -563,6 +695,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5074",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 1,
+      "kitchen": -1,
+      "passage": -3.551
+    },
     "rooms": 4,
     "model": "lx2_int5532"
   },
@@ -590,6 +729,12 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5085",
+    "property": {
+      "width": 13,
+      "depth": 15,
+      "variant": 3,
+      "kitchen": -1
+    },
     "rooms": 4,
     "model": "lx2_int5544"
   },
@@ -617,6 +762,12 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5096",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 0,
+      "kitchen": 1
+    },
     "rooms": 4,
     "model": "lx2_int5518"
   },
@@ -644,6 +795,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5096",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 2,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5541"
   },
@@ -671,6 +829,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5107",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 4,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5538"
   },
@@ -698,6 +863,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5117",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 1,
+      "kitchen": -1,
+      "passage": -3.551
+    },
     "rooms": 4,
     "model": "lx2_int5532"
   },
@@ -725,6 +897,12 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5129",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 3,
+      "kitchen": -1
+    },
     "rooms": 4,
     "model": "lx2_int5514"
   },
@@ -752,6 +930,12 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5129",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 0,
+      "kitchen": 1
+    },
     "rooms": 4,
     "model": "lx2_int5518"
   },
@@ -779,6 +963,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5138",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 2,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5541"
   },
@@ -806,6 +997,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5061",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 4,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5538"
   },
@@ -833,6 +1031,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5073",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 1,
+      "kitchen": -1,
+      "passage": -3.551
+    },
     "rooms": 4,
     "model": "lx2_int5532"
   },
@@ -860,6 +1065,12 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5073",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 3,
+      "kitchen": -1
+    },
     "rooms": 4,
     "model": "lx2_int5514"
   },
@@ -887,6 +1098,12 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5084",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 0,
+      "kitchen": 1
+    },
     "rooms": 4,
     "model": "lx2_int5518"
   },
@@ -914,6 +1131,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5084",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 2,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5541"
   },
@@ -941,6 +1165,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5095",
+    "property": {
+      "width": 15,
+      "depth": 13,
+      "variant": 4,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5538"
   },
@@ -968,6 +1199,14 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5009",
+    "property": {
+      "width": 34,
+      "depth": 26,
+      "variant": 35,
+      "kitchen": -1,
+      "passage": -4.024,
+      "feature": "\u041f\u0438\u0430\u043d\u0438\u043d\u043e"
+    },
     "rooms": 4,
     "model": "lx2_int5549"
   },
@@ -995,6 +1234,14 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5020",
+    "property": {
+      "width": 34,
+      "depth": 26,
+      "variant": 36,
+      "kitchen": 1,
+      "passage": 4.024,
+      "feature": "\u0411\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0430"
+    },
     "rooms": 4,
     "model": "lx2_int5510"
   },
@@ -1022,6 +1269,14 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5029",
+    "property": {
+      "width": 34,
+      "depth": 26,
+      "variant": 37,
+      "kitchen": -1,
+      "passage": -4.024,
+      "feature": "\u0411\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0430"
+    },
     "rooms": 4,
     "model": "lx2_int5515"
   },
@@ -1049,6 +1304,14 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5038",
+    "property": {
+      "width": 34,
+      "depth": 26,
+      "variant": 38,
+      "kitchen": 1,
+      "passage": 4.024,
+      "feature": "\u0414\u043e\u043c\u0430\u0448\u043d\u0438\u0439 \u0431\u0430\u0440"
+    },
     "rooms": 4,
     "model": "lx2_int5519"
   },
@@ -1076,6 +1339,14 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5008",
+    "property": {
+      "width": 26,
+      "depth": 34,
+      "variant": 39,
+      "kitchen": -1,
+      "passage": -4.024,
+      "feature": "\u0414\u043e\u043c\u0430\u0448\u043d\u0438\u0439 \u0431\u0430\u0440"
+    },
     "rooms": 4,
     "model": "lx2_int5524"
   },
@@ -1103,6 +1374,14 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5012",
+    "property": {
+      "width": 34,
+      "depth": 26,
+      "variant": 40,
+      "kitchen": 1,
+      "passage": 4.024,
+      "feature": "\u0411\u0438\u043b\u044c\u044f\u0440\u0434\u043d\u0430\u044f"
+    },
     "rooms": 4,
     "model": "lx2_int5528"
   },
@@ -1130,6 +1409,14 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5018",
+    "property": {
+      "width": 34,
+      "depth": 26,
+      "variant": 41,
+      "kitchen": -1,
+      "passage": -4.024,
+      "feature": "\u0411\u0438\u043b\u044c\u044f\u0440\u0434\u043d\u0430\u044f"
+    },
     "rooms": 4,
     "model": "lx2_int5533"
   },
@@ -1157,6 +1444,14 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5034",
+    "property": {
+      "width": 26,
+      "depth": 34,
+      "variant": 42,
+      "kitchen": 1,
+      "passage": 4.024,
+      "feature": "\u041f\u0438\u0430\u043d\u0438\u043d\u043e"
+    },
     "rooms": 4,
     "model": "lx2_int5536"
   },
@@ -1184,6 +1479,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5160",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1211,6 +1515,15 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5166",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 0,
+      "office": [
+        -7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5542"
   },
@@ -1238,6 +1551,15 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5166",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 1,
+      "office": [
+        7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5545"
   },
@@ -1265,6 +1587,15 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5166",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 1,
+      "office": [
+        7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5545"
   },
@@ -1292,6 +1623,15 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5166",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 0,
+      "office": [
+        -7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5542"
   },
@@ -1319,6 +1659,15 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5166",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 0,
+      "office": [
+        -7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5542"
   },
@@ -1346,6 +1695,15 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5166",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 1,
+      "office": [
+        7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5545"
   },
@@ -1373,6 +1731,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5165",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1400,6 +1767,15 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5165",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 0,
+      "office": [
+        -7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5542"
   },
@@ -1427,6 +1803,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5165",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 0,
+      "office": [
+        -8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5529"
   },
@@ -1454,6 +1839,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5165",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1481,6 +1875,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5165",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1508,6 +1911,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5165",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 0,
+      "office": [
+        -8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5529"
   },
@@ -1535,6 +1947,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5159",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 0,
+      "office": [
+        -8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5529"
   },
@@ -1562,6 +1983,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5159",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1589,6 +2019,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5159",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 0,
+      "office": [
+        -8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5529"
   },
@@ -1616,6 +2055,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5159",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1643,6 +2091,15 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5164",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 0,
+      "office": [
+        -7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5542"
   },
@@ -1670,6 +2127,15 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5169",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 0,
+      "office": [
+        -7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5542"
   },
@@ -1697,6 +2163,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5169",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1724,6 +2199,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5169",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 0,
+      "office": [
+        -8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5529"
   },
@@ -1751,6 +2235,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5169",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1778,6 +2271,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5169",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 0,
+      "office": [
+        -8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5529"
   },
@@ -1805,6 +2307,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5169",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1832,6 +2343,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5158",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 0,
+      "office": [
+        -8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5529"
   },
@@ -1859,6 +2379,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5158",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1886,6 +2415,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5158",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1913,6 +2451,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5158",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 0,
+      "office": [
+        -8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5529"
   },
@@ -1940,6 +2487,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5158",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 0,
+      "office": [
+        -8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5529"
   },
@@ -1967,6 +2523,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5158",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -1994,6 +2559,15 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5163",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 1,
+      "office": [
+        7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5545"
   },
@@ -2021,6 +2595,15 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5163",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 0,
+      "office": [
+        -7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5542"
   },
@@ -2048,6 +2631,15 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5167",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 0,
+      "office": [
+        -7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5542"
   },
@@ -2075,6 +2667,15 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5168",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 1,
+      "office": [
+        7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5545"
   },
@@ -2102,6 +2703,15 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5168",
+    "property": {
+      "width": 25,
+      "depth": 36,
+      "variant": 0,
+      "office": [
+        -7.128,
+        4.536
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5542"
   },
@@ -2129,6 +2739,15 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5172",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -2156,6 +2775,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5173",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 0,
+      "office": [
+        -8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5529"
   },
@@ -2183,6 +2811,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5173",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -2210,6 +2847,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5157",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 0,
+      "office": [
+        -8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5529"
   },
@@ -2237,6 +2883,15 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5162",
+    "property": {
+      "width": 36,
+      "depth": 25,
+      "variant": 1,
+      "office": [
+        8.176,
+        3.15
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5539"
   },
@@ -2264,6 +2919,21 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5017",
+    "property": {
+      "width": 32,
+      "depth": 24,
+      "variant": 3,
+      "cars": [
+        [
+          -7.36,
+          -6.48
+        ],
+        [
+          7.36,
+          -6.48
+        ]
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5550"
   },
@@ -2291,6 +2961,21 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5017",
+    "property": {
+      "width": 24,
+      "depth": 32,
+      "variant": 4,
+      "cars": [
+        [
+          -5.5200000000000005,
+          -8.64
+        ],
+        [
+          5.5200000000000005,
+          -8.64
+        ]
+      ]
+    },
     "rooms": 1,
     "model": "lx2_int5511"
   },
@@ -2318,6 +3003,13 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5007",
+    "property": {
+      "width": 18,
+      "depth": 16,
+      "variant": 2,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5516"
   },
@@ -2345,6 +3037,12 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5007",
+    "property": {
+      "width": 18,
+      "depth": 16,
+      "variant": 3,
+      "kitchen": -1
+    },
     "rooms": 4,
     "model": "lx2_int5520"
   },
@@ -2372,6 +3070,13 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5007",
+    "property": {
+      "width": 16,
+      "depth": 18,
+      "variant": 4,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5525"
   },
@@ -2399,6 +3104,12 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5011",
+    "property": {
+      "width": 18,
+      "depth": 16,
+      "variant": 0,
+      "kitchen": 1
+    },
     "rooms": 4,
     "model": "lx2_int5530"
   },
@@ -2426,6 +3137,13 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5014",
+    "property": {
+      "width": 18,
+      "depth": 16,
+      "variant": 1,
+      "kitchen": -1,
+      "passage": -3.551
+    },
     "rooms": 4,
     "model": "lx2_int5534"
   },
@@ -2453,6 +3171,13 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5014",
+    "property": {
+      "width": 18,
+      "depth": 16,
+      "variant": 2,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5516"
   },
@@ -2480,6 +3205,12 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5023",
+    "property": {
+      "width": 18,
+      "depth": 16,
+      "variant": 3,
+      "kitchen": -1
+    },
     "rooms": 4,
     "model": "lx2_int5520"
   },
@@ -2507,6 +3238,13 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5004",
+    "property": {
+      "width": 16,
+      "depth": 18,
+      "variant": 4,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5525"
   },
@@ -2534,6 +3272,12 @@
     ],
     "angle": 180,
     "exterior": "lx2_block5004",
+    "property": {
+      "width": 18,
+      "depth": 16,
+      "variant": 0,
+      "kitchen": 1
+    },
     "rooms": 4,
     "model": "lx2_int5530"
   },
@@ -2561,6 +3305,13 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5006",
+    "property": {
+      "width": 16,
+      "depth": 18,
+      "variant": 1,
+      "kitchen": -1,
+      "passage": -3.551
+    },
     "rooms": 4,
     "model": "lx2_int5547"
   },
@@ -2588,6 +3339,13 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5006",
+    "property": {
+      "width": 16,
+      "depth": 18,
+      "variant": 2,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5551"
   },
@@ -2615,6 +3373,12 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5005",
+    "property": {
+      "width": 16,
+      "depth": 18,
+      "variant": 3,
+      "kitchen": -1
+    },
     "rooms": 4,
     "model": "lx2_int5512"
   },
@@ -2642,6 +3406,13 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5005",
+    "property": {
+      "width": 16,
+      "depth": 18,
+      "variant": 4,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5525"
   },
@@ -2669,6 +3440,12 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5022",
+    "property": {
+      "width": 16,
+      "depth": 18,
+      "variant": 0,
+      "kitchen": 1
+    },
     "rooms": 4,
     "model": "lx2_int5521"
   },
@@ -2696,6 +3473,13 @@
     ],
     "angle": 0,
     "exterior": "lx2_block5013",
+    "property": {
+      "width": 18,
+      "depth": 16,
+      "variant": 1,
+      "kitchen": -1,
+      "passage": -3.551
+    },
     "rooms": 4,
     "model": "lx2_int5534"
   },
@@ -2723,6 +3507,13 @@
     ],
     "angle": 90,
     "exterior": "lx2_block5021",
+    "property": {
+      "width": 16,
+      "depth": 18,
+      "variant": 2,
+      "kitchen": 1,
+      "passage": 3.551
+    },
     "rooms": 4,
     "model": "lx2_int5551"
   },
@@ -2750,6 +3541,12 @@
     ],
     "angle": 270,
     "exterior": "lx2_block5010",
+    "property": {
+      "width": 16,
+      "depth": 18,
+      "variant": 3,
+      "kitchen": -1
+    },
     "rooms": 4,
     "model": "lx2_int5512"
   },
@@ -2779,57 +3576,350 @@
     ],
     "angle": 180,
     "exterior": "lx2_org6074",
-    "rooms": 6,
+    "rooms": 10,
     "layout": {
-      "halfHall": 4.74,
-      "depth": 8.48,
-      "split": -0.77,
-      "rear": 5.22,
+      "title": "\u0421\u0443\u0434\u0435\u0431\u043d\u043e\u0435 \u043a\u0440\u044b\u043b\u043e",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "G",
+          "name": "\u0413\u0430\u043b\u0435\u0440\u0435\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "A",
+          "name": "\u0421\u0443\u0434\u0435\u0431\u043d\u044b\u0439 \u0445\u043e\u043b\u043b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "use": "G",
+          "name": "\u0413\u0430\u043b\u0435\u0440\u0435\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "registry",
           "name": "\u041e\u043a\u043d\u0430 \u043f\u0440\u0438\u0451\u043c\u0430",
-          "side": -1,
-          "door": -4.59,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "archive",
           "name": "\u0410\u0440\u0445\u0438\u0432",
-          "side": 1,
-          "door": -5.01,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            0,
+            -1
+          ],
+          "door": [
+            9.2,
+            -0.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              -0.8
+            ],
+            [
+              9.2,
+              -3.06
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "mayor",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u043c\u044d\u0440\u0430",
-          "side": -1,
-          "door": 3.43,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            -2,
+            1
+          ],
+          "center": [
+            -18.4,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ],
+            [
+              -13.8,
+              3.8
+            ],
+            [
+              -16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "council",
           "name": "\u0417\u0430\u043b \u0441\u043e\u0432\u0435\u0442\u0430",
-          "side": 1,
-          "door": 3.01,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            2,
+            1
+          ],
+          "center": [
+            18.4,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              13.8,
+              3.8
+            ],
+            [
+              16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "lounge",
           "name": "\u0413\u043e\u0441\u0442\u0438\u043d\u0430\u044f",
-          "side": 0,
-          "door": 3.36,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            -1,
+            2
+          ],
+          "center": [
+            -9.2,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            -9.2,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ],
+            [
+              -9.2,
+              8.4
+            ],
+            [
+              -9.2,
+              10.66
+            ]
+          ]
+        },
+        {
+          "no": 106,
+          "use": "court",
+          "name": "\u0417\u0430\u043b \u0441\u0443\u0434\u0430",
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              8.4
+            ],
+            [
+              0.0,
+              10.66
+            ]
+          ]
         }
       ]
     },
@@ -2902,57 +3992,400 @@
     ],
     "angle": 90,
     "exterior": "lx2_org6075",
-    "rooms": 6,
+    "rooms": 10,
     "layout": {
-      "halfHall": 4.95,
-      "depth": 8.48,
-      "split": -0.07,
-      "rear": 5.22,
+      "title": "\u0414\u0435\u0436\u0443\u0440\u043d\u0430\u044f \u0447\u0430\u0441\u0442\u044c",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "D",
+          "name": "\u0414\u0435\u0436\u0443\u0440\u043d\u0430\u044f \u0447\u0430\u0441\u0442\u044c",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "D",
+          "name": "\u0414\u0435\u0436\u0443\u0440\u043d\u0430\u044f \u0447\u0430\u0441\u0442\u044c",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            2
+          ],
+          "center": [
+            9.2,
+            13.0
+          ],
+          "use": "D",
+          "name": "\u0414\u0435\u0436\u0443\u0440\u043d\u0430\u044f \u0447\u0430\u0441\u0442\u044c",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              13.0
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "intake",
           "name": "\u041f\u0440\u0438\u0451\u043c \u0437\u0430\u044f\u0432\u043b\u0435\u043d\u0438\u0439",
-          "side": -1,
-          "door": -4.8,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "briefing",
           "name": "\u0417\u0430\u043b \u0441\u043e\u0432\u0435\u0449\u0430\u043d\u0438\u0439",
-          "side": 1,
-          "door": -4.8,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -4.6,
+              3.8
+            ],
+            [
+              -6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "dispatch",
           "name": "\u0414\u0438\u0441\u043f\u0435\u0442\u0447\u0435\u0440\u0441\u043a\u0430\u044f",
-          "side": -1,
-          "door": 3.22,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            2,
+            1
+          ],
+          "center": [
+            18.4,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              13.8,
+              3.8
+            ],
+            [
+              16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "archive",
           "name": "\u0410\u0440\u0445\u0438\u0432",
-          "side": 1,
-          "door": 3.22,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            4.6,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              13.0
+            ],
+            [
+              4.6,
+              13.0
+            ],
+            [
+              2.34,
+              13.0
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "chief",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u043d\u0430\u0447\u0430\u043b\u044c\u043d\u0438\u043a\u0430",
-          "side": 0,
-          "door": 3.57,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            0,
+            -1
+          ],
+          "door": [
+            9.2,
+            -0.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              -0.8
+            ],
+            [
+              9.2,
+              -3.06
+            ]
+          ]
+        },
+        {
+          "no": 106,
+          "use": "cells",
+          "name": "\u041a\u041f\u0417",
+          "grid": [
+            2,
+            2
+          ],
+          "center": [
+            18.4,
+            13.0
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            13.8,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              13.0
+            ],
+            [
+              13.8,
+              13.0
+            ],
+            [
+              16.06,
+              13.0
+            ]
+          ],
+          "zones": [
+            {
+              "name": "\u041a\u0430\u043c\u0435\u0440\u0430 1",
+              "local": [
+                -2.682,
+                5.674
+              ],
+              "front": 4.373,
+              "bounds": [
+                -4.433,
+                -1.478
+              ]
+            },
+            {
+              "name": "\u041a\u0430\u043c\u0435\u0440\u0430 2",
+              "local": [
+                0.273,
+                5.674
+              ],
+              "front": 4.373,
+              "bounds": [
+                -1.478,
+                1.478
+              ]
+            },
+            {
+              "name": "\u041a\u0430\u043c\u0435\u0440\u0430 3",
+              "local": [
+                3.228,
+                5.674
+              ],
+              "front": 4.373,
+              "bounds": [
+                1.478,
+                4.433
+              ]
+            }
+          ]
         }
       ]
     },
@@ -3025,57 +4458,380 @@
     ],
     "angle": 270,
     "exterior": "lx2_org6076",
-    "rooms": 6,
+    "rooms": 10,
     "layout": {
-      "halfHall": 5.16,
-      "depth": 8.48,
-      "split": -0.77,
-      "rear": 5.22,
+      "title": "\u042d\u043a\u0437\u0430\u043c\u0435\u043d\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0439 \u0446\u0435\u043d\u0442\u0440",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "T",
+          "name": "\u0418\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u0430\u0436",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "use": "T",
+          "name": "\u0418\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u0430\u0436",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ]
+          ]
+        },
+        {
+          "grid": [
+            -1,
+            2
+          ],
+          "center": [
+            -9.2,
+            13.0
+          ],
+          "use": "T",
+          "name": "\u0418\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u0430\u0436",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              -9.2,
+              13.0
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "registry",
           "name": "\u041e\u043a\u043d\u0430 \u043f\u0440\u0438\u0451\u043c\u0430",
-          "side": -1,
-          "door": -5.01,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "theory",
           "name": "\u041a\u043b\u0430\u0441\u0441 \u0442\u0435\u043e\u0440\u0438\u0438",
-          "side": 1,
-          "door": -4.59,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              4.6,
+              -5.4
+            ],
+            [
+              6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "dispatch",
           "name": "\u0414\u0438\u0441\u043f\u0435\u0442\u0447\u0435\u0440\u0441\u043a\u0430\u044f",
-          "side": -1,
-          "door": 3.01,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              4.6,
+              3.8
+            ],
+            [
+              6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "intake",
           "name": "\u041f\u0440\u0438\u0451\u043c \u0437\u0430\u044f\u0432\u043b\u0435\u043d\u0438\u0439",
-          "side": 1,
-          "door": 3.43,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            0,
+            3
+          ],
+          "center": [
+            0.0,
+            22.2
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            17.6
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              0.0,
+              17.6
+            ],
+            [
+              0.0,
+              19.86
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "lounge",
           "name": "\u0413\u043e\u0441\u0442\u0438\u043d\u0430\u044f",
-          "side": 0,
-          "door": 3.78,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            -1,
+            3
+          ],
+          "center": [
+            -9.2,
+            22.2
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            -9.2,
+            17.6
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              -9.2,
+              13.0
+            ],
+            [
+              -9.2,
+              17.6
+            ],
+            [
+              -9.2,
+              19.86
+            ]
+          ]
+        },
+        {
+          "no": 106,
+          "use": "cells",
+          "name": "\u041a\u041f\u0417",
+          "grid": [
+            -2,
+            2
+          ],
+          "center": [
+            -18.4,
+            13.0
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -13.8,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              -9.2,
+              13.0
+            ],
+            [
+              -13.8,
+              13.0
+            ],
+            [
+              -16.06,
+              13.0
+            ]
+          ],
+          "zones": [
+            {
+              "name": "\u041a\u0430\u043c\u0435\u0440\u0430 1",
+              "local": [
+                -1.943,
+                6.122
+              ],
+              "front": 4.821,
+              "bounds": [
+                -4.433,
+                0.0
+              ]
+            },
+            {
+              "name": "\u041a\u0430\u043c\u0435\u0440\u0430 2",
+              "local": [
+                2.49,
+                6.122
+              ],
+              "front": 4.821,
+              "bounds": [
+                0.0,
+                4.433
+              ]
+            }
+          ]
         }
       ]
     },
@@ -3148,57 +4904,353 @@
     ],
     "angle": 90,
     "exterior": "lx2_org6077",
-    "rooms": 6,
+    "rooms": 10,
     "layout": {
-      "halfHall": 4.74,
-      "depth": 8.48,
-      "split": -0.07,
-      "rear": 5.22,
+      "title": "\u041f\u043e\u0436\u0430\u0440\u043d\u043e\u0435 \u0434\u0435\u043f\u043e",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "R",
+          "name": "\u0421\u0431\u043e\u0440 \u0441\u043c\u0435\u043d\u044b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "R",
+          "name": "\u0421\u0431\u043e\u0440 \u0441\u043c\u0435\u043d\u044b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            2,
+            1
+          ],
+          "center": [
+            18.4,
+            3.8
+          ],
+          "use": "R",
+          "name": "\u0421\u0431\u043e\u0440 \u0441\u043c\u0435\u043d\u044b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              18.4,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            2,
+            0
+          ],
+          "center": [
+            18.4,
+            -5.4
+          ],
+          "use": "R",
+          "name": "\u0421\u0431\u043e\u0440 \u0441\u043c\u0435\u043d\u044b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              18.4,
+              3.8
+            ],
+            [
+              18.4,
+              -5.4
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "lockers",
           "name": "\u0420\u0430\u0437\u0434\u0435\u0432\u0430\u043b\u043a\u0430",
-          "side": -1,
-          "door": -4.59,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "dispatch",
           "name": "\u0414\u0438\u0441\u043f\u0435\u0442\u0447\u0435\u0440\u0441\u043a\u0430\u044f",
-          "side": 1,
-          "door": -5.01,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -4.6,
+              3.8
+            ],
+            [
+              -6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "briefing",
           "name": "\u0417\u0430\u043b \u0441\u043e\u0432\u0435\u0449\u0430\u043d\u0438\u0439",
-          "side": -1,
-          "door": 3.43,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              8.4
+            ],
+            [
+              0.0,
+              10.66
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "equipment",
           "name": "\u0418\u043d\u0432\u0435\u043d\u0442\u0430\u0440\u043d\u0430\u044f",
-          "side": 1,
-          "door": 3.01,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            3,
+            0
+          ],
+          "center": [
+            27.6,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            23.0,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              18.4,
+              3.8
+            ],
+            [
+              18.4,
+              -5.4
+            ],
+            [
+              23.0,
+              -5.4
+            ],
+            [
+              25.26,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "chief",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u043d\u0430\u0447\u0430\u043b\u044c\u043d\u0438\u043a\u0430",
-          "side": 0,
-          "door": 3.36,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            2,
+            2
+          ],
+          "center": [
+            18.4,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            18.4,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              18.4,
+              3.8
+            ],
+            [
+              18.4,
+              8.4
+            ],
+            [
+              18.4,
+              10.66
+            ]
+          ]
         }
       ]
     },
@@ -3271,57 +5323,299 @@
     ],
     "angle": 180,
     "exterior": "lx2_org6078",
-    "rooms": 6,
+    "rooms": 9,
     "layout": {
-      "halfHall": 4.95,
-      "depth": 8.48,
-      "split": -0.77,
-      "rear": 5.22,
+      "title": "\u041f\u0440\u0438\u0451\u043c\u043d\u043e\u0435 \u043e\u0442\u0434\u0435\u043b\u0435\u043d\u0438\u0435",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "M",
+          "name": "\u041f\u043e\u0441\u0442 \u043c\u0435\u0434\u0441\u0435\u0441\u0442\u0440\u044b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "M",
+          "name": "\u041f\u043e\u0441\u0442 \u043c\u0435\u0434\u0441\u0435\u0441\u0442\u0440\u044b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "use": "M",
+          "name": "\u041f\u043e\u0441\u0442 \u043c\u0435\u0434\u0441\u0435\u0441\u0442\u0440\u044b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "exam",
           "name": "\u0421\u043c\u043e\u0442\u0440\u043e\u0432\u0430\u044f",
-          "side": -1,
-          "door": -4.8,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "lab",
           "name": "\u041b\u0430\u0431\u043e\u0440\u0430\u0442\u043e\u0440\u0438\u044f",
-          "side": 1,
-          "door": -4.8,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -2,
+            1
+          ],
+          "center": [
+            -18.4,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ],
+            [
+              -13.8,
+              3.8
+            ],
+            [
+              -16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "ward",
           "name": "\u041f\u0430\u043b\u0430\u0442\u0430",
-          "side": -1,
-          "door": 3.22,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            2,
+            1
+          ],
+          "center": [
+            18.4,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              13.8,
+              3.8
+            ],
+            [
+              16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "consult",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u043a\u043e\u043d\u0441\u0443\u043b\u044c\u0442\u0430\u0446\u0438\u0439",
-          "side": 1,
-          "door": 3.22,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              4.6,
+              -5.4
+            ],
+            [
+              6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "staff",
           "name": "\u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430",
-          "side": 0,
-          "door": 3.57,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              8.4
+            ],
+            [
+              0.0,
+              10.66
+            ]
+          ]
         }
       ]
     },
@@ -3394,57 +5688,239 @@
     ],
     "angle": 90,
     "exterior": "lx2_org6079",
-    "rooms": 6,
+    "rooms": 7,
     "layout": {
-      "halfHall": 4.74,
-      "depth": 8.48,
-      "split": -0.77,
-      "rear": 5.22,
+      "title": "\u041e\u043f\u0435\u0440\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0439 \u0437\u0430\u043b",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "S",
+          "name": "\u041e\u043f\u0435\u0440\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0439 \u0437\u0430\u043b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "cash",
           "name": "\u041a\u0430\u0441\u0441\u043e\u0432\u044b\u0439 \u0437\u0430\u043b",
-          "side": -1,
-          "door": -4.59,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "consult",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u043a\u043e\u043d\u0441\u0443\u043b\u044c\u0442\u0430\u0446\u0438\u0439",
-          "side": 1,
-          "door": -5.01,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              4.6,
+              -5.4
+            ],
+            [
+              6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "meeting",
           "name": "\u041f\u0435\u0440\u0435\u0433\u043e\u0432\u043e\u0440\u043d\u0430\u044f",
-          "side": -1,
-          "door": 3.43,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -4.6,
+              3.8
+            ],
+            [
+              -6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "director",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u0434\u0438\u0440\u0435\u043a\u0442\u043e\u0440\u0430",
-          "side": 1,
-          "door": 3.01,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              4.6,
+              3.8
+            ],
+            [
+              6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "archive",
           "name": "\u0410\u0440\u0445\u0438\u0432",
-          "side": 0,
-          "door": 3.36,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              8.4
+            ],
+            [
+              0.0,
+              10.66
+            ]
+          ]
         }
       ]
     },
@@ -3517,57 +5993,273 @@
     ],
     "angle": 90,
     "exterior": "lx2_org6080",
-    "rooms": 6,
+    "rooms": 8,
     "layout": {
-      "halfHall": 5.16,
-      "depth": 8.48,
-      "split": -0.07,
-      "rear": 5.22,
+      "title": "\u041d\u043e\u0432\u043e\u0441\u0442\u043d\u043e\u0439 \u0446\u0435\u043d\u0442\u0440",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "B",
+          "name": "\u0410\u043f\u043f\u0430\u0440\u0430\u0442\u043d\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "B",
+          "name": "\u0410\u043f\u043f\u0430\u0440\u0430\u0442\u043d\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "editing",
           "name": "\u041c\u043e\u043d\u0442\u0430\u0436\u043d\u0430\u044f",
-          "side": -1,
-          "door": -5.01,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "studio",
           "name": "\u0422\u0435\u043b\u0435\u0441\u0442\u0443\u0434\u0438\u044f",
-          "side": 1,
-          "door": -4.59,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            2,
+            1
+          ],
+          "center": [
+            18.4,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              13.8,
+              3.8
+            ],
+            [
+              16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "newsroom",
           "name": "\u0420\u0435\u0434\u0430\u043a\u0446\u0438\u044f",
-          "side": -1,
-          "door": 3.01,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              4.6,
+              -5.4
+            ],
+            [
+              6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "meeting",
           "name": "\u041f\u0435\u0440\u0435\u0433\u043e\u0432\u043e\u0440\u043d\u0430\u044f",
-          "side": 1,
-          "door": 3.43,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              8.4
+            ],
+            [
+              0.0,
+              10.66
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "staff",
           "name": "\u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430",
-          "side": 0,
-          "door": 3.78,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            1,
+            2
+          ],
+          "center": [
+            9.2,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            9.2,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              8.4
+            ],
+            [
+              9.2,
+              10.66
+            ]
+          ]
         }
       ]
     },
@@ -3640,57 +6332,273 @@
     ],
     "angle": 180,
     "exterior": "lx2_org6081",
-    "rooms": 6,
+    "rooms": 8,
     "layout": {
-      "halfHall": 4.95,
-      "depth": 8.48,
-      "split": -0.07,
-      "rear": 5.22,
+      "title": "\u0412\u043e\u0434\u0438\u0442\u0435\u043b\u044c\u0441\u043a\u0430\u044f",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "T",
+          "name": "\u0418\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u0430\u0436",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "use": "T",
+          "name": "\u0418\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u0430\u0436",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "dispatch",
           "name": "\u0414\u0438\u0441\u043f\u0435\u0442\u0447\u0435\u0440\u0441\u043a\u0430\u044f",
-          "side": -1,
-          "door": -4.8,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "training",
           "name": "\u0423\u0447\u0435\u0431\u043d\u044b\u0439 \u043a\u043b\u0430\u0441\u0441",
-          "side": 1,
-          "door": -4.8,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -4.6,
+              3.8
+            ],
+            [
+              -6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "lockers",
           "name": "\u0420\u0430\u0437\u0434\u0435\u0432\u0430\u043b\u043a\u0430",
-          "side": -1,
-          "door": 3.22,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              4.6,
+              -5.4
+            ],
+            [
+              6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "director",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u0434\u0438\u0440\u0435\u043a\u0442\u043e\u0440\u0430",
-          "side": 1,
-          "door": 3.22,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            1,
+            2
+          ],
+          "center": [
+            9.2,
+            13.0
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              4.6,
+              13.0
+            ],
+            [
+              6.86,
+              13.0
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "staff",
           "name": "\u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430",
-          "side": 0,
-          "door": 3.57,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            0,
+            3
+          ],
+          "center": [
+            0.0,
+            22.2
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            17.6
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              0.0,
+              17.6
+            ],
+            [
+              0.0,
+              19.86
+            ]
+          ]
         }
       ]
     },
@@ -3763,57 +6671,345 @@
     ],
     "angle": 0,
     "exterior": "lx2_org6082",
-    "rooms": 6,
+    "rooms": 10,
     "layout": {
-      "halfHall": 4.95,
-      "depth": 8.48,
-      "split": -0.07,
-      "rear": 5.22,
+      "title": "\u0413\u0430\u043b\u0435\u0440\u0435\u044f \u0447\u0430\u0441\u0442\u043d\u044b\u0445 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "P",
+          "name": "\u0413\u043e\u0441\u0442\u0438\u043d\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "use": "P",
+          "name": "\u0413\u043e\u0441\u0442\u0438\u043d\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "P",
+          "name": "\u0413\u043e\u0441\u0442\u0438\u043d\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            2,
+            1
+          ],
+          "center": [
+            18.4,
+            3.8
+          ],
+          "use": "P",
+          "name": "\u0413\u043e\u0441\u0442\u0438\u043d\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              18.4,
+              3.8
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "consult",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u043a\u043e\u043d\u0441\u0443\u043b\u044c\u0442\u0430\u0446\u0438\u0439",
-          "side": -1,
-          "door": -4.8,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              4.6,
+              -5.4
+            ],
+            [
+              6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "private",
           "name": "\u0418\u043d\u0434\u0438\u0432\u0438\u0434\u0443\u0430\u043b\u044c\u043d\u043e\u0435 \u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
-          "side": 1,
-          "door": -4.8,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            2,
+            0
+          ],
+          "center": [
+            18.4,
+            -5.4
+          ],
+          "normal": [
+            0,
+            -1
+          ],
+          "door": [
+            18.4,
+            -0.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              18.4,
+              3.8
+            ],
+            [
+              18.4,
+              -0.8
+            ],
+            [
+              18.4,
+              -3.06
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "cash",
           "name": "\u041a\u0430\u0441\u0441\u043e\u0432\u044b\u0439 \u0437\u0430\u043b",
-          "side": -1,
-          "door": 3.22,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -4.6,
+              3.8
+            ],
+            [
+              -6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "meeting",
           "name": "\u041f\u0435\u0440\u0435\u0433\u043e\u0432\u043e\u0440\u043d\u0430\u044f",
-          "side": 1,
-          "door": 3.22,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            1,
+            2
+          ],
+          "center": [
+            9.2,
+            13.0
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              4.6,
+              13.0
+            ],
+            [
+              6.86,
+              13.0
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "staff",
           "name": "\u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430",
-          "side": 0,
-          "door": 3.57,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            2,
+            2
+          ],
+          "center": [
+            18.4,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            18.4,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              18.4,
+              3.8
+            ],
+            [
+              18.4,
+              8.4
+            ],
+            [
+              18.4,
+              10.66
+            ]
+          ]
         }
       ]
     },
@@ -3886,57 +7082,337 @@
     ],
     "angle": 180,
     "exterior": "lx2_org6083",
-    "rooms": 6,
+    "rooms": 10,
     "layout": {
-      "halfHall": 5.16,
-      "depth": 8.48,
-      "split": -0.77,
-      "rear": 5.22,
+      "title": "\u041a\u043e\u0440\u043f\u043e\u0440\u0430\u0442\u0438\u0432\u043d\u043e\u0435 \u043a\u0440\u044b\u043b\u043e",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "S",
+          "name": "\u041e\u043f\u0435\u0440\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0439 \u0437\u0430\u043b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "use": "F",
+          "name": "\u0414\u0435\u043b\u043e\u0432\u043e\u0439 \u0445\u043e\u043b\u043b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "F",
+          "name": "\u0414\u0435\u043b\u043e\u0432\u043e\u0439 \u0445\u043e\u043b\u043b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "use": "S",
+          "name": "\u041e\u043f\u0435\u0440\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0439 \u0437\u0430\u043b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "cash",
           "name": "\u041a\u0430\u0441\u0441\u043e\u0432\u044b\u0439 \u0437\u0430\u043b",
-          "side": -1,
-          "door": -5.01,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            1,
+            2
+          ],
+          "center": [
+            9.2,
+            13.0
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              4.6,
+              13.0
+            ],
+            [
+              6.86,
+              13.0
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "business",
           "name": "\u041a\u043e\u0440\u043f\u043e\u0440\u0430\u0442\u0438\u0432\u043d\u044b\u0439 \u043e\u0442\u0434\u0435\u043b",
-          "side": 1,
-          "door": -4.59,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "director",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u0434\u0438\u0440\u0435\u043a\u0442\u043e\u0440\u0430",
-          "side": -1,
-          "door": 3.01,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            -1,
+            2
+          ],
+          "center": [
+            -9.2,
+            13.0
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              -4.6,
+              13.0
+            ],
+            [
+              -6.86,
+              13.0
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "training",
           "name": "\u0423\u0447\u0435\u0431\u043d\u044b\u0439 \u043a\u043b\u0430\u0441\u0441",
-          "side": 1,
-          "door": 3.43,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            -2,
+            1
+          ],
+          "center": [
+            -18.4,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ],
+            [
+              -13.8,
+              3.8
+            ],
+            [
+              -16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "archive",
           "name": "\u0410\u0440\u0445\u0438\u0432",
-          "side": 0,
-          "door": 3.78,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            0,
+            3
+          ],
+          "center": [
+            0.0,
+            22.2
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            17.6
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              0.0,
+              17.6
+            ],
+            [
+              0.0,
+              19.86
+            ]
+          ]
         }
       ]
     },
@@ -4009,57 +7485,319 @@
     ],
     "angle": 90,
     "exterior": "lx2_org6084",
-    "rooms": 6,
+    "rooms": 9,
     "layout": {
-      "halfHall": 4.74,
-      "depth": 8.48,
-      "split": -0.07,
-      "rear": 5.22,
+      "title": "\u0426\u0435\u043d\u0442\u0440 \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0438",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "K",
+          "name": "\u0421\u0430\u043c\u043e\u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "K",
+          "name": "\u0421\u0430\u043c\u043e\u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            2
+          ],
+          "center": [
+            9.2,
+            13.0
+          ],
+          "use": "K",
+          "name": "\u0421\u0430\u043c\u043e\u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              13.0
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "support",
           "name": "\u0421\u043b\u0443\u0436\u0431\u0430 \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0438",
-          "side": -1,
-          "door": -4.59,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "meeting",
           "name": "\u041f\u0435\u0440\u0435\u0433\u043e\u0432\u043e\u0440\u043d\u0430\u044f",
-          "side": 1,
-          "door": -5.01,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -4.6,
+              3.8
+            ],
+            [
+              -6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "private",
           "name": "\u0418\u043d\u0434\u0438\u0432\u0438\u0434\u0443\u0430\u043b\u044c\u043d\u043e\u0435 \u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
-          "side": -1,
-          "door": 3.43,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            2,
+            1
+          ],
+          "center": [
+            18.4,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              13.8,
+              3.8
+            ],
+            [
+              16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "consult",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u043a\u043e\u043d\u0441\u0443\u043b\u044c\u0442\u0430\u0446\u0438\u0439",
-          "side": 1,
-          "door": 3.01,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            2,
+            2
+          ],
+          "center": [
+            18.4,
+            13.0
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            13.8,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              13.0
+            ],
+            [
+              13.8,
+              13.0
+            ],
+            [
+              16.06,
+              13.0
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "lounge",
           "name": "\u0413\u043e\u0441\u0442\u0438\u043d\u0430\u044f",
-          "side": 0,
-          "door": 3.36,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            1,
+            3
+          ],
+          "center": [
+            9.2,
+            22.2
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            9.2,
+            17.6
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              13.0
+            ],
+            [
+              9.2,
+              17.6
+            ],
+            [
+              9.2,
+              19.86
+            ]
+          ]
         }
       ]
     },
@@ -4132,57 +7870,341 @@
     ],
     "angle": 180,
     "exterior": "lx2_org6085",
-    "rooms": 6,
+    "rooms": 10,
     "layout": {
-      "halfHall": 4.95,
-      "depth": 8.48,
-      "split": -0.77,
-      "rear": 5.22,
+      "title": "\u041f\u0430\u0432\u0438\u043b\u044c\u043e\u043d \u0432\u044b\u0434\u0430\u0447\u0438",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "C",
+          "name": "\u0412\u044b\u0434\u0430\u0447\u0430",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "use": "C",
+          "name": "\u0412\u044b\u0434\u0430\u0447\u0430",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "C",
+          "name": "\u0412\u044b\u0434\u0430\u0447\u0430",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            2
+          ],
+          "center": [
+            9.2,
+            13.0
+          ],
+          "use": "C",
+          "name": "\u0412\u044b\u0434\u0430\u0447\u0430",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              9.2,
+              13.0
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "consult",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u043a\u043e\u043d\u0441\u0443\u043b\u044c\u0442\u0430\u0446\u0438\u0439",
-          "side": -1,
-          "door": -4.8,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "support",
           "name": "\u0421\u043b\u0443\u0436\u0431\u0430 \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0438",
-          "side": 1,
-          "door": -4.8,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -4.6,
+              3.8
+            ],
+            [
+              -6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "training",
           "name": "\u0423\u0447\u0435\u0431\u043d\u044b\u0439 \u043a\u043b\u0430\u0441\u0441",
-          "side": -1,
-          "door": 3.22,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            1,
+            3
+          ],
+          "center": [
+            9.2,
+            22.2
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            9.2,
+            17.6
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              9.2,
+              13.0
+            ],
+            [
+              9.2,
+              17.6
+            ],
+            [
+              9.2,
+              19.86
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "business",
           "name": "\u041a\u043e\u0440\u043f\u043e\u0440\u0430\u0442\u0438\u0432\u043d\u044b\u0439 \u043e\u0442\u0434\u0435\u043b",
-          "side": 1,
-          "door": 3.22,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            -1,
+            2
+          ],
+          "center": [
+            -9.2,
+            13.0
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              -4.6,
+              13.0
+            ],
+            [
+              -6.86,
+              13.0
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "staff",
           "name": "\u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430",
-          "side": 0,
-          "door": 3.57,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            0,
+            3
+          ],
+          "center": [
+            0.0,
+            22.2
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            17.6
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              0.0,
+              17.6
+            ],
+            [
+              0.0,
+              19.86
+            ]
+          ]
         }
       ]
     },
@@ -4255,57 +8277,273 @@
     ],
     "angle": 90,
     "exterior": "lx2_org6086",
-    "rooms": 6,
+    "rooms": 8,
     "layout": {
-      "halfHall": 5.16,
-      "depth": 8.48,
-      "split": -0.07,
-      "rear": 5.22,
+      "title": "\u0414\u0435\u043b\u043e\u0432\u043e\u0439 \u0446\u0435\u043d\u0442\u0440",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "S",
+          "name": "\u041e\u043f\u0435\u0440\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0439 \u0437\u0430\u043b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "use": "F",
+          "name": "\u0414\u0435\u043b\u043e\u0432\u043e\u0439 \u0445\u043e\u043b\u043b",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "business",
           "name": "\u041a\u043e\u0440\u043f\u043e\u0440\u0430\u0442\u0438\u0432\u043d\u044b\u0439 \u043e\u0442\u0434\u0435\u043b",
-          "side": -1,
-          "door": -5.01,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "cash",
           "name": "\u041a\u0430\u0441\u0441\u043e\u0432\u044b\u0439 \u0437\u0430\u043b",
-          "side": 1,
-          "door": -4.59,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              4.6,
+              -5.4
+            ],
+            [
+              6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "briefing",
           "name": "\u0417\u0430\u043b \u0441\u043e\u0432\u0435\u0449\u0430\u043d\u0438\u0439",
-          "side": -1,
-          "door": 3.01,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            -2,
+            1
+          ],
+          "center": [
+            -18.4,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ],
+            [
+              -13.8,
+              3.8
+            ],
+            [
+              -16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "director",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u0434\u0438\u0440\u0435\u043a\u0442\u043e\u0440\u0430",
-          "side": 1,
-          "door": 3.43,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              8.4
+            ],
+            [
+              0.0,
+              10.66
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "archive",
           "name": "\u0410\u0440\u0445\u0438\u0432",
-          "side": 0,
-          "door": 3.78,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            -1,
+            2
+          ],
+          "center": [
+            -9.2,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            -9.2,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ],
+            [
+              -9.2,
+              8.4
+            ],
+            [
+              -9.2,
+              10.66
+            ]
+          ]
         }
       ]
     },
@@ -4378,57 +8616,277 @@
     ],
     "angle": 90,
     "exterior": "lx2_org6087",
-    "rooms": 6,
+    "rooms": 8,
     "layout": {
-      "halfHall": 4.74,
-      "depth": 8.48,
-      "split": -0.77,
-      "rear": 5.22,
+      "title": "\u0421\u0430\u043b\u043e\u043d \u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u044f",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "K",
+          "name": "\u0421\u0430\u043c\u043e\u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "use": "K",
+          "name": "\u0421\u0430\u043c\u043e\u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "support",
           "name": "\u0421\u043b\u0443\u0436\u0431\u0430 \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0438",
-          "side": -1,
-          "door": -4.59,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              4.6,
+              -5.4
+            ],
+            [
+              6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "consult",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u043a\u043e\u043d\u0441\u0443\u043b\u044c\u0442\u0430\u0446\u0438\u0439",
-          "side": 1,
-          "door": -5.01,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -2,
+            1
+          ],
+          "center": [
+            -18.4,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ],
+            [
+              -13.8,
+              3.8
+            ],
+            [
+              -16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "cash",
           "name": "\u041a\u0430\u0441\u0441\u043e\u0432\u044b\u0439 \u0437\u0430\u043b",
-          "side": -1,
-          "door": 3.43,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              4.6,
+              3.8
+            ],
+            [
+              6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "private",
           "name": "\u0418\u043d\u0434\u0438\u0432\u0438\u0434\u0443\u0430\u043b\u044c\u043d\u043e\u0435 \u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
-          "side": 1,
-          "door": 3.01,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              8.4
+            ],
+            [
+              0.0,
+              10.66
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "lounge",
           "name": "\u0413\u043e\u0441\u0442\u0438\u043d\u0430\u044f",
-          "side": 0,
-          "door": 3.36,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            -1,
+            2
+          ],
+          "center": [
+            -9.2,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            -9.2,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ],
+            [
+              -9.2,
+              8.4
+            ],
+            [
+              -9.2,
+              10.66
+            ]
+          ]
         }
       ]
     },
@@ -4501,57 +8959,277 @@
     ],
     "angle": 90,
     "exterior": "lx2_org6088",
-    "rooms": 6,
+    "rooms": 8,
     "layout": {
-      "halfHall": 5.16,
-      "depth": 8.48,
-      "split": -0.77,
-      "rear": 5.22,
+      "title": "\u0420\u0435\u0447\u043d\u0430\u044f \u0441\u0442\u0430\u043d\u0446\u0438\u044f",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "L",
+          "name": "\u0417\u043e\u043d\u0430 \u043e\u0442\u0434\u044b\u0445\u0430",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "use": "L",
+          "name": "\u0417\u043e\u043d\u0430 \u043e\u0442\u0434\u044b\u0445\u0430",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "staff",
           "name": "\u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430",
-          "side": -1,
-          "door": -5.01,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "dispatch",
           "name": "\u0414\u0438\u0441\u043f\u0435\u0442\u0447\u0435\u0440\u0441\u043a\u0430\u044f",
-          "side": 1,
-          "door": -4.59,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -4.6,
+              3.8
+            ],
+            [
+              -6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "consult",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u043a\u043e\u043d\u0441\u0443\u043b\u044c\u0442\u0430\u0446\u0438\u0439",
-          "side": -1,
-          "door": 3.01,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              4.6,
+              3.8
+            ],
+            [
+              6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "lockers",
           "name": "\u0420\u0430\u0437\u0434\u0435\u0432\u0430\u043b\u043a\u0430",
-          "side": 1,
-          "door": 3.43,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            1,
+            2
+          ],
+          "center": [
+            9.2,
+            13.0
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              4.6,
+              13.0
+            ],
+            [
+              6.86,
+              13.0
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "archive",
           "name": "\u0410\u0440\u0445\u0438\u0432",
-          "side": 0,
-          "door": 3.78,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            -1,
+            2
+          ],
+          "center": [
+            -9.2,
+            13.0
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              -4.6,
+              13.0
+            ],
+            [
+              -6.86,
+              13.0
+            ]
+          ]
         }
       ]
     },
@@ -4624,57 +9302,311 @@
     ],
     "angle": 180,
     "exterior": "lx2_org6089",
-    "rooms": 6,
+    "rooms": 9,
     "layout": {
-      "halfHall": 4.74,
-      "depth": 8.48,
-      "split": -0.07,
-      "rear": 5.22,
+      "title": "\u0421\u043c\u0435\u043d\u0430 \u043f\u043e\u0440\u0442\u0430",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "W",
+          "name": "\u041c\u0430\u0441\u0442\u0435\u0440\u0441\u043a\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "W",
+          "name": "\u041c\u0430\u0441\u0442\u0435\u0440\u0441\u043a\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            2,
+            1
+          ],
+          "center": [
+            18.4,
+            3.8
+          ],
+          "use": "W",
+          "name": "\u041c\u0430\u0441\u0442\u0435\u0440\u0441\u043a\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              18.4,
+              3.8
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "equipment",
           "name": "\u0418\u043d\u0432\u0435\u043d\u0442\u0430\u0440\u043d\u0430\u044f",
-          "side": -1,
-          "door": -4.59,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -4.6,
+              3.8
+            ],
+            [
+              -6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "lockers",
           "name": "\u0420\u0430\u0437\u0434\u0435\u0432\u0430\u043b\u043a\u0430",
-          "side": 1,
-          "door": -5.01,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              4.6,
+              -5.4
+            ],
+            [
+              6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "dispatch",
           "name": "\u0414\u0438\u0441\u043f\u0435\u0442\u0447\u0435\u0440\u0441\u043a\u0430\u044f",
-          "side": -1,
-          "door": 3.43,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              8.4
+            ],
+            [
+              0.0,
+              10.66
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "briefing",
           "name": "\u0417\u0430\u043b \u0441\u043e\u0432\u0435\u0449\u0430\u043d\u0438\u0439",
-          "side": 1,
-          "door": 3.01,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            1,
+            2
+          ],
+          "center": [
+            9.2,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            9.2,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              8.4
+            ],
+            [
+              9.2,
+              10.66
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "chief",
           "name": "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u043d\u0430\u0447\u0430\u043b\u044c\u043d\u0438\u043a\u0430",
-          "side": 0,
-          "door": 3.36,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            3,
+            1
+          ],
+          "center": [
+            27.6,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            23.0,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              18.4,
+              3.8
+            ],
+            [
+              23.0,
+              3.8
+            ],
+            [
+              25.26,
+              3.8
+            ]
+          ]
         }
       ]
     },
@@ -4747,57 +9679,360 @@
     ],
     "angle": 180,
     "exterior": "lx2_org6090",
-    "rooms": 6,
+    "rooms": 10,
     "layout": {
-      "halfHall": 4.95,
-      "depth": 8.48,
-      "split": -0.77,
-      "rear": 5.22,
+      "title": "\u0420\u0435\u043c\u043e\u043d\u0442\u043d\u044b\u0439 \u0431\u043e\u043a\u0441",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "W",
+          "name": "\u041c\u0430\u0441\u0442\u0435\u0440\u0441\u043a\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "W",
+          "name": "\u041c\u0430\u0441\u0442\u0435\u0440\u0441\u043a\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            2
+          ],
+          "center": [
+            9.2,
+            13.0
+          ],
+          "use": "W",
+          "name": "\u041c\u0430\u0441\u0442\u0435\u0440\u0441\u043a\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              13.0
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "workshop",
           "name": "\u041c\u0430\u0441\u0442\u0435\u0440\u0441\u043a\u0430\u044f",
-          "side": -1,
-          "door": -4.8,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "lockers",
           "name": "\u0420\u0430\u0437\u0434\u0435\u0432\u0430\u043b\u043a\u0430",
-          "side": 1,
-          "door": -4.8,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              4.6,
+              -5.4
+            ],
+            [
+              6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "lounge",
           "name": "\u0413\u043e\u0441\u0442\u0438\u043d\u0430\u044f",
-          "side": -1,
-          "door": 3.22,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -4.6,
+              3.8
+            ],
+            [
+              -6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "stores",
           "name": "\u0421\u043a\u043b\u0430\u0434",
-          "side": 1,
-          "door": 3.22,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            2,
+            1
+          ],
+          "center": [
+            18.4,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              13.8,
+              3.8
+            ],
+            [
+              16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "meeting",
           "name": "\u041f\u0435\u0440\u0435\u0433\u043e\u0432\u043e\u0440\u043d\u0430\u044f",
-          "side": 0,
-          "door": 3.57,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            8.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              8.4
+            ],
+            [
+              0.0,
+              10.66
+            ]
+          ]
+        },
+        {
+          "no": 106,
+          "use": "isolation",
+          "name": "\u0418\u0437\u043e\u043b\u044f\u0442\u043e\u0440",
+          "grid": [
+            1,
+            3
+          ],
+          "center": [
+            9.2,
+            22.2
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            9.2,
+            17.6
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              9.2,
+              13.0
+            ],
+            [
+              9.2,
+              17.6
+            ],
+            [
+              9.2,
+              19.86
+            ]
+          ],
+          "zones": [
+            {
+              "name": "\u041e\u0442\u0441\u0435\u043a 1",
+              "local": [
+                -1.041,
+                4.971
+              ],
+              "front": 3.67,
+              "bounds": [
+                -4.31,
+                1.49
+              ]
+            }
+          ]
         }
       ]
     },
@@ -4870,57 +10105,414 @@
     ],
     "angle": 0,
     "exterior": "lx2_org6091",
-    "rooms": 6,
+    "rooms": 11,
     "layout": {
-      "halfHall": 5.16,
-      "depth": 8.48,
-      "split": -0.07,
-      "rear": 5.22,
+      "title": "\u0421\u043a\u043b\u0430\u0434\u0441\u043a\u043e\u0439 \u0442\u0435\u0440\u043c\u0438\u043d\u0430\u043b",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "W",
+          "name": "\u041c\u0430\u0441\u0442\u0435\u0440\u0441\u043a\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "use": "W",
+          "name": "\u041c\u0430\u0441\u0442\u0435\u0440\u0441\u043a\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ]
+          ]
+        },
+        {
+          "grid": [
+            -1,
+            1
+          ],
+          "center": [
+            -9.2,
+            3.8
+          ],
+          "use": "W",
+          "name": "\u041c\u0430\u0441\u0442\u0435\u0440\u0441\u043a\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            3
+          ],
+          "center": [
+            0.0,
+            22.2
+          ],
+          "use": "W",
+          "name": "\u041c\u0430\u0441\u0442\u0435\u0440\u0441\u043a\u0430\u044f",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              0.0,
+              22.2
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "stores",
           "name": "\u0421\u043a\u043b\u0430\u0434",
-          "side": -1,
-          "door": -5.01,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "meeting",
           "name": "\u041f\u0435\u0440\u0435\u0433\u043e\u0432\u043e\u0440\u043d\u0430\u044f",
-          "side": 1,
-          "door": -4.59,
-          "cy": -5.035,
-          "span": 9.93
+          "grid": [
+            -2,
+            1
+          ],
+          "center": [
+            -18.4,
+            3.8
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              -9.2,
+              3.8
+            ],
+            [
+              -13.8,
+              3.8
+            ],
+            [
+              -16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "dispatch",
           "name": "\u0414\u0438\u0441\u043f\u0435\u0442\u0447\u0435\u0440\u0441\u043a\u0430\u044f",
-          "side": -1,
-          "door": 3.01,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              4.6,
+              3.8
+            ],
+            [
+              6.86,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "archive",
           "name": "\u0410\u0440\u0445\u0438\u0432",
-          "side": 1,
-          "door": 3.43,
-          "cy": 4.965,
-          "span": 10.07
+          "grid": [
+            -1,
+            2
+          ],
+          "center": [
+            -9.2,
+            13.0
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              -4.6,
+              13.0
+            ],
+            [
+              -6.86,
+              13.0
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "lounge",
           "name": "\u0413\u043e\u0441\u0442\u0438\u043d\u0430\u044f",
-          "side": 0,
-          "door": 3.78,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            1,
+            3
+          ],
+          "center": [
+            9.2,
+            22.2
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            22.2
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              0.0,
+              22.2
+            ],
+            [
+              4.6,
+              22.2
+            ],
+            [
+              6.86,
+              22.2
+            ]
+          ]
+        },
+        {
+          "no": 106,
+          "use": "isolation",
+          "name": "\u0418\u0437\u043e\u043b\u044f\u0442\u043e\u0440",
+          "grid": [
+            -1,
+            3
+          ],
+          "center": [
+            -9.2,
+            22.2
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            22.2
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              0.0,
+              22.2
+            ],
+            [
+              -4.6,
+              22.2
+            ],
+            [
+              -6.86,
+              22.2
+            ]
+          ],
+          "zones": [
+            {
+              "name": "\u041e\u0442\u0441\u0435\u043a 1",
+              "local": [
+                -1.943,
+                4.815
+              ],
+              "front": 3.514,
+              "bounds": [
+                -4.433,
+                0.0
+              ]
+            },
+            {
+              "name": "\u041e\u0442\u0441\u0435\u043a 2",
+              "local": [
+                2.49,
+                4.815
+              ],
+              "front": 3.514,
+              "bounds": [
+                0.0,
+                4.433
+              ]
+            }
+          ]
         }
       ]
     },
@@ -4993,57 +10585,360 @@
     ],
     "angle": 90,
     "exterior": "lx2_org6092",
-    "rooms": 6,
+    "rooms": 10,
     "layout": {
-      "halfHall": 4.74,
-      "depth": 8.48,
-      "split": -0.77,
-      "rear": 5.22,
+      "title": "\u041a\u043b\u0443\u0431\u043d\u044b\u0439 \u0437\u0430\u043b",
+      "step": 9.2,
+      "halls": [
+        {
+          "grid": [
+            0,
+            0
+          ],
+          "center": [
+            0.0,
+            -5.4
+          ],
+          "use": "H",
+          "name": "\u0412\u0445\u043e\u0434",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            1
+          ],
+          "center": [
+            0.0,
+            3.8
+          ],
+          "use": "L",
+          "name": "\u0417\u043e\u043d\u0430 \u043e\u0442\u0434\u044b\u0445\u0430",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ]
+          ]
+        },
+        {
+          "grid": [
+            0,
+            2
+          ],
+          "center": [
+            0.0,
+            13.0
+          ],
+          "use": "L",
+          "name": "\u0417\u043e\u043d\u0430 \u043e\u0442\u0434\u044b\u0445\u0430",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ]
+          ]
+        },
+        {
+          "grid": [
+            1,
+            1
+          ],
+          "center": [
+            9.2,
+            3.8
+          ],
+          "use": "L",
+          "name": "\u0417\u043e\u043d\u0430 \u043e\u0442\u0434\u044b\u0445\u0430",
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ]
+          ]
+        }
+      ],
       "rooms": [
         {
           "no": 101,
           "use": "lounge",
           "name": "\u0413\u043e\u0441\u0442\u0438\u043d\u0430\u044f",
-          "side": -1,
-          "door": -4.59,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            1,
+            0
+          ],
+          "center": [
+            9.2,
+            -5.4
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              4.6,
+              -5.4
+            ],
+            [
+              6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 102,
           "use": "billiards",
           "name": "\u0411\u0438\u043b\u044c\u044f\u0440\u0434\u043d\u0430\u044f",
-          "side": 1,
-          "door": -5.01,
-          "cy": -5.385,
-          "span": 9.23
+          "grid": [
+            -1,
+            0
+          ],
+          "center": [
+            -9.2,
+            -5.4
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            -5.4
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              -4.6,
+              -5.4
+            ],
+            [
+              -6.86,
+              -5.4
+            ]
+          ]
         },
         {
           "no": 103,
           "use": "meeting",
           "name": "\u041f\u0435\u0440\u0435\u0433\u043e\u0432\u043e\u0440\u043d\u0430\u044f",
-          "side": -1,
-          "door": 3.43,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            2,
+            1
+          ],
+          "center": [
+            18.4,
+            3.8
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            13.8,
+            3.8
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              9.2,
+              3.8
+            ],
+            [
+              13.8,
+              3.8
+            ],
+            [
+              16.06,
+              3.8
+            ]
+          ]
         },
         {
           "no": 104,
           "use": "private",
           "name": "\u0418\u043d\u0434\u0438\u0432\u0438\u0434\u0443\u0430\u043b\u044c\u043d\u043e\u0435 \u043e\u0431\u0441\u043b\u0443\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
-          "side": 1,
-          "door": 3.01,
-          "cy": 4.615,
-          "span": 10.77
+          "grid": [
+            -1,
+            2
+          ],
+          "center": [
+            -9.2,
+            13.0
+          ],
+          "normal": [
+            -1,
+            0
+          ],
+          "door": [
+            -4.6,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              -4.6,
+              13.0
+            ],
+            [
+              -6.86,
+              13.0
+            ]
+          ]
         },
         {
           "no": 105,
           "use": "staff",
           "name": "\u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0430",
-          "side": 0,
-          "door": 3.36,
-          "cy": 7.61,
-          "span": 4.78
+          "grid": [
+            1,
+            2
+          ],
+          "center": [
+            9.2,
+            13.0
+          ],
+          "normal": [
+            1,
+            0
+          ],
+          "door": [
+            4.6,
+            13.0
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              4.6,
+              13.0
+            ],
+            [
+              6.86,
+              13.0
+            ]
+          ]
+        },
+        {
+          "no": 106,
+          "use": "isolation",
+          "name": "\u0418\u0437\u043e\u043b\u044f\u0442\u043e\u0440",
+          "grid": [
+            0,
+            3
+          ],
+          "center": [
+            0.0,
+            22.2
+          ],
+          "normal": [
+            0,
+            1
+          ],
+          "door": [
+            0.0,
+            17.6
+          ],
+          "route": [
+            [
+              0.0,
+              -5.4
+            ],
+            [
+              0.0,
+              3.8
+            ],
+            [
+              0.0,
+              13.0
+            ],
+            [
+              0.0,
+              17.6
+            ],
+            [
+              0.0,
+              19.86
+            ]
+          ],
+          "zones": [
+            {
+              "name": "\u041e\u0442\u0441\u0435\u043a 1",
+              "local": [
+                2.261,
+                5.581
+              ],
+              "front": 4.28,
+              "bounds": [
+                -0.468,
+                4.252
+              ]
+            }
+          ]
         }
       ]
     },
