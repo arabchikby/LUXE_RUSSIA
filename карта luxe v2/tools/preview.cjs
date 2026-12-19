@@ -22,16 +22,17 @@ async function load(){
   cache[name]=await sharp(sw+'/'+file).resize(256,256,{fit:'fill'}).ensureAlpha().raw().toBuffer()
  }
 }
-function scene(eye){
- let faces=[]
+function* scene(eye,atlas){
  for(const img of archives){
  const u=i=>img.readUInt32LE(i),h=i=>img.readUInt16LE(i)
  for(let i=0;i<u(4);i++){
  let d=i*32+8,off=u(d)*2048,n=img.toString('ascii',d+8,img.indexOf(0,d+8)).slice(0,-4)
  for(const center of (woods[n]||[rows[n]])){
+ if(atlas){if(n.startsWith('lx2_int'))continue}else{
  if(n.startsWith('lx2_int')&&Math.hypot(center[0]-eye[0],center[1]-eye[1])>45)continue
  if(woods[n]&&Math.hypot(center[0]-eye[0],center[1]-eye[1])>190)continue
  if(Math.abs(center[2]-eye[2])>250||Math.hypot(center[0]-eye[0],center[1]-eye[1])>640)continue
+ }
  let p=off+36
  if(u(p)!==14)throw Error(n)
  p+=12+u(p+4)+12+16+24
@@ -50,19 +51,19 @@ function scene(eye){
  let pts=Array.from({length:nv},(_,j)=>center.map((x,k)=>x+img.readFloatLE(v+12*j+4*k)))
  for(let j=0;j<nt;j++,t+=8){
  let a=h(t+2),b=h(t),e=h(t+6)
- faces.push([pts[a],pts[b],pts[e],[a,b,e].map(i=>img.readUInt32LE(c+i*4)),mats[h(t+4)],[coords(a),coords(b),coords(e)]])
+ yield [pts[a],pts[b],pts[e],[a,b,e].map(i=>img.readUInt32LE(c+i*4)),mats[h(t+4)],[coords(a),coords(b),coords(e)]]
  }
  }
  }
  }
- return faces
+
 }
-const W=+process.env.W||800,H=Math.floor(W*9/16),S=W>1000?3072:1536
+const W=+process.env.W||800,H=Math.floor(W*9/16),S=process.argv.includes('atlas')?6144:W>1000?3072:1536
 function draw(name,eye,look,fov=74,room=false,cut=null){
  const H=cut?W:Math.floor(W*9/16)
  const fw=unit(sub(look,eye)),rt=unit(cross(fw,[0,0,1])),up=cross(rt,fw),lens=.5*W/Math.tan(fov*Math.PI/360)
  const z=new Float32Array(W*H),col=new Uint32Array(W*H),depth=new Float32Array(S*S).fill(-1e4)
- const faces=scene(eye),sun=[-.73,-.65,1],light=unit(sun),scale=S/(room?54:200)
+ const atlas=cut?.atlas,faces=scene(eye,atlas),sun=[-.73,-.65,1],light=unit(sun),scale=S/(atlas?6200:room?54:200)
  function tri(a,b,c,rgb,shadow,tex){
  let w=shadow?S:W,ht=shadow?S:H
  let x=a[0],y=a[1],dx=b[0]-x,dy=b[1]-y,du=c[0]-x,dv=c[1]-y,D=dx*dv-dy*du
@@ -120,7 +121,7 @@ buf[k]=q
    const low=v=>[v[0],v[1],Math.min(821.76,v[2])]
    a=low(a);b=low(b);c=low(c)
  }
- if(!room&&Math.max(a[2],b[2],c[2])>3.2&&Math.hypot(a[0]-eye[0],a[1]-eye[1])<175){
+ if(!room&&Math.max(a[2],b[2],c[2])>3.2&&(atlas||Math.hypot(a[0]-eye[0],a[1]-eye[1])<175)){
    tri([...sh(a),...uv[0]],[...sh(b),...uv[1]],[...sh(c),...uv[2]],0,true,tex)
  }
  let poly=[a,b,c].map((t,index)=>{let p=sub(t,eye);return [dot(p,rt),dot(p,up),dot(p,fw),...uv[index],color[index]&255,(color[index]>>8)&255,(color[index]>>16)&255]})
@@ -145,6 +146,7 @@ buf[k]=q
  let k=W*j+i,dx=(i-W/2)/lens,dy=(H/2-j)/lens,
  rx=fw[0]+dx*rt[0]+dy*up[0],ry=fw[1]+dx*rt[1]+dy*up[1],rz=fw[2]+dy*up[2],dist=1/z[k]
  let R,G,B
+ if(atlas&&!z[k]){out[3*k]=23;out[3*k+1]=64;out[3*k+2]=88;continue}
  if(cut&&dist>490){out[3*k]=13;out[3*k+1]=24;out[3*k+2]=39;continue}
  if(dist>490){
  let p=Math.pow(Math.min(1,Math.max(0,rz*1.75)),.68)
@@ -153,6 +155,7 @@ buf[k]=q
  }else{
  let color=col[k],shading=(color>>>24)/180
  let height=eye[2]+dist*rz,sx=(rx*dist-sun[0]*height)*scale+S/2,sy=(ry*dist-sun[1]*height)*scale+S/2
+ if(atlas){height=400-dist;sx=(dx*lens/cut.scale-sun[0]*height)*scale+S/2;sy=(dy*lens/cut.scale-sun[1]*height)*scale+S/2}
  let occlusion=0
  if(sx>1&&sx<S-2&&sy>1&&sy<S-2&&!room){
  for(let y=-1;y<=1;y++)for(let x=-1;x<=1;x++)if(depth[(Math.floor(sy)+y)*S+Math.floor(sx)+x]>height+.16)occlusion+=1/9
@@ -258,6 +261,7 @@ function furnishing(name,kind,use,eye,target,angle){
 const dinnerX=desk.center[0]+desk.property.kitchen*(desk.property.width/2-1.3)
 const dinnerY=desk.center[1]-desk.property.depth*.27
 const views=[
+...(process.argv.includes('atlas')?[['atlas',[0,-.001,400],[0,0,0],60,false,{atlas:true,scale:W/6200,paint:(out,H,W)=>sharp(out,{raw:{width:W,height:H,channels:3}}).jpeg({quality:95,chromaSubsampling:'4:4:4'}).toFile(path+'atlas.jpg')}]]:[]),
 ['dinner',[dinnerX+2.06,dinnerY-1.41,821.83],[dinnerX,dinnerY,820.989],68,true],
 furnishing('mayor-desk','city','mayor',[-2.52,3.16,1.64],[.06,5.45,1.04],72),
 furnishing('ward-bed','hospital','ward',[-.18,2.71,1.73],[-1.77,5.21,1.04],65),

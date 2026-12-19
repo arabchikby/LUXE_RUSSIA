@@ -1,0 +1,38 @@
+<!doctype html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>LUXE • Обзор карты</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#174058;color:white;font:14px system-ui;overflow:hidden}#map{position:absolute;inset:0;touch-action:none;cursor:grab;overflow:hidden}#map:active{cursor:grabbing}#img{position:absolute;pointer-events:none}nav,footer{position:absolute;display:flex;align-items:center;gap:6px;flex-wrap:wrap;background:#091d2bee;padding:10px;border-radius:15px;left:14px;right:14px;width:fit-content}nav{top:12px}footer{bottom:12px}button,select,a{font:inherit;color:white;background:#254354;border:none;border-radius:8px;padding:9px 12px;cursor:pointer;text-decoration:none}b{letter-spacing:2px;padding:0 8px}button:hover,a:hover,button.on{background:#86e1c7;color:#091d2b}span{position:absolute;transform:translate(-50%,-50%);padding:3px 6px;background:#0a1e2bdd;border:1px solid #86e1c7;white-space:nowrap;border-radius:7px;pointer-events:none;font-size:11px}small{padding:0 7px;color:#bcd6e2}@media(max-width:650px){small,b{display:none}button,select,a{font-size:12px;padding:8px}nav,footer{left:5px;right:5px}}
+</style>
+<div id="map"><img id="img" src="atlas.jpg" draggable="false"><div id="pins"></div></div>
+<nav><b>LUXE / 02</b><button id="sky" class="on">С высоты</button><button id="plan">Схема</button><button id="org">Организации</button><select id="district" aria-label="Район"><option>Вся карта</option><option>Центр</option><option>Особняки</option><option>Автодром</option><option>Стадион</option><option>Деревня</option><option>Южный порт</option><option>Остров Солнечный</option></select></nav>
+<footer><button id="less">−</button><button id="more">+</button><button id="reset">Вся карта</button><small>Колесо — масштаб · Тяните карту мышью</small><a href="preview.png">С улицы</a><a href="organizations.html">Организации</a><a href="properties.html">Дома</a></footer>
+<script>
+const $=id=>document.getElementById(id),places=[["МЭРИЯ",181.577,658.044],["ПОЛИЦИЯ",685.4670000000001,1862.592],["ГИБДД",1390.869,101.205],["МЧС",-1138.96,297.768],["БОЛЬНИЦА",950.901,761.098],["СБЕР",292.337,1744.094],["НОВОСТИ",1727.452,1390.014],["ТАКСИ",-387.447,2062.6240000000003],["АЛЬФА",-2020.362,2135.8489999999997],["ВТБ",2231.542,848.8839999999999],["Т-БАНК",2212.185,-1241.221],["ОЗОН БАНК",-2199.764,-2059.513],["ПСБ",-1772.548,365.13],["МТС БАНК",-478.65500000000003,-1718.412],["РЕЧНОЕ",1231.269,-1770.672],["ПОРТ",2407.916,-1109.131],["БОКС",1129.433,2058.808],["ДОК",2362.275,-2108.4260000000004],["КЛУБ",-1726.7459999999999,-2283.193]],areas=[[0,0,6200],[450,1200,2400],[-1950,1900,1850],[-1550,570,1700],[1580,1190,1500],[100,-1760,3200],[2180,-1510,2000],[-2200,-1970,1700]]
+let x=0,y=0,z=1,scheme=false,show=false,drag=new Map()
+const labels=places.map(([title])=>{let el=document.createElement('span');el.textContent=title;$('pins').append(el);return el})
+function paint(){
+ const w=innerWidth,h=innerHeight,size=z*(scheme?6000:6200)
+ Object.assign($('img').style,{width:size+'px',left:w/2-x*z-size/2+'px',top:h/2+y*z-size/2+'px'})
+ $('pins').hidden=!show
+ places.forEach(([name,a,b],i)=>Object.assign(labels[i].style,{left:w/2+(a-x)*z+'px',top:h/2-(b-y)*z+'px'}))
+ document.body.style.background=scheme?'#05142e':'#174058'
+}
+function go(i){let r;[x,y,r]=areas[i];z=Math.max(120,Math.min(innerWidth-10,innerHeight-110))/r;$('district').selectedIndex=i;paint()}
+function zoom(f,a=innerWidth/2,b=innerHeight/2){
+ let n=Math.min(6,Math.max(Math.min(innerWidth,innerHeight)/9000,z*f))
+ x+=(a-innerWidth/2)*(1/z-1/n);y-=(b-innerHeight/2)*(1/z-1/n);z=n;paint()
+}
+for(let id of ['sky','plan'])$(id).onclick=()=>{scheme=id==='plan';$('img').src=scheme?'plan.png':'atlas.jpg';$('sky').classList.toggle('on',!scheme);$('plan').classList.toggle('on',scheme);paint()}
+$('org').onclick=()=>{$('org').classList.toggle('on',show=!show);paint()}
+$('district').onchange=e=>go(e.target.selectedIndex)
+$('reset').onclick=()=>go(0);$('more').onclick=()=>zoom(1.6);$('less').onclick=()=>zoom(1/1.6)
+const mapEl=$('map')
+mapEl.onwheel=e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0015),e.clientX,e.clientY)}
+mapEl.ondblclick=e=>zoom(2,e.clientX,e.clientY)
+mapEl.onpointerdown=e=>{mapEl.setPointerCapture(e.pointerId);drag.set(e.pointerId,e)}
+mapEl.onlostpointercapture=e=>drag.delete(e.pointerId)
+mapEl.onpointermove=e=>{let p=drag.get(e.pointerId);if(!p)return
+if(drag.size===1){x-=(e.clientX-p.clientX)/z;y+=(e.clientY-p.clientY)/z;paint()}
+else{let q=[...drag.values()].find(v=>v!==p),dist=t=>Math.hypot(q.clientX-t.clientX,q.clientY-t.clientY);zoom(dist(e)/Math.max(1,dist(p)),(e.clientX+q.clientX)/2,(e.clientY+q.clientY)/2)}
+drag.set(e.pointerId,e)}
+onresize=paint;go(0)
+</script></html>
